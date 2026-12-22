@@ -2,6 +2,14 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## Phases 19–28 · What changes when the training recordings change?
+
+[15-page report](advanced/Goat_Vocalization_Phases_19_28.pdf) · [All ten analyses](advanced/README.md) · [24 graphs](advanced/figures/README.md) · [56 tables](advanced/tables/) · [Reproduce](advanced/run.py)
+
+**Excluding nearby filename numbers reduced Italian acoustic classification from 38.05% to 31.01% macro F1.** Training counts were matched by context, ingestion prefix and number of clips per filename number. The Holm-adjusted p value was 0.003 across three restricted permutation tests. The archive does not establish whether neighbouring numbers represent the same animal, session or recording conditions.
+
+Only 8 of 28 Italian context pairs can be compared after accounting for additive prefix effects. The UK difference between file splits and unseen-goat splits weakened under equal animal weighting. Across seven species, removing shared experimental contexts gave an AUC of 0.500 versus 0.512 in matched training subsets. The [statistical evidence](advanced/README.md) supports an association with recording structure. Reliable detection of isolation on new farms remains untested.
+
 ## Phases 14–18 · Filename order and the influence of individual goats
 
 [15-page report](followup/Goat_Vocalization_Phases_14_18.pdf) · [Full findings](followup/README.md) · [24 figures](followup/figures/README.md) · [47 tables](followup/tables/) · [Reproduce](followup/run.py)

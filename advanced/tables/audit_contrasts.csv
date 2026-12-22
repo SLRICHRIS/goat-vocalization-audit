@@ -1,0 +1,133 @@
+study,left,right,shared_markers,estimable
+Italy supplied,Feed distribution,Heat,1,1
+Italy supplied,Feed distribution,Injury or death,1,1
+Italy supplied,Feed distribution,Mother-kid reunion,0,0
+Italy supplied,Feed distribution,Mother-kid separation,0,0
+Italy supplied,Feed distribution,Parturition,1,1
+Italy supplied,Feed distribution,Presence of unknown visitors,0,0
+Italy supplied,Feed distribution,Social isolation,0,0
+Italy supplied,Heat,Injury or death,0,1
+Italy supplied,Heat,Mother-kid reunion,0,0
+Italy supplied,Heat,Mother-kid separation,0,0
+Italy supplied,Heat,Parturition,1,1
+Italy supplied,Heat,Presence of unknown visitors,0,0
+Italy supplied,Heat,Social isolation,0,0
+Italy supplied,Injury or death,Mother-kid reunion,0,0
+Italy supplied,Injury or death,Mother-kid separation,0,0
+Italy supplied,Injury or death,Parturition,0,1
+Italy supplied,Injury or death,Presence of unknown visitors,0,0
+Italy supplied,Injury or death,Social isolation,0,0
+Italy supplied,Mother-kid reunion,Mother-kid separation,1,1
+Italy supplied,Mother-kid reunion,Parturition,0,0
+Italy supplied,Mother-kid reunion,Presence of unknown visitors,0,0
+Italy supplied,Mother-kid reunion,Social isolation,0,0
+Italy supplied,Mother-kid separation,Parturition,0,0
+Italy supplied,Mother-kid separation,Presence of unknown visitors,0,0
+Italy supplied,Mother-kid separation,Social isolation,0,0
+Italy supplied,Parturition,Presence of unknown visitors,0,0
+Italy supplied,Parturition,Social isolation,0,0
+Italy supplied,Presence of unknown visitors,Social isolation,1,1
+Italy prefix,Feed distribution,Heat,1,1
+Italy prefix,Feed distribution,Injury or death,1,1
+Italy prefix,Feed distribution,Mother-kid reunion,0,0
+Italy prefix,Feed distribution,Mother-kid separation,0,0
+Italy prefix,Feed distribution,Parturition,1,1
+Italy prefix,Feed distribution,Presence of unknown visitors,0,0
+Italy prefix,Feed distribution,Social isolation,0,0
+Italy prefix,Heat,Injury or death,0,1
+Italy prefix,Heat,Mother-kid reunion,0,0
+Italy prefix,Heat,Mother-kid separation,0,0
+Italy prefix,Heat,Parturition,1,1
+Italy prefix,Heat,Presence of unknown visitors,0,0
+Italy prefix,Heat,Social isolation,0,0
+Italy prefix,Injury or death,Mother-kid reunion,0,0
+Italy prefix,Injury or death,Mother-kid separation,0,0
+Italy prefix,Injury or death,Parturition,0,1
+Italy prefix,Injury or death,Presence of unknown visitors,0,0
+Italy prefix,Injury or death,Social isolation,0,0
+Italy prefix,Mother-kid reunion,Mother-kid separation,1,1
+Italy prefix,Mother-kid reunion,Parturition,0,0
+Italy prefix,Mother-kid reunion,Presence of unknown visitors,0,0
+Italy prefix,Mother-kid reunion,Social isolation,0,0
+Italy prefix,Mother-kid separation,Parturition,0,0
+Italy prefix,Mother-kid separation,Presence of unknown visitors,0,0
+Italy prefix,Mother-kid separation,Social isolation,0,0
+Italy prefix,Parturition,Presence of unknown visitors,0,0
+Italy prefix,Parturition,Social isolation,0,0
+Italy prefix,Presence of unknown visitors,Social isolation,1,1
+Italy full,Feed distribution,Heat,3,1
+Italy full,Feed distribution,Injury or death,3,1
+Italy full,Feed distribution,Mother-kid reunion,0,0
+Italy full,Feed distribution,Mother-kid separation,0,0
+Italy full,Feed distribution,Parturition,3,1
+Italy full,Feed distribution,Presence of unknown visitors,0,0
+Italy full,Feed distribution,Social isolation,0,0
+Italy full,Heat,Injury or death,0,1
+Italy full,Heat,Mother-kid reunion,0,0
+Italy full,Heat,Mother-kid separation,0,0
+Italy full,Heat,Parturition,3,1
+Italy full,Heat,Presence of unknown visitors,0,0
+Italy full,Heat,Social isolation,0,0
+Italy full,Injury or death,Mother-kid reunion,0,0
+Italy full,Injury or death,Mother-kid separation,0,0
+Italy full,Injury or death,Parturition,0,1
+Italy full,Injury or death,Presence of unknown visitors,0,0
+Italy full,Injury or death,Social isolation,0,0
+Italy full,Mother-kid reunion,Mother-kid separation,3,1
+Italy full,Mother-kid reunion,Parturition,0,0
+Italy full,Mother-kid reunion,Presence of unknown visitors,0,0
+Italy full,Mother-kid reunion,Social isolation,0,0
+Italy full,Mother-kid separation,Parturition,0,0
+Italy full,Mother-kid separation,Presence of unknown visitors,0,0
+Italy full,Mother-kid separation,Social isolation,0,0
+Italy full,Parturition,Presence of unknown visitors,0,0
+Italy full,Parturition,Social isolation,0,0
+Italy full,Presence of unknown visitors,Social isolation,3,1
+Italy linked,Feed distribution,Heat,0,0
+Italy linked,Feed distribution,Injury or death,0,0
+Italy linked,Feed distribution,Mother-kid reunion,0,0
+Italy linked,Feed distribution,Mother-kid separation,0,0
+Italy linked,Feed distribution,Parturition,0,0
+Italy linked,Feed distribution,Presence of unknown visitors,0,0
+Italy linked,Feed distribution,Social isolation,0,0
+Italy linked,Heat,Injury or death,0,0
+Italy linked,Heat,Mother-kid reunion,0,0
+Italy linked,Heat,Mother-kid separation,0,0
+Italy linked,Heat,Parturition,0,0
+Italy linked,Heat,Presence of unknown visitors,0,0
+Italy linked,Heat,Social isolation,0,0
+Italy linked,Injury or death,Mother-kid reunion,0,0
+Italy linked,Injury or death,Mother-kid separation,0,0
+Italy linked,Injury or death,Parturition,0,0
+Italy linked,Injury or death,Presence of unknown visitors,0,0
+Italy linked,Injury or death,Social isolation,0,0
+Italy linked,Mother-kid reunion,Mother-kid separation,0,0
+Italy linked,Mother-kid reunion,Parturition,0,0
+Italy linked,Mother-kid reunion,Presence of unknown visitors,0,0
+Italy linked,Mother-kid reunion,Social isolation,0,0
+Italy linked,Mother-kid separation,Parturition,0,0
+Italy linked,Mother-kid separation,Presence of unknown visitors,0,0
+Italy linked,Mother-kid separation,Social isolation,0,0
+Italy linked,Parturition,Presence of unknown visitors,0,0
+Italy linked,Parturition,Social isolation,0,0
+Italy linked,Presence of unknown visitors,Social isolation,0,0
+UK supplied,FoodAnticipation,FoodFrustration,10,1
+UK supplied,FoodAnticipation,ShortIsolation,11,1
+UK supplied,FoodFrustration,ShortIsolation,10,1
+UK caller,FoodAnticipation,FoodFrustration,10,1
+UK caller,FoodAnticipation,ShortIsolation,11,1
+UK caller,FoodFrustration,ShortIsolation,10,1
+OpenFARM supplied,Negative,Positive,0,0
+Supplied split Cow/cattle,Negative,Positive,0,0
+Supplied split Goat,Negative,Positive,0,0
+Supplied split Horse,Negative,Positive,0,0
+Supplied split Przewalski's horse,Negative,Positive,0,0
+Supplied split Sheep,Negative,Positive,0,0
+OpenFARM screened,Negative,Positive,0,0
+Screened Cow/cattle,Negative,Positive,0,0
+Screened Goat,Negative,Positive,0,0
+Screened Horse,Negative,Positive,0,0
+Screened Pig,Negative,Positive,0,0
+Screened Przewalski's horse,Negative,Positive,0,0
+Screened Sheep,Negative,Positive,0,0
+Screened Wild boar,Negative,Positive,0,0

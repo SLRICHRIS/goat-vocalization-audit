@@ -1,0 +1,613 @@
+strategy,trial,species,model,test_ids,test_calls,auc
+context,0,Cow/cattle,Rank,18,593,0.467892585185434
+context,0,Goat,Rank,13,341,0.563063013446449
+context,0,Horse,Rank,12,195,0.706451102503734
+context,0,Pig,Rank,26,516,0.408660737410737
+context,0,Przewalski's horse,Rank,4,32,0.294318181818182
+context,0,Sheep,Rank,19,281,0.604428422454738
+context,0,Wild boar,Rank,12,189,0.457484000053445
+context_match,1,Cow/cattle,Rank,18,593,0.467892585185434
+context_match,1,Goat,Rank,13,341,0.604538566977217
+context_match,1,Horse,Rank,12,195,0.731618413668852
+context_match,1,Pig,Rank,26,516,0.377773846523847
+context_match,1,Przewalski's horse,Rank,4,32,0.368560606060606
+context_match,1,Sheep,Rank,19,281,0.574914281624808
+context_match,1,Wild boar,Rank,12,189,0.457484000053445
+context_match,2,Goat,Rank,13,341,0.586066131096806
+context_match,2,Horse,Rank,12,195,0.742562477321249
+context_match,2,Pig,Rank,26,516,0.367723942723943
+context_match,2,Przewalski's horse,Rank,4,32,0.284469696969697
+context_match,2,Sheep,Rank,19,281,0.602908144487092
+context_match,3,Goat,Rank,13,341,0.452974140719539
+context_match,3,Horse,Rank,12,195,0.706451102503734
+context_match,3,Pig,Rank,26,516,0.403948227698228
+context_match,3,Przewalski's horse,Rank,4,32,0.325
+context_match,3,Sheep,Rank,19,281,0.590750630947999
+context_match,4,Goat,Rank,13,341,0.495850890191381
+context_match,4,Horse,Rank,12,195,0.738898028952854
+context_match,4,Pig,Rank,26,516,0.385048701298701
+context_match,4,Przewalski's horse,Rank,4,32,0.318560606060606
+context_match,4,Sheep,Rank,19,281,0.583451855162382
+context_match,5,Goat,Rank,13,341,0.640143679882944
+context_match,5,Horse,Rank,12,195,0.71157095179025
+context_match,5,Pig,Rank,26,516,0.3822113997114
+context_match,5,Przewalski's horse,Rank,4,32,0.320833333333333
+context_match,5,Sheep,Rank,19,281,0.548004977478662
+context_match,6,Goat,Rank,13,341,0.6015129020037
+context_match,6,Horse,Rank,12,195,0.723314747305975
+context_match,6,Pig,Rank,26,516,0.388239491989492
+context_match,6,Przewalski's horse,Rank,4,32,0.664393939393939
+context_match,6,Sheep,Rank,19,281,0.610208497642708
+context_match,7,Goat,Rank,13,341,0.580000375107737
+context_match,7,Horse,Rank,12,195,0.72339892239015
+context_match,7,Pig,Rank,26,516,0.375902615902616
+context_match,7,Przewalski's horse,Rank,4,32,0.335227272727273
+context_match,7,Sheep,Rank,19,281,0.592986122065069
+context_match,8,Goat,Rank,13,341,0.589817729986442
+context_match,8,Horse,Rank,12,195,0.704361324185886
+context_match,8,Pig,Rank,26,516,0.396922660672661
+context_match,8,Przewalski's horse,Rank,4,32,0.583333333333333
+context_match,8,Sheep,Rank,19,281,0.564765651015651
+context_match,9,Goat,Rank,13,341,0.51170265147259
+context_match,9,Horse,Rank,12,195,0.723030419061121
+context_match,9,Pig,Rank,26,516,0.345188931438931
+context_match,9,Przewalski's horse,Rank,4,32,0.5875
+context_match,9,Sheep,Rank,19,281,0.588144947158105
+context_match,10,Goat,Rank,13,341,0.625563346560279
+context_match,10,Horse,Rank,12,195,0.72833949878906
+context_match,10,Pig,Rank,26,516,0.384908563658564
+context_match,10,Przewalski's horse,Rank,4,32,0.284469696969697
+context_match,10,Sheep,Rank,19,281,0.56785213324687
+context_match,11,Goat,Rank,13,341,0.584569660627943
+context_match,11,Horse,Rank,12,195,0.742825629941858
+context_match,11,Pig,Rank,26,516,0.383111888111888
+context_match,11,Przewalski's horse,Rank,4,32,0.623863636363636
+context_match,11,Sheep,Rank,19,281,0.596899657360184
+context_match,12,Goat,Rank,13,341,0.500899178077092
+context_match,12,Horse,Rank,12,195,0.742562477321249
+context_match,12,Pig,Rank,26,516,0.37968660968661
+context_match,12,Przewalski's horse,Rank,4,32,0.284469696969697
+context_match,12,Sheep,Rank,19,281,0.606652806258069
+context_match,13,Goat,Rank,13,341,0.565050640679475
+context_match,13,Horse,Rank,12,195,0.732117187961486
+context_match,13,Pig,Rank,26,516,0.386105977355977
+context_match,13,Przewalski's horse,Rank,4,32,0.308333333333333
+context_match,13,Sheep,Rank,19,281,0.571414886283307
+context_match,14,Goat,Rank,13,341,0.624745220696141
+context_match,14,Horse,Rank,12,195,0.739967516645148
+context_match,14,Pig,Rank,26,516,0.385635429385429
+context_match,14,Przewalski's horse,Rank,4,32,0.323863636363636
+context_match,14,Sheep,Rank,19,281,0.603290788159209
+context_match,15,Goat,Rank,13,341,0.59646670303112
+context_match,15,Horse,Rank,12,195,0.722305279191244
+context_match,15,Pig,Rank,26,516,0.37291292041292
+context_match,15,Przewalski's horse,Rank,4,32,0.284469696969697
+context_match,15,Sheep,Rank,19,281,0.578667166167166
+context_match,16,Goat,Rank,13,341,0.514132723105116
+context_match,16,Horse,Rank,12,195,0.726576463254095
+context_match,16,Pig,Rank,26,516,0.378232323232323
+context_match,16,Przewalski's horse,Rank,4,32,0.576136363636364
+context_match,16,Sheep,Rank,19,281,0.585359859438807
+context_match,17,Goat,Rank,13,341,0.575123719157461
+context_match,17,Horse,Rank,12,195,0.72833949878906
+context_match,17,Pig,Rank,26,516,0.383892172642173
+context_match,17,Przewalski's horse,Rank,4,32,0.30719696969697
+context_match,17,Sheep,Rank,19,281,0.559737148816096
+context_match,18,Goat,Rank,13,341,0.62373724094583
+context_match,18,Horse,Rank,12,195,0.737241346210645
+context_match,18,Pig,Rank,26,516,0.369775826025826
+context_match,18,Przewalski's horse,Rank,4,32,0.335227272727273
+context_match,18,Sheep,Rank,19,281,0.565824548258759
+context_match,19,Goat,Rank,13,341,0.552826830066094
+context_match,19,Horse,Rank,12,195,0.74272148173464
+context_match,19,Pig,Rank,26,516,0.372091242091242
+context_match,19,Przewalski's horse,Rank,4,32,0.359090909090909
+context_match,19,Sheep,Rank,19,281,0.564244877929088
+context_match,20,Goat,Rank,13,341,0.507115461225891
+context_match,20,Horse,Rank,12,195,0.72021994168924
+context_match,20,Pig,Rank,26,516,0.37138394013394
+context_match,20,Przewalski's horse,Rank,4,32,0.323863636363636
+context_match,20,Sheep,Rank,19,281,0.584694735089472
+context_match,21,Goat,Rank,13,341,0.614882109483337
+context_match,21,Horse,Rank,12,195,0.724033637334076
+context_match,21,Pig,Rank,26,516,0.352085137085137
+context_match,21,Przewalski's horse,Rank,4,32,0.335227272727273
+context_match,21,Sheep,Rank,19,281,0.567369677106519
+context_match,22,Goat,Rank,13,341,0.586722683701211
+context_match,22,Horse,Rank,12,195,0.721669456680421
+context_match,22,Pig,Rank,26,516,0.386413863913864
+context_match,22,Przewalski's horse,Rank,4,32,0.60719696969697
+context_match,22,Sheep,Rank,19,281,0.588430341588236
+context_match,23,Goat,Rank,13,341,0.609849878024725
+context_match,23,Horse,Rank,12,195,0.74133542505253
+context_match,23,Pig,Rank,26,516,0.351692057942058
+context_match,23,Przewalski's horse,Rank,4,32,0.283333333333333
+context_match,23,Sheep,Rank,19,281,0.561804817989028
+context_match,24,Goat,Rank,13,341,0.56895639182449
+context_match,24,Horse,Rank,12,195,0.745256016725315
+context_match,24,Pig,Rank,26,516,0.384622460872461
+context_match,24,Przewalski's horse,Rank,4,32,0.323863636363636
+context_match,24,Sheep,Rank,19,281,0.566661657056394
+context_match,25,Goat,Rank,13,341,0.585724318853153
+context_match,25,Horse,Rank,12,195,0.739967516645148
+context_match,25,Pig,Rank,26,516,0.386961140711141
+context_match,25,Przewalski's horse,Rank,4,32,0.583333333333333
+context_match,25,Sheep,Rank,19,281,0.598621729148045
+context_match,26,Goat,Rank,13,341,0.556469229475364
+context_match,26,Horse,Rank,12,195,0.744912670987232
+context_match,26,Pig,Rank,26,516,0.36525937025937
+context_match,26,Przewalski's horse,Rank,4,32,0.385227272727273
+context_match,26,Sheep,Rank,19,281,0.571107868739448
+context_match,27,Goat,Rank,13,341,0.591074361335097
+context_match,27,Horse,Rank,12,195,0.71312956212079
+context_match,27,Pig,Rank,26,516,0.35388949013949
+context_match,27,Przewalski's horse,Rank,4,32,0.61969696969697
+context_match,27,Sheep,Rank,19,281,0.571093665106823
+context_match,28,Goat,Rank,13,341,0.608215915531866
+context_match,28,Horse,Rank,12,195,0.744793053762352
+context_match,28,Pig,Rank,26,516,0.363091399341399
+context_match,28,Przewalski's horse,Rank,4,32,0.426893939393939
+context_match,28,Sheep,Rank,19,281,0.566723364354943
+context_match,29,Goat,Rank,13,341,0.599300702705611
+context_match,29,Horse,Rank,12,195,0.71157095179025
+context_match,29,Pig,Rank,26,516,0.391237466237466
+context_match,29,Przewalski's horse,Rank,4,32,0.346590909090909
+context_match,29,Sheep,Rank,19,281,0.590280494359442
+context_match,30,Goat,Rank,13,341,0.493901678871004
+context_match,30,Horse,Rank,12,195,0.745093547209775
+context_match,30,Pig,Rank,26,516,0.355531459281459
+context_match,30,Przewalski's horse,Rank,4,32,0.299242424242424
+context_match,30,Sheep,Rank,19,281,0.568154652365179
+context_match,31,Goat,Rank,13,341,0.602639264847854
+context_match,31,Horse,Rank,12,195,0.74591865817743
+context_match,31,Pig,Rank,26,516,0.371728502978503
+context_match,31,Przewalski's horse,Rank,4,32,0.30719696969697
+context_match,31,Sheep,Rank,19,281,0.587403415298152
+context_match,32,Goat,Rank,13,341,0.608986261409574
+context_match,32,Horse,Rank,12,195,0.715638011273976
+context_match,32,Pig,Rank,26,516,0.371850140600141
+context_match,32,Przewalski's horse,Rank,4,32,0.335227272727273
+context_match,32,Sheep,Rank,19,281,0.590124787493209
+context_match,33,Goat,Rank,13,341,0.601455107605414
+context_match,33,Horse,Rank,12,195,0.714053784503346
+context_match,33,Pig,Rank,26,516,0.361482221482221
+context_match,33,Przewalski's horse,Rank,4,32,0.583333333333333
+context_match,33,Sheep,Rank,19,281,0.56988951837636
+context_match,34,Goat,Rank,13,341,0.508242879025088
+context_match,34,Horse,Rank,12,195,0.746407780815676
+context_match,34,Pig,Rank,26,516,0.361116753616754
+context_match,34,Przewalski's horse,Rank,4,32,0.296969696969697
+context_match,34,Sheep,Rank,19,281,0.557986618644513
+context_match,35,Goat,Rank,13,341,0.581188583059749
+context_match,35,Horse,Rank,12,195,0.722317472975368
+context_match,35,Pig,Rank,26,516,0.357115708365708
+context_match,35,Przewalski's horse,Rank,4,32,0.296969696969697
+context_match,35,Sheep,Rank,19,281,0.564414467111836
+context_match,36,Goat,Rank,13,341,0.561300699414196
+context_match,36,Horse,Rank,12,195,0.712865143709442
+context_match,36,Pig,Rank,26,516,0.362958892958893
+context_match,36,Przewalski's horse,Rank,4,32,0.586363636363636
+context_match,36,Sheep,Rank,19,281,0.584993318085423
+context_match,37,Goat,Rank,13,341,0.608569822020742
+context_match,37,Horse,Rank,12,195,0.717613282997055
+context_match,37,Pig,Rank,26,516,0.362579457579458
+context_match,37,Przewalski's horse,Rank,4,32,0.295833333333333
+context_match,37,Sheep,Rank,19,281,0.589030494359442
+context_match,38,Goat,Rank,13,341,0.566011767146736
+context_match,38,Horse,Rank,12,195,0.71013506514603
+context_match,38,Pig,Rank,26,516,0.364697108447108
+context_match,38,Przewalski's horse,Rank,4,32,0.610227272727273
+context_match,38,Sheep,Rank,19,281,0.595615196207301
+context_match,39,Goat,Rank,13,341,0.581343078076207
+context_match,39,Horse,Rank,12,195,0.719677376311148
+context_match,39,Pig,Rank,26,516,0.381873959373959
+context_match,39,Przewalski's horse,Rank,4,32,0.365530303030303
+context_match,39,Sheep,Rank,19,281,0.599300640879588
+context_match,40,Goat,Rank,13,341,0.51465645635891
+context_match,40,Horse,Rank,12,195,0.731458686699915
+context_match,40,Pig,Rank,26,516,0.366964655714656
+context_match,40,Przewalski's horse,Rank,4,32,0.595833333333333
+context_match,40,Sheep,Rank,19,281,0.572270054506897
+context_match,41,Goat,Rank,13,341,0.565918916915849
+context_match,41,Horse,Rank,12,195,0.751063860197632
+context_match,41,Pig,Rank,26,516,0.368656343656344
+context_match,41,Przewalski's horse,Rank,4,32,0.584469696969697
+context_match,41,Sheep,Rank,19,281,0.564131467947257
+context_match,42,Goat,Rank,13,341,0.507368175450998
+context_match,42,Horse,Rank,12,195,0.706451102503734
+context_match,42,Pig,Rank,26,516,0.3683133995634
+context_match,42,Przewalski's horse,Rank,4,32,0.385227272727273
+context_match,42,Sheep,Rank,19,281,0.563856406751144
+context_match,43,Goat,Rank,13,341,0.618972520322214
+context_match,43,Horse,Rank,12,195,0.725979553260255
+context_match,43,Pig,Rank,26,516,0.395729085729086
+context_match,43,Przewalski's horse,Rank,4,32,0.33219696969697
+context_match,43,Sheep,Rank,19,281,0.598374082058293
+context_match,44,Goat,Rank,13,341,0.570173604514095
+context_match,44,Horse,Rank,12,195,0.709630146494182
+context_match,44,Pig,Rank,26,516,0.384958791208791
+context_match,44,Przewalski's horse,Rank,4,32,0.597727272727273
+context_match,44,Sheep,Rank,19,281,0.549736506183875
+context_match,45,Goat,Rank,13,341,0.582042335079145
+context_match,45,Horse,Rank,12,195,0.72339892239015
+context_match,45,Pig,Rank,26,516,0.382525483775484
+context_match,45,Przewalski's horse,Rank,4,32,0.372727272727273
+context_match,45,Sheep,Rank,19,281,0.588262746025904
+context_match,46,Goat,Rank,13,341,0.541678470926937
+context_match,46,Horse,Rank,12,195,0.707536860881159
+context_match,46,Pig,Rank,26,516,0.352426924926925
+context_match,46,Przewalski's horse,Rank,4,32,0.321969696969697
+context_match,46,Sheep,Rank,19,281,0.560804706988917
+context_match,47,Goat,Rank,13,341,0.551718309525058
+context_match,47,Horse,Rank,12,195,0.706451102503734
+context_match,47,Pig,Rank,26,516,0.365070762570763
+context_match,47,Przewalski's horse,Rank,4,32,0.323863636363636
+context_match,47,Sheep,Rank,19,281,0.587861436808805
+context_match,48,Goat,Rank,13,341,0.472282397788533
+context_match,48,Horse,Rank,12,195,0.702604533218568
+context_match,48,Pig,Rank,26,516,0.354044936544937
+context_match,48,Przewalski's horse,Rank,4,32,0.325
+context_match,48,Sheep,Rank,19,281,0.595852568484147
+context_match,49,Goat,Rank,13,341,0.589347192230628
+context_match,49,Horse,Rank,12,195,0.746407780815676
+context_match,49,Pig,Rank,26,516,0.361702464202464
+context_match,49,Przewalski's horse,Rank,4,32,0.598863636363636
+context_match,49,Sheep,Rank,19,281,0.589734015984016
+context_match,50,Goat,Rank,13,341,0.499605991599857
+context_match,50,Horse,Rank,12,195,0.726576463254095
+context_match,50,Pig,Rank,26,516,0.401504837754838
+context_match,50,Przewalski's horse,Rank,4,32,0.285606060606061
+context_match,50,Sheep,Rank,19,281,0.563964062253536
+family,0,Cow/cattle,Rank,18,593,0.419709018882085
+family,0,Goat,Rank,13,341,0.529382043201062
+family,0,Horse,Rank,12,195,0.7087954893547
+family,0,Pig,Rank,26,516,0.338599363599364
+family,0,Sheep,Rank,19,281,0.51627566147303
+family,0,Wild boar,Rank,12,189,0.503212749184971
+family_match,1,Cow/cattle,Rank,18,593,0.411060642084755
+family_match,1,Goat,Rank,13,341,0.514648054172594
+family_match,1,Horse,Rank,12,195,0.724277908576154
+family_match,1,Pig,Rank,26,516,0.607473267473267
+family_match,1,Sheep,Rank,19,281,0.502240705201232
+family_match,1,Wild boar,Rank,12,189,0.503212749184971
+family_match,2,Cow/cattle,Rank,18,593,0.386660997378529
+family_match,2,Goat,Rank,13,341,0.587771013921321
+family_match,2,Horse,Rank,12,195,0.753270718884754
+family_match,2,Pig,Rank,26,516,0.631742424242424
+family_match,2,Sheep,Rank,19,281,0.496272776930672
+family_match,3,Cow/cattle,Rank,18,593,0.375297721288536
+family_match,3,Goat,Rank,13,341,0.499324235183131
+family_match,3,Horse,Rank,12,195,0.74964276748268
+family_match,3,Pig,Rank,26,516,0.670536315536316
+family_match,3,Sheep,Rank,19,281,0.477707351128404
+family_match,4,Cow/cattle,Rank,18,593,0.39138267228354
+family_match,4,Goat,Rank,13,341,0.507809563192999
+family_match,4,Horse,Rank,12,195,0.746002400783103
+family_match,4,Pig,Rank,26,516,0.662770146520147
+family_match,4,Sheep,Rank,19,281,0.518000909908805
+family_match,5,Cow/cattle,Rank,18,593,0.39056454387136
+family_match,5,Goat,Rank,13,341,0.530101029962993
+family_match,5,Horse,Rank,12,195,0.737793088571597
+family_match,5,Pig,Rank,26,516,0.529943066193066
+family_match,5,Sheep,Rank,19,281,0.567564270524797
+family_match,6,Cow/cattle,Rank,18,593,0.322694423046727
+family_match,6,Goat,Rank,13,341,0.574408548733702
+family_match,6,Horse,Rank,12,195,0.748741724893041
+family_match,6,Pig,Rank,26,516,0.291621434121434
+family_match,6,Sheep,Rank,19,281,0.578557889478942
+family_match,7,Cow/cattle,Rank,18,593,0.376463298134723
+family_match,7,Goat,Rank,13,341,0.575015705721227
+family_match,7,Horse,Rank,12,195,0.767828293376539
+family_match,7,Pig,Rank,26,516,0.254352221852222
+family_match,7,Sheep,Rank,19,281,0.511014949962318
+family_match,8,Cow/cattle,Rank,18,593,0.400045940605849
+family_match,8,Goat,Rank,13,341,0.589207587459121
+family_match,8,Horse,Rank,12,195,0.745407721745441
+family_match,8,Pig,Rank,26,516,0.411460437710438
+family_match,8,Sheep,Rank,19,281,0.529620291988713
+family_match,9,Cow/cattle,Rank,18,593,0.373559142480908
+family_match,9,Goat,Rank,13,341,0.571278094207542
+family_match,9,Horse,Rank,12,195,0.755843137937436
+family_match,9,Pig,Rank,26,516,0.831640165390165
+family_match,9,Sheep,Rank,19,281,0.600862660731082
+family_match,10,Cow/cattle,Rank,18,593,0.390923484516054
+family_match,10,Goat,Rank,13,341,0.54702263993675
+family_match,10,Horse,Rank,12,195,0.73479759478663
+family_match,10,Pig,Rank,26,516,0.581866050616051
+family_match,10,Sheep,Rank,19,281,0.510958332603069
+family_match,11,Cow/cattle,Rank,18,593,0.392403010774727
+family_match,11,Goat,Rank,13,341,0.533390053482078
+family_match,11,Horse,Rank,12,195,0.719574114157448
+family_match,11,Pig,Rank,26,516,0.654942464942465
+family_match,11,Sheep,Rank,19,281,0.513726784910995
+family_match,12,Cow/cattle,Rank,18,593,0.388219984198559
+family_match,12,Goat,Rank,13,341,0.563470954176476
+family_match,12,Horse,Rank,12,195,0.738792129735112
+family_match,12,Pig,Rank,26,516,0.424650997150997
+family_match,12,Sheep,Rank,19,281,0.553364201587886
+family_match,13,Cow/cattle,Rank,18,593,0.401516561545144
+family_match,13,Goat,Rank,13,341,0.575458888986496
+family_match,13,Horse,Rank,12,195,0.733427038766951
+family_match,13,Pig,Rank,26,516,0.603320660820661
+family_match,13,Sheep,Rank,19,281,0.504361457256194
+family_match,14,Cow/cattle,Rank,18,593,0.379021635745189
+family_match,14,Goat,Rank,13,341,0.559463951181743
+family_match,14,Horse,Rank,12,195,0.722056825565597
+family_match,14,Pig,Rank,26,516,0.264380896880897
+family_match,14,Sheep,Rank,19,281,0.570128709010288
+family_match,15,Cow/cattle,Rank,18,593,0.365016597138977
+family_match,15,Goat,Rank,13,341,0.530844593942754
+family_match,15,Horse,Rank,12,195,0.736674129557901
+family_match,15,Pig,Rank,26,516,0.588977272727273
+family_match,15,Sheep,Rank,19,281,0.550763008920904
+family_match,16,Cow/cattle,Rank,18,593,0.382494408531076
+family_match,16,Goat,Rank,13,341,0.554152814919686
+family_match,16,Horse,Rank,12,195,0.739834366007612
+family_match,16,Pig,Rank,26,516,0.373096903096903
+family_match,16,Sheep,Rank,19,281,0.517366164537217
+family_match,17,Cow/cattle,Rank,18,593,0.380725344481805
+family_match,17,Goat,Rank,13,341,0.538600236959133
+family_match,17,Horse,Rank,12,195,0.73007239795617
+family_match,17,Pig,Rank,26,516,0.428892588892589
+family_match,17,Sheep,Rank,19,281,0.530136807636808
+family_match,18,Cow/cattle,Rank,18,593,0.410091404158363
+family_match,18,Goat,Rank,13,341,0.53036179850597
+family_match,18,Horse,Rank,12,195,0.749689707222602
+family_match,18,Pig,Rank,26,516,0.360003468753469
+family_match,18,Sheep,Rank,19,281,0.579052175894281
+family_match,19,Cow/cattle,Rank,18,593,0.373983551153869
+family_match,19,Goat,Rank,13,341,0.557841832673121
+family_match,19,Horse,Rank,12,195,0.760380465051518
+family_match,19,Pig,Rank,26,516,0.357856079106079
+family_match,19,Sheep,Rank,19,281,0.565285255679992
+family_match,20,Cow/cattle,Rank,18,593,0.394906868792376
+family_match,20,Goat,Rank,13,341,0.536994703773845
+family_match,20,Horse,Rank,12,195,0.758392176780335
+family_match,20,Pig,Rank,26,516,0.633987493987494
+family_match,20,Sheep,Rank,19,281,0.507603938459202
+family_match,21,Cow/cattle,Rank,18,593,0.385286489243899
+family_match,21,Goat,Rank,13,341,0.572329132467169
+family_match,21,Horse,Rank,12,195,0.738802957520063
+family_match,21,Pig,Rank,26,516,0.3842051004551
+family_match,21,Sheep,Rank,19,281,0.522631294144452
+family_match,22,Cow/cattle,Rank,18,593,0.389823995643625
+family_match,22,Goat,Rank,13,341,0.500229424631265
+family_match,22,Horse,Rank,12,195,0.748213795220374
+family_match,22,Pig,Rank,26,516,0.39760471010471
+family_match,22,Sheep,Rank,19,281,0.49040541330015
+family_match,23,Cow/cattle,Rank,18,593,0.401088449171315
+family_match,23,Goat,Rank,13,341,0.540002790892361
+family_match,23,Horse,Rank,12,195,0.738610156493928
+family_match,23,Pig,Rank,26,516,0.345980130980131
+family_match,23,Sheep,Rank,19,281,0.574828680091838
+family_match,24,Cow/cattle,Rank,18,593,0.366722761496354
+family_match,24,Goat,Rank,13,341,0.490188869866784
+family_match,24,Horse,Rank,12,195,0.753006295199278
+family_match,24,Pig,Rank,26,516,0.547474654974655
+family_match,24,Sheep,Rank,19,281,0.552332309503362
+family_match,25,Cow/cattle,Rank,18,593,0.378881159979939
+family_match,25,Goat,Rank,13,341,0.487580513669471
+family_match,25,Horse,Rank,12,195,0.750712228804334
+family_match,25,Pig,Rank,26,516,0.747040644540645
+family_match,25,Sheep,Rank,19,281,0.516073699692121
+family_match,26,Cow/cattle,Rank,18,593,0.392879110984593
+family_match,26,Goat,Rank,13,341,0.593007430538105
+family_match,26,Horse,Rank,12,195,0.750331194146984
+family_match,26,Pig,Rank,26,516,0.701504514004514
+family_match,26,Sheep,Rank,19,281,0.515693728785834
+family_match,27,Cow/cattle,Rank,18,593,0.382322962779815
+family_match,27,Goat,Rank,13,341,0.62911434509594
+family_match,27,Horse,Rank,12,195,0.746658729103905
+family_match,27,Pig,Rank,26,516,0.455003792503793
+family_match,27,Sheep,Rank,19,281,0.56998406564196
+family_match,28,Cow/cattle,Rank,18,593,0.369756912406442
+family_match,28,Goat,Rank,13,341,0.580635593104918
+family_match,28,Horse,Rank,12,195,0.759933577630946
+family_match,28,Pig,Rank,26,516,0.530237771487772
+family_match,28,Sheep,Rank,19,281,0.556064724748935
+family_match,29,Cow/cattle,Rank,18,593,0.394996416691878
+family_match,29,Goat,Rank,13,341,0.542569927232504
+family_match,29,Horse,Rank,12,195,0.745445906432749
+family_match,29,Pig,Rank,26,516,0.270974072224072
+family_match,29,Sheep,Rank,19,281,0.504272065653645
+family_match,30,Cow/cattle,Rank,18,593,0.416990372690128
+family_match,30,Goat,Rank,13,341,0.515555057303524
+family_match,30,Horse,Rank,12,195,0.768503466156975
+family_match,30,Pig,Rank,26,516,0.661229418729419
+family_match,30,Sheep,Rank,19,281,0.511594794094794
+family_match,31,Cow/cattle,Rank,18,593,0.369044655183043
+family_match,31,Goat,Rank,13,341,0.488365990405868
+family_match,31,Horse,Rank,12,195,0.753571069930719
+family_match,31,Pig,Rank,26,516,0.676261423761424
+family_match,31,Sheep,Rank,19,281,0.504213973161342
+family_match,32,Cow/cattle,Rank,18,593,0.395003342471172
+family_match,32,Goat,Rank,13,341,0.455006264469455
+family_match,32,Horse,Rank,12,195,0.737512905791415
+family_match,32,Pig,Rank,26,516,0.372480251230251
+family_match,32,Sheep,Rank,19,281,0.523795020768705
+family_match,33,Cow/cattle,Rank,18,593,0.37806245502536
+family_match,33,Goat,Rank,13,341,0.537043693638786
+family_match,33,Horse,Rank,12,195,0.770604299047282
+family_match,33,Pig,Rank,26,516,0.212762099012099
+family_match,33,Sheep,Rank,19,281,0.510009084482769
+family_match,34,Cow/cattle,Rank,18,593,0.383518710745087
+family_match,34,Goat,Rank,13,341,0.482204053615097
+family_match,34,Horse,Rank,12,195,0.755132259309891
+family_match,34,Pig,Rank,26,516,0.341348697598698
+family_match,34,Sheep,Rank,19,281,0.505769398729925
+family_match,35,Cow/cattle,Rank,18,593,0.374818864514834
+family_match,35,Goat,Rank,13,341,0.553218852835417
+family_match,35,Horse,Rank,12,195,0.740529469718066
+family_match,35,Pig,Rank,26,516,0.865432391682392
+family_match,35,Sheep,Rank,19,281,0.571959502485818
+family_match,36,Cow/cattle,Rank,18,593,0.401302669156657
+family_match,36,Goat,Rank,13,341,0.610551253450026
+family_match,36,Horse,Rank,12,195,0.745172838451347
+family_match,36,Pig,Rank,26,516,0.369644198394198
+family_match,36,Sheep,Rank,19,281,0.504957914892125
+family_match,37,Cow/cattle,Rank,18,593,0.403995786459002
+family_match,37,Goat,Rank,13,341,0.567050891621444
+family_match,37,Horse,Rank,12,195,0.770057567108006
+family_match,37,Pig,Rank,26,516,0.539716348466348
+family_match,37,Sheep,Rank,19,281,0.548131408065619
+family_match,38,Cow/cattle,Rank,18,593,0.398025344331377
+family_match,38,Goat,Rank,13,341,0.547468679922668
+family_match,38,Horse,Rank,12,195,0.747662553901589
+family_match,38,Pig,Rank,26,516,0.453865486365486
+family_match,38,Sheep,Rank,19,281,0.517378323430955
+family_match,39,Cow/cattle,Rank,18,593,0.421419371664137
+family_match,39,Goat,Rank,13,341,0.557325087999935
+family_match,39,Horse,Rank,12,195,0.732533311392961
+family_match,39,Pig,Rank,26,516,0.459025881525882
+family_match,39,Sheep,Rank,19,281,0.579075128088286
+family_match,40,Cow/cattle,Rank,18,593,0.390929765108859
+family_match,40,Goat,Rank,13,341,0.527699953420812
+family_match,40,Horse,Rank,12,195,0.726662906213345
+family_match,40,Pig,Rank,26,516,0.336383662633663
+family_match,40,Sheep,Rank,19,281,0.535765623265623
+family_match,41,Cow/cattle,Rank,18,593,0.369751335258901
+family_match,41,Goat,Rank,13,341,0.618426275496828
+family_match,41,Horse,Rank,12,195,0.745082081255327
+family_match,41,Pig,Rank,26,516,0.517059468309468
+family_match,41,Sheep,Rank,19,281,0.544113335494914
+family_match,42,Cow/cattle,Rank,18,593,0.421441871854376
+family_match,42,Goat,Rank,13,341,0.50839489186115
+family_match,42,Horse,Rank,12,195,0.723128987240829
+family_match,42,Pig,Rank,26,516,0.28712370962371
+family_match,42,Sheep,Rank,19,281,0.499582164911112
+family_match,43,Cow/cattle,Rank,18,593,0.358372951266589
+family_match,43,Goat,Rank,13,341,0.573201064443396
+family_match,43,Horse,Rank,12,195,0.737477099735872
+family_match,43,Pig,Rank,26,516,0.39199642949643
+family_match,43,Sheep,Rank,19,281,0.518915594639279
+family_match,44,Cow/cattle,Rank,18,593,0.37280232064514
+family_match,44,Goat,Rank,13,341,0.566514136284075
+family_match,44,Horse,Rank,12,195,0.75695314148165
+family_match,44,Pig,Rank,26,516,0.636078366078366
+family_match,44,Sheep,Rank,19,281,0.509727735714578
+family_match,45,Cow/cattle,Rank,18,593,0.381315416342812
+family_match,45,Goat,Rank,13,341,0.534434134372785
+family_match,45,Horse,Rank,12,195,0.747238635308811
+family_match,45,Pig,Rank,26,516,0.553186026936027
+family_match,45,Sheep,Rank,19,281,0.507728704044494
+family_match,46,Cow/cattle,Rank,18,593,0.374084998171442
+family_match,46,Goat,Rank,13,341,0.559771531581348
+family_match,46,Horse,Rank,12,195,0.748508513497549
+family_match,46,Pig,Rank,26,516,0.560237355237355
+family_match,46,Sheep,Rank,19,281,0.471931036799458
+family_match,47,Cow/cattle,Rank,18,593,0.385072564765398
+family_match,47,Goat,Rank,13,341,0.578414661911594
+family_match,47,Horse,Rank,12,195,0.720903864248163
+family_match,47,Pig,Rank,26,516,0.639589854589855
+family_match,47,Sheep,Rank,19,281,0.536059488756857
+family_match,48,Cow/cattle,Rank,18,593,0.373453465155811
+family_match,48,Goat,Rank,13,341,0.487400682139946
+family_match,48,Horse,Rank,12,195,0.743722769676717
+family_match,48,Pig,Rank,26,516,0.795352147852148
+family_match,48,Sheep,Rank,19,281,0.584686709489341
+family_match,49,Cow/cattle,Rank,18,593,0.38839618609761
+family_match,49,Goat,Rank,13,341,0.522739084364851
+family_match,49,Horse,Rank,12,195,0.757094741272373
+family_match,49,Pig,Rank,26,516,0.911773781773782
+family_match,49,Sheep,Rank,19,281,0.559350211192316
+family_match,50,Cow/cattle,Rank,18,593,0.387780306510086
+family_match,50,Goat,Rank,13,341,0.56703477504091
+family_match,50,Horse,Rank,12,195,0.742442654405374
+family_match,50,Pig,Rank,26,516,0.823255633255633
+family_match,50,Sheep,Rank,19,281,0.503846884110042
+main,0,Cow/cattle,Absolute,18,593,0.415471871034477
+main,0,Cow/cattle,Rank,18,593,0.467892585185434
+main,0,Goat,Absolute,13,341,0.495644708052684
+main,0,Goat,Rank,13,341,0.537970370915156
+main,0,Horse,Absolute,12,195,0.768966729745239
+main,0,Horse,Rank,12,195,0.737250364969663
+main,0,Pig,Absolute,26,516,0.36758029008029
+main,0,Pig,Rank,26,516,0.444613950863951
+main,0,Przewalski's horse,Absolute,4,32,0.788257575757576
+main,0,Przewalski's horse,Rank,4,32,0.812121212121212
+main,0,Sheep,Absolute,19,281,0.641773226773227
+main,0,Sheep,Rank,19,281,0.630786837431574
+main,0,Wild boar,Absolute,12,189,0.654655984447651
+main,0,Wild boar,Rank,12,189,0.633435712949602
+omit,0,Cow/cattle,Absolute,18,593,0.415279841770108
+omit,0,Cow/cattle,Rank,18,593,0.464883591922557
+omit,0,Goat,Absolute,12,124,0.503575336700337
+omit,0,Goat,Rank,12,124,0.550431697931698
+omit,0,Horse,Absolute,12,195,0.764353766360345
+omit,0,Horse,Rank,12,195,0.738491710125482
+omit,0,Pig,Absolute,26,516,0.372294141044141
+omit,0,Pig,Rank,26,516,0.457745541495541
+omit,0,Przewalski's horse,Absolute,4,32,0.788257575757576
+omit,0,Przewalski's horse,Rank,4,32,0.800757575757576
+omit,0,Sheep,Absolute,19,281,0.641613452337137
+omit,0,Sheep,Rank,19,281,0.642833124477861
+omit,0,Wild boar,Absolute,12,189,0.6494392336059
+omit,0,Wild boar,Rank,12,189,0.624414248303137
+phase13,0,Cow/cattle,ExtraTrees,18,593,0.48714917606806
+phase13,0,Cow/cattle,Logistic,18,593,0.437277277251304
+phase13,0,Goat,ExtraTrees,13,341,0.474857745639954
+phase13,0,Goat,Logistic,13,341,0.56732126485194
+phase13,0,Horse,ExtraTrees,12,195,0.708196970751795
+phase13,0,Horse,Logistic,12,195,0.757185361341063
+phase13,0,Pig,ExtraTrees,26,516,0.559847791097791
+phase13,0,Pig,Logistic,26,516,0.259025881525882
+phase13,0,Przewalski's horse,ExtraTrees,4,32,0.708712121212121
+phase13,0,Przewalski's horse,Logistic,4,32,0.742424242424242
+phase13,0,Sheep,ExtraTrees,19,281,0.619533952889216
+phase13,0,Sheep,Logistic,19,281,0.624583756886388
+phase13,0,Wild boar,ExtraTrees,12,189,0.606763568221902
+phase13,0,Wild boar,Logistic,12,189,0.577284718881941
+protocol_cross,0,Cow/cattle,Rank,17,522,0.493916843395987
+protocol_cross,0,Horse,Rank,10,132,0.64551295265581
+protocol_cross,0,Przewalski's horse,Rank,3,20,0.966666666666667
+protocol_cross,1,Cow/cattle,Rank,5,46,0.253974358974359
+protocol_cross,1,Horse,Rank,6,40,0.6875
+protocol_cross,1,Przewalski's horse,Rank,2,10,0.666666666666667
+protocol_same,0,Cow/cattle,Rank,17,522,0.7437262389805
+protocol_same,0,Horse,Rank,10,132,0.693927712499141
+protocol_same,0,Przewalski's horse,Rank,3,20,0.983333333333333
+protocol_same,1,Cow/cattle,Rank,5,46,0.605897435897436
+protocol_same,1,Horse,Rank,6,40,0.290509259259259
+protocol_same,1,Przewalski's horse,Rank,2,10,1
+strong,0,Cow/cattle,Absolute,18,593,0.43927694408027
+strong,0,Cow/cattle,Rank,18,593,0.461877745012844
+strong,0,Goat,Absolute,13,341,0.599988449973113
+strong,0,Goat,Rank,13,341,0.584364424487124
+strong,0,Horse,Absolute,12,195,0.758260893184139
+strong,0,Horse,Rank,12,195,0.724163338691847
+strong,0,Pig,Absolute,26,516,0.365731721981722
+strong,0,Pig,Rank,26,516,0.424460261960262
+strong,0,Przewalski's horse,Absolute,4,32,0.834848484848485
+strong,0,Przewalski's horse,Rank,4,32,0.847348484848485
+strong,0,Sheep,Absolute,19,281,0.543562307575466
+strong,0,Sheep,Rank,19,281,0.563323847205426
+strong,0,Wild boar,Absolute,12,189,0.717516668002779
+strong,0,Wild boar,Rank,12,189,0.699169272085939
+three,0,Cow/cattle,Absolute,8,343,0.534957096682899
+three,0,Cow/cattle,Rank,8,343,0.516570129789894
+three,0,Goat,Absolute,7,300,0.57261568883611
+three,0,Goat,Rank,7,300,0.530542120423803
+three,0,Horse,Absolute,9,156,0.706957784472404
+three,0,Horse,Rank,9,156,0.685706472972555
+three,0,Pig,Absolute,26,516,0.352903115403115
+three,0,Pig,Rank,26,516,0.394616448366448
+three,0,Przewalski's horse,Absolute,2,17,0.833333333333333
+three,0,Przewalski's horse,Rank,2,17,0.808333333333333
+three,0,Sheep,Absolute,8,153,0.518579822954823
+three,0,Sheep,Rank,8,153,0.42967528998779
+three,0,Wild boar,Absolute,11,181,0.638726514787121
+three,0,Wild boar,Rank,11,181,0.703075487923973
+weak,0,Cow/cattle,Absolute,18,593,0.422559128740383
+weak,0,Cow/cattle,Rank,18,593,0.468360518082
+weak,0,Goat,Absolute,13,341,0.471459174772058
+weak,0,Goat,Rank,13,341,0.502966167552057
+weak,0,Horse,Absolute,12,195,0.752240138435314
+weak,0,Horse,Rank,12,195,0.741711776284145
+weak,0,Pig,Absolute,26,516,0.364148305398305
+weak,0,Pig,Rank,26,516,0.442649156399156
+weak,0,Przewalski's horse,Absolute,4,32,0.763257575757576
+weak,0,Przewalski's horse,Rank,4,32,0.800757575757576
+weak,0,Sheep,Absolute,19,281,0.67015180725707
+weak,0,Sheep,Rank,19,281,0.634666006508112
+weak,0,Wild boar,Absolute,12,189,0.652439307092085
+weak,0,Wild boar,Rank,12,189,0.614777270055048

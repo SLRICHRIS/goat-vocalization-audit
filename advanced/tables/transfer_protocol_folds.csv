@@ -1,0 +1,87 @@
+species,trial,comparison,arm,animal_id,source,target,train_ids,train_calls,test_calls
+Cow/cattle,0,Physical to Visual / full,cross,1140,Physical,Visual / full,5,46,30
+Cow/cattle,0,Physical to Visual / full,same,1140,Visual / full,Visual / full,16,492,30
+Cow/cattle,0,Physical to Visual / full,cross,1150,Physical,Visual / full,5,46,15
+Cow/cattle,0,Physical to Visual / full,same,1150,Visual / full,Visual / full,16,507,15
+Cow/cattle,0,Physical to Visual / full,cross,1152,Physical,Visual / full,5,46,32
+Cow/cattle,0,Physical to Visual / full,same,1152,Visual / full,Visual / full,16,490,32
+Cow/cattle,0,Physical to Visual / full,cross,1160,Physical,Visual / full,5,46,47
+Cow/cattle,0,Physical to Visual / full,same,1160,Visual / full,Visual / full,16,475,47
+Cow/cattle,0,Physical to Visual / full,cross,1165,Physical,Visual / full,4,44,30
+Cow/cattle,0,Physical to Visual / full,same,1165,Visual / full,Visual / full,16,492,30
+Cow/cattle,0,Physical to Visual / full,cross,1192,Physical,Visual / full,4,41,48
+Cow/cattle,0,Physical to Visual / full,same,1192,Visual / full,Visual / full,16,474,48
+Cow/cattle,0,Physical to Visual / full,cross,1195,Physical,Visual / full,5,46,40
+Cow/cattle,0,Physical to Visual / full,same,1195,Visual / full,Visual / full,16,482,40
+Cow/cattle,0,Physical to Visual / full,cross,1207,Physical,Visual / full,5,46,4
+Cow/cattle,0,Physical to Visual / full,same,1207,Visual / full,Visual / full,16,518,4
+Cow/cattle,0,Physical to Visual / full,cross,1211,Physical,Visual / full,5,46,35
+Cow/cattle,0,Physical to Visual / full,same,1211,Visual / full,Visual / full,16,487,35
+Cow/cattle,0,Physical to Visual / full,cross,1281,Physical,Visual / full,5,46,27
+Cow/cattle,0,Physical to Visual / full,same,1281,Visual / full,Visual / full,16,495,27
+Cow/cattle,0,Physical to Visual / full,cross,2532,Physical,Visual / full,4,35,61
+Cow/cattle,0,Physical to Visual / full,same,2532,Visual / full,Visual / full,16,461,61
+Cow/cattle,0,Physical to Visual / full,cross,5986,Physical,Visual / full,4,28,35
+Cow/cattle,0,Physical to Visual / full,same,5986,Visual / full,Visual / full,16,487,35
+Cow/cattle,0,Physical to Visual / full,cross,7516,Physical,Visual / full,5,46,12
+Cow/cattle,0,Physical to Visual / full,same,7516,Visual / full,Visual / full,16,510,12
+Cow/cattle,0,Physical to Visual / full,cross,9018,Physical,Visual / full,4,36,23
+Cow/cattle,0,Physical to Visual / full,same,9018,Visual / full,Visual / full,16,499,23
+Cow/cattle,0,Physical to Visual / full,cross,9032,Physical,Visual / full,5,46,14
+Cow/cattle,0,Physical to Visual / full,same,9032,Visual / full,Visual / full,16,508,14
+Cow/cattle,0,Physical to Visual / full,cross,9036,Physical,Visual / full,5,46,65
+Cow/cattle,0,Physical to Visual / full,same,9036,Visual / full,Visual / full,16,457,65
+Cow/cattle,0,Physical to Visual / full,cross,9156,Physical,Visual / full,5,46,4
+Cow/cattle,0,Physical to Visual / full,same,9156,Visual / full,Visual / full,16,518,4
+Cow/cattle,1,Visual / full to Physical,cross,1165,Visual / full,Physical,16,492,2
+Cow/cattle,1,Visual / full to Physical,same,1165,Physical,Physical,4,44,2
+Cow/cattle,1,Visual / full to Physical,cross,1192,Visual / full,Physical,16,474,5
+Cow/cattle,1,Visual / full to Physical,same,1192,Physical,Physical,4,41,5
+Cow/cattle,1,Visual / full to Physical,cross,2532,Visual / full,Physical,16,461,11
+Cow/cattle,1,Visual / full to Physical,same,2532,Physical,Physical,4,35,11
+Cow/cattle,1,Visual / full to Physical,cross,5986,Visual / full,Physical,16,487,18
+Cow/cattle,1,Visual / full to Physical,same,5986,Physical,Physical,4,28,18
+Cow/cattle,1,Visual / full to Physical,cross,9018,Visual / full,Physical,16,499,10
+Cow/cattle,1,Visual / full to Physical,same,9018,Physical,Physical,4,36,10
+Horse,0,Individual to Group,cross,99004,Individual,Group,5,36,11
+Horse,0,Individual to Group,same,99004,Group,Group,9,121,11
+Horse,0,Individual to Group,cross,99019,Individual,Group,6,40,16
+Horse,0,Individual to Group,same,99019,Group,Group,9,116,16
+Horse,0,Individual to Group,cross,99021,Individual,Group,6,40,15
+Horse,0,Individual to Group,same,99021,Group,Group,9,117,15
+Horse,0,Individual to Group,cross,99032,Individual,Group,6,40,7
+Horse,0,Individual to Group,same,99032,Group,Group,9,125,7
+Horse,0,Individual to Group,cross,99042,Individual,Group,5,38,12
+Horse,0,Individual to Group,same,99042,Group,Group,9,120,12
+Horse,0,Individual to Group,cross,99043,Individual,Group,6,40,8
+Horse,0,Individual to Group,same,99043,Group,Group,9,124,8
+Horse,0,Individual to Group,cross,99047,Individual,Group,6,40,23
+Horse,0,Individual to Group,same,99047,Group,Group,9,109,23
+Horse,0,Individual to Group,cross,99053,Individual,Group,6,40,12
+Horse,0,Individual to Group,same,99053,Group,Group,9,120,12
+Horse,0,Individual to Group,cross,99055,Individual,Group,5,30,21
+Horse,0,Individual to Group,same,99055,Group,Group,9,111,21
+Horse,0,Individual to Group,cross,99056,Individual,Group,5,33,7
+Horse,0,Individual to Group,same,99056,Group,Group,9,125,7
+Horse,1,Group to Individual,cross,99001,Group,Individual,10,132,7
+Horse,1,Group to Individual,same,99001,Individual,Individual,5,33,7
+Horse,1,Group to Individual,cross,99004,Group,Individual,9,121,4
+Horse,1,Group to Individual,same,99004,Individual,Individual,5,36,4
+Horse,1,Group to Individual,cross,99033,Group,Individual,10,132,10
+Horse,1,Group to Individual,same,99033,Individual,Individual,5,30,10
+Horse,1,Group to Individual,cross,99042,Group,Individual,9,120,2
+Horse,1,Group to Individual,same,99042,Individual,Individual,5,38,2
+Horse,1,Group to Individual,cross,99055,Group,Individual,9,111,10
+Horse,1,Group to Individual,same,99055,Individual,Individual,5,30,10
+Horse,1,Group to Individual,cross,99056,Group,Individual,9,125,7
+Horse,1,Group to Individual,same,99056,Individual,Individual,5,33,7
+Przewalski's horse,0,Interactions to Food / separation,cross,99011,Interactions,Food / separation,2,10,9
+Przewalski's horse,0,Interactions to Food / separation,same,99011,Food / separation,Food / separation,2,11,9
+Przewalski's horse,0,Interactions to Food / separation,cross,99015,Interactions,Food / separation,2,10,2
+Przewalski's horse,0,Interactions to Food / separation,same,99015,Food / separation,Food / separation,2,18,2
+Przewalski's horse,0,Interactions to Food / separation,cross,99061,Interactions,Food / separation,1,6,9
+Przewalski's horse,0,Interactions to Food / separation,same,99061,Food / separation,Food / separation,2,11,9
+Przewalski's horse,1,Food / separation to Interactions,cross,99014,Food / separation,Interactions,3,20,6
+Przewalski's horse,1,Food / separation to Interactions,same,99014,Interactions,Interactions,1,4,6
+Przewalski's horse,1,Food / separation to Interactions,cross,99061,Food / separation,Interactions,2,11,4
+Przewalski's horse,1,Food / separation to Interactions,same,99061,Interactions,Interactions,1,6,4
