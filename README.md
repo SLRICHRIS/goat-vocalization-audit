@@ -1,8 +1,22 @@
 # Can a goat’s voice help identify social isolation?
 
+**A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
+
+[Phases 6–13](extension/README.md) · [20-page follow-up report](extension/Goat_Vocalization_Phases_6_13.pdf) · [36 follow-up figures](extension/figures/) · [Prediction tables](extension/tables/) · [Reproduce](extension/docs/methods.md)
+
+## Follow-up findings
+
+**Removing shared audio alone left much of the apparent advantage of familiar recording groups intact.** Holding the 837 Italian test files fixed, targeted removal of directly matching audio produced gaps from −0.01 to +1.37 macro F1 points versus class-matched controls. The 95% intervals included zero. Excluding linked recording groups produced larger gaps of 8.45 to 10.86 points. Source composition also changed.
+
+In the UK data, a rule based on caller ID alone reached 79.98% macro F1 for randomly split isolation and frustration recordings. Across seven species, mean ExtraTrees valence macro F1 fell from 71.73% to 65.45% when testing on unseen animals. The difference shrank to 3.42 points when animals were weighted equally. These findings limit the conclusions that can be drawn from randomly split recordings.
+
+[View the matched experiment](extension/figures/11_removal_intervals.png) · [Inspect caller holdout](extension/figures/17_context_generalisation.png) · [See all seven species](extension/figures/31_species_gaps.png) · [Open validation questions](extension/docs/pending.md)
+
+## Original audit · Phases 1–5
+
 **An exploratory analysis of 4,508 recordings from VOCAPRA and the UK goat subset of OpenFARM**
 
-[Read the 12-page report](reports/Goat_Vocalization_Findings.pdf) · [Browse all 11 figures](figures/) · [Inspect the results](results/) · [Look up a measurement](docs/MEASUREMENTS.md) · [Reproduce the analysis](docs/REPRODUCING.md)
+[Read the 12-page report](reports/Goat_Vocalization_Findings.pdf) · [Browse the original 11 figures](figures/) · [Inspect the results](results/) · [Look up a measurement](docs/MEASUREMENTS.md) · [Reproduce the analysis](docs/REPRODUCING.md)
 
 The recordings carry information about both the caller and the recording source. In the Italian archive, **158 of 837 test files** shared at least 250 milliseconds of identical audio with training files. In the UK collection, acoustic measurements matched **five of eight isolated goats** to their own food-anticipation calls, with one match expected by chance.
 

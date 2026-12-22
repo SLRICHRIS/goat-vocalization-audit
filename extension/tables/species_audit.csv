@@ -1,0 +1,8 @@
+species,files,ids,distinct_hashes,repeated_files,repeated_hashes,cross_id_hashes,cross_split_hashes,cross_valence_hashes,test_raw,test_raw_matches,unmatched,near_goat,kept,kept_ids,positive,negative
+Cow/cattle,1254,32,943,498,187,173,92,0,272,109,0,0,756,32,73,683
+Goat,361,19,361,0,0,0,0,0,59,0,0,4,357,19,93,264
+Horse,277,18,244,54,21,14,2,0,79,2,0,0,223,18,65,158
+Pig,564,30,564,0,0,0,0,0,0,,0,0,564,30,248,316
+Przewalski's horse,67,16,66,2,1,1,0,1,2,0,0,0,65,15,21,44
+Sheep,396,34,396,0,0,0,0,0,84,0,0,0,396,34,54,342
+Wild boar,262,19,251,21,10,8,0,10,0,,10,0,231,19,83,148
