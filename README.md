@@ -2,6 +2,16 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## Phases 14–18 · Filename order and the influence of individual goats
+
+[15-page report](followup/Goat_Vocalization_Phases_14_18.pdf) · [Full findings](followup/README.md) · [24 figures](followup/figures/README.md) · [47 tables](followup/tables/) · [Reproduce](followup/run.py)
+
+**The number in the Italian filename classified all 4,147 recordings correctly across grouped folds without reading audio.** In a separate audio-only experiment, holding consecutive filename numbers together reduced forest macro F1 by 8.79 points compared with 99 matched shuffles. Recall for social isolation remained near 24.7%. The archive’s numeric order has no verified link to a particular animal or recording time.
+
+For the ten UK goats with both isolation and food-frustration calls, equal-weighted balanced accuracy reached 73.45%. Omitting one goat that contributed 163 of 232 calls reduced accuracy to 59.23%. The [source swap experiment](followup/docs/exposure.md), [failed correction model](followup/docs/estimator.md) and [refit intervals](followup/docs/uncertainty.md) explain why direct tests on unseen animals and recording groups matter.
+
+## Phases 6–13 · Source overlap and caller identity
+
 [Phases 6–13](extension/README.md) · [20-page follow-up report](extension/Goat_Vocalization_Phases_6_13.pdf) · [36 follow-up figures](extension/figures/) · [Prediction tables](extension/tables/) · [Reproduce](extension/docs/methods.md)
 
 ## Follow-up findings
