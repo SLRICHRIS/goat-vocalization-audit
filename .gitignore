@@ -1,0 +1,21 @@
+# Input recordings and downloads are kept local.
+data/
+upload/
+*.zip
+*.parquet
+*.wav
+*.WAV
+*.mp3
+*.flac
+*.download
+# Local configuration and temporary files
+.env*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+.DS_Store

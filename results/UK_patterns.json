@@ -1,0 +1,123 @@
+{
+  "n_calls": 361,
+  "n_embedded": 361,
+  "incomplete_excluded": 0,
+  "features": [
+    "active_s",
+    "amp_iqr_db",
+    "amp_change_db",
+    "zcr",
+    "centroid_hz",
+    "rolloff85_hz",
+    "entropy",
+    "flatness",
+    "mfcc01",
+    "mfcc02",
+    "mfcc03",
+    "mfcc04",
+    "mfcc05",
+    "mfcc06"
+  ],
+  "z_means": [
+    0.8145606384126274,
+    6.338414318198245,
+    1.8336199003834512,
+    0.06516111604867737,
+    434.3631015208334,
+    617.5121191135734,
+    0.4733661668244503,
+    0.00854334866743824,
+    18.771667848744276,
+    0.66184754170538,
+    2.9760538668364402,
+    -1.3292617786171408,
+    0.40058894069672935,
+    -0.06168684747770182
+  ],
+  "z_sd": [
+    0.21600149191784385,
+    2.3504741291838096,
+    0.547062788037749,
+    0.02655850413471164,
+    186.68979233765597,
+    357.905180865816,
+    0.08231453009231074,
+    0.009739126615861739,
+    3.8463850183979917,
+    2.7871752962474354,
+    1.8643889437315175,
+    1.7125487378767437,
+    1.37391346441429,
+    1.3625947316483322
+  ],
+  "pca_variance_pct": [
+    35.68280146148972,
+    18.745190512338453
+  ],
+  "pca_axes": [
+    [
+      0.0036916766715090147,
+      -0.1232013595843783,
+      -0.09770208307649046,
+      0.41754404612528034,
+      0.4281142760830337,
+      0.39027193894490625,
+      0.3454085065331181,
+      0.2886897234504153,
+      -0.2871254003705921,
+      -0.26573491213585143,
+      -0.1051671391565377,
+      -0.2614419774096397,
+      -0.10863358476667782,
+      -0.13567213047347473
+    ],
+    [
+      -0.0546337605455464,
+      0.090357627093165,
+      0.3877272746994257,
+      0.08245284016671513,
+      -0.05497886402329741,
+      0.01661382700455305,
+      0.16087264337177842,
+      0.3886318879721099,
+      -0.33767434717910705,
+      0.2474874972734416,
+      0.22497523134680017,
+      0.12624244208336508,
+      0.4570940850535037,
+      0.44804715937387557
+    ]
+  ],
+  "umap_settings": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "n_components": 2,
+    "metric": "euclidean",
+    "n_jobs": 1,
+    "init": "spectral",
+    "random_state": 42,
+    "n_epochs": 500
+  },
+  "pca_trustworthiness_k15": 0.8791375043026439,
+  "umap_trustworthiness_k15": 0.930962644855677,
+  "embedding_unit": "One point per complete recording, standardized within dataset.",
+  "caution": "Maps and correlations are descriptive. Many calls share a caller. UMAP geometry does not establish biological clusters or predictive accuracy.",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "umap-learn": "0.6.1",
+    "pynndescent": "0.8.2",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0"
+  },
+  "n_three_context_goats": 8,
+  "contexts": [
+    "ShortIsolation",
+    "FoodFrustration",
+    "FoodAnticipation"
+  ],
+  "ss_method": "Unweighted two-way additive decomposition of caller by context medians. Exclude an ID per feature if any cell median is missing.",
+  "ss_caution": "Identity and context have different degrees of freedom. Residuals include interactions and sampling noise. No causal inference."
+}

@@ -1,0 +1,821 @@
+study,window,context,query,nearest,nearest_distance,correct_distance,true_rank,candidates
+IT,calls,Feed distribution,wav.3etk23bg.ingestion-766775b6cb-pcm28,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,1.9724648593829333,3.3005826067221995,9,78
+IT,calls,Feed distribution,wav.3etk23rk.ingestion-766775b6cb-4r849,wav.3etk2945.ingestion-766775b6cb-pcm28,1.5383482713387833,2.676949760497459,10,78
+IT,calls,Feed distribution,wav.3etk24ar.ingestion-766775b6cb-f8lrc,wav.3g1bs5oe.ingestion-6c6c958649-b6tr7,1.7223894589922482,2.1301928946950537,8,78
+IT,calls,Feed distribution,wav.3etk24u6.ingestion-766775b6cb-4r849,wav.3etk24u6.ingestion-766775b6cb-4r849,1.4114312563657183,1.4114312563657183,1,78
+IT,calls,Feed distribution,wav.3etk24ul.ingestion-766775b6cb-f8lrc,wav.3etk25sr.ingestion-766775b6cb-pcm28,1.7081488449553899,3.0048137835826276,14,78
+IT,calls,Feed distribution,wav.3etk25sr.ingestion-766775b6cb-pcm28,wav.3etk25sr.ingestion-766775b6cb-pcm28,1.0037929120176015,1.0037929120176015,1,78
+IT,calls,Feed distribution,wav.3etk27hk.ingestion-766775b6cb-f8lrc,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,2.0227434953906696,4.280058306494379,17,78
+IT,calls,Feed distribution,wav.3etk287l.ingestion-766775b6cb-pcm28,wav.3g1bs6du.ingestion-6c6c958649-qxpbt,1.8436720230260328,2.894141915872836,18,78
+IT,calls,Feed distribution,wav.3etk2945.ingestion-766775b6cb-pcm28,wav.3g1bs6ge.ingestion-6c6c958649-2mxjb,1.419941695347085,2.974391137366831,43,78
+IT,calls,Feed distribution,wav.3etk29gd.ingestion-766775b6cb-f8lrc,wav.3etk2bur.ingestion-766775b6cb-4r849,2.319501817389247,2.444407947213002,6,78
+IT,calls,Feed distribution,wav.3etk29h8.ingestion-766775b6cb-4r849,wav.3etk29vo.ingestion-766775b6cb-pcm28,1.9001524518244708,1.9369641553749,2,78
+IT,calls,Feed distribution,wav.3etk29vo.ingestion-766775b6cb-pcm28,wav.3etk23bg.ingestion-766775b6cb-pcm28,1.8553044936515046,2.4032312378825504,8,78
+IT,calls,Feed distribution,wav.3etk2a9l.ingestion-766775b6cb-4r849,wav.3g1bs5fn.ingestion-6c6c958649-b6tr7,2.3981900268228222,7.070815987762979,76,78
+IT,calls,Feed distribution,wav.3etk2b2o.ingestion-766775b6cb-f8lrc,wav.3etk2b2o.ingestion-766775b6cb-f8lrc,1.2550393656872112,1.2550393656872112,1,78
+IT,calls,Feed distribution,wav.3etk2bur.ingestion-766775b6cb-4r849,wav.3etk2hkc.ingestion-766775b6cb-f8lrc,2.8313405033225165,2.9879757028910343,2,78
+IT,calls,Feed distribution,wav.3etk2cg8.ingestion-766775b6cb-4r849,wav.3etk2eo5.ingestion-766775b6cb-pcm28,1.2323867062812048,1.8935485336439124,6,78
+IT,calls,Feed distribution,wav.3etk2dsk.ingestion-766775b6cb-pcm28,wav.3etk2dsk.ingestion-766775b6cb-pcm28,2.456262068188189,2.456262068188189,1,78
+IT,calls,Feed distribution,wav.3etk2eo5.ingestion-766775b6cb-pcm28,wav.3etk2eo5.ingestion-766775b6cb-pcm28,0.9652111591779847,0.9652111591779847,1,78
+IT,calls,Feed distribution,wav.3etk2fjv.ingestion-766775b6cb-pcm28,wav.3etk2fjv.ingestion-766775b6cb-pcm28,1.4951269579581588,1.4951269579581588,1,78
+IT,calls,Feed distribution,wav.3etk2fqd.ingestion-766775b6cb-f8lrc,wav.3etk2fqd.ingestion-766775b6cb-f8lrc,1.061640111633739,1.061640111633739,1,78
+IT,calls,Feed distribution,wav.3etk2hkc.ingestion-766775b6cb-f8lrc,wav.3g1bs5oe.ingestion-6c6c958649-b6tr7,2.114061075567291,2.6976383557173724,5,78
+IT,calls,Feed distribution,wav.3etk2ir9.ingestion-766775b6cb-f8lrc,wav.3etk2ir9.ingestion-766775b6cb-f8lrc,1.4071156497012196,1.4071156497012196,1,78
+IT,calls,Feed distribution,wav.3etk3n0g.ingestion-766775b6cb-f8lrc,wav.3etk3puj.ingestion-766775b6cb-f8lrc,1.2731893479456897,1.4241722094216358,2,78
+IT,calls,Feed distribution,wav.3etk3puj.ingestion-766775b6cb-f8lrc,wav.3etk9s54.ingestion-766775b6cb-4r849,1.704039123090631,2.6887858649945526,24,78
+IT,calls,Feed distribution,wav.3etk3ruo.ingestion-766775b6cb-4r849,wav.3etk3ruo.ingestion-766775b6cb-4r849,0.9711964808835744,0.9711964808835744,1,78
+IT,calls,Feed distribution,wav.3etk40h1.ingestion-766775b6cb-f8lrc,wav.3etk40h1.ingestion-766775b6cb-f8lrc,1.5806644388224735,1.5806644388224735,1,78
+IT,calls,Feed distribution,wav.3etk413d.ingestion-766775b6cb-pcm28,wav.3etk413d.ingestion-766775b6cb-pcm28,1.3067503711839592,1.3067503711839592,1,78
+IT,calls,Feed distribution,wav.3etk41da.ingestion-766775b6cb-pcm28,wav.3etk41da.ingestion-766775b6cb-pcm28,1.021333708562414,1.021333708562414,1,78
+IT,calls,Feed distribution,wav.3etk4684.ingestion-766775b6cb-4r849,wav.3etk4684.ingestion-766775b6cb-4r849,0.6414847326666229,0.6414847326666229,1,78
+IT,calls,Feed distribution,wav.3etk4arr.ingestion-766775b6cb-f8lrc,wav.3etk4arr.ingestion-766775b6cb-f8lrc,3.0217018511010174,3.0217018511010174,1,78
+IT,calls,Feed distribution,wav.3etk4dso.ingestion-766775b6cb-f8lrc,wav.3etk4dso.ingestion-766775b6cb-f8lrc,0.8284626792270897,0.8284626792270897,1,78
+IT,calls,Feed distribution,wav.3etk4fj0.ingestion-766775b6cb-f8lrc,wav.3etk4fj0.ingestion-766775b6cb-f8lrc,1.2263980356547513,1.2263980356547513,1,78
+IT,calls,Feed distribution,wav.3etk4g7g.ingestion-766775b6cb-4r849,wav.3etk9oi4.ingestion-766775b6cb-4r849,1.4080899541140353,1.5397934104687259,3,78
+IT,calls,Feed distribution,wav.3etk4v5v.ingestion-766775b6cb-pcm28,wav.3g1bs18p.ingestion-6c6c958649-2mxjb,1.0802127572126095,1.1488476545519186,2,78
+IT,calls,Feed distribution,wav.3etk9n5a.ingestion-766775b6cb-4r849,wav.3etk9n5a.ingestion-766775b6cb-4r849,1.9621201181858783,1.9621201181858783,1,78
+IT,calls,Feed distribution,wav.3etk9oi4.ingestion-766775b6cb-4r849,wav.3etk4g7g.ingestion-766775b6cb-4r849,1.089813303327101,1.2321828543151392,3,78
+IT,calls,Feed distribution,wav.3etk9qm2.ingestion-766775b6cb-f8lrc,wav.3etk9qm2.ingestion-766775b6cb-f8lrc,0.9818368280464003,0.9818368280464003,1,78
+IT,calls,Feed distribution,wav.3etk9s54.ingestion-766775b6cb-4r849,wav.3etk9oi4.ingestion-766775b6cb-4r849,1.38580820041657,1.743142858064262,3,78
+IT,calls,Feed distribution,wav.3etk9tg0.ingestion-766775b6cb-pcm28,wav.3etk9tg0.ingestion-766775b6cb-pcm28,0.918004830032074,0.918004830032074,1,78
+IT,calls,Feed distribution,wav.3etk9tmc.ingestion-766775b6cb-pcm28,wav.3etk9tmc.ingestion-766775b6cb-pcm28,1.4832214816243625,1.4832214816243625,1,78
+IT,calls,Feed distribution,wav.3etka14q.ingestion-766775b6cb-f8lrc,wav.3etka14q.ingestion-766775b6cb-f8lrc,1.0914563657707275,1.0914563657707275,1,78
+IT,calls,Feed distribution,wav.3etka194.ingestion-766775b6cb-4r849,wav.3etka194.ingestion-766775b6cb-4r849,0.7701933813943264,0.7701933813943264,1,78
+IT,calls,Feed distribution,wav.3g1bru4t.ingestion-6c6c958649-qxpbt,wav.3g1bru4t.ingestion-6c6c958649-qxpbt,2.182430812347533,2.182430812347533,1,78
+IT,calls,Feed distribution,wav.3g1bruda.ingestion-6c6c958649-qxpbt,wav.3etk24u6.ingestion-766775b6cb-4r849,2.192215680232084,4.024566368321622,23,78
+IT,calls,Feed distribution,wav.3g1brv7d.ingestion-6c6c958649-qxpbt,wav.3g1brv7d.ingestion-6c6c958649-qxpbt,0.6466005776750671,0.6466005776750671,1,78
+IT,calls,Feed distribution,wav.3g1bs058.ingestion-6c6c958649-2mxjb,wav.3etk4v5v.ingestion-766775b6cb-pcm28,2.4317634245938295,3.1728438265295043,12,78
+IT,calls,Feed distribution,wav.3g1bs08q.ingestion-6c6c958649-b6tr7,wav.3etk23rk.ingestion-766775b6cb-4r849,1.5438914368195604,1.663992898005242,2,78
+IT,calls,Feed distribution,wav.3g1bs0rr.ingestion-6c6c958649-qxpbt,wav.3g1bs0rr.ingestion-6c6c958649-qxpbt,1.487197910635338,1.487197910635338,1,78
+IT,calls,Feed distribution,wav.3g1bs181.ingestion-6c6c958649-b6tr7,wav.3g1bs3jv.ingestion-6c6c958649-2mxjb,1.2197814746931253,3.6411823176157494,39,78
+IT,calls,Feed distribution,wav.3g1bs18p.ingestion-6c6c958649-2mxjb,wav.3g1bs18p.ingestion-6c6c958649-2mxjb,1.461537741572716,1.461537741572716,1,78
+IT,calls,Feed distribution,wav.3g1bs19h.ingestion-6c6c958649-2mxjb,wav.3g1bs1bm.ingestion-6c6c958649-2mxjb,0.6628429220277524,1.4221824145301272,3,78
+IT,calls,Feed distribution,wav.3g1bs1bm.ingestion-6c6c958649-2mxjb,wav.3etk4fj0.ingestion-766775b6cb-f8lrc,1.350075403087794,2.09082496450182,6,78
+IT,calls,Feed distribution,wav.3g1bs28g.ingestion-6c6c958649-qxpbt,wav.3g1bs28g.ingestion-6c6c958649-qxpbt,1.4417321495243403,1.4417321495243403,1,78
+IT,calls,Feed distribution,wav.3g1bs2bp.ingestion-6c6c958649-qxpbt,wav.3g1bs2bp.ingestion-6c6c958649-qxpbt,1.034527571591599,1.034527571591599,1,78
+IT,calls,Feed distribution,wav.3g1bs2i0.ingestion-6c6c958649-2mxjb,wav.3g1bs4k0.ingestion-6c6c958649-qxpbt,1.5148168677218412,1.571061181538207,2,78
+IT,calls,Feed distribution,wav.3g1bs2it.ingestion-6c6c958649-qxpbt,wav.3g1bs2it.ingestion-6c6c958649-qxpbt,1.70872283656351,1.70872283656351,1,78
+IT,calls,Feed distribution,wav.3g1bs2mc.ingestion-6c6c958649-2mxjb,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,1.4424853273754086,2.176371450306937,11,78
+IT,calls,Feed distribution,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,1.8999332857622548,1.8999332857622548,1,78
+IT,calls,Feed distribution,wav.3g1bs314.ingestion-6c6c958649-b6tr7,wav.3etk27hk.ingestion-766775b6cb-f8lrc,2.4529544740267193,5.871570174250974,46,78
+IT,calls,Feed distribution,wav.3g1bs38v.ingestion-6c6c958649-qxpbt,wav.3g1bs38v.ingestion-6c6c958649-qxpbt,1.7329147286144686,1.7329147286144686,1,78
+IT,calls,Feed distribution,wav.3g1bs3fg.ingestion-6c6c958649-b6tr7,wav.3etk2cg8.ingestion-766775b6cb-4r849,1.290792759388483,3.039755033177407,49,78
+IT,calls,Feed distribution,wav.3g1bs3jv.ingestion-6c6c958649-2mxjb,wav.3etk25sr.ingestion-766775b6cb-pcm28,1.191819554652198,4.428883579375098,50,78
+IT,calls,Feed distribution,wav.3g1bs4k0.ingestion-6c6c958649-qxpbt,wav.3etk23rk.ingestion-766775b6cb-4r849,0.5865947890718299,3.561811634276776,57,78
+IT,calls,Feed distribution,wav.3g1bs4vo.ingestion-6c6c958649-qxpbt,wav.3g1bs6ge.ingestion-6c6c958649-2mxjb,1.4924470464227981,2.233961817945139,12,78
+IT,calls,Feed distribution,wav.3g1bs4vr.ingestion-6c6c958649-qxpbt,wav.3g1bs4vr.ingestion-6c6c958649-qxpbt,2.012192900557291,2.012192900557291,1,78
+IT,calls,Feed distribution,wav.3g1bs571.ingestion-6c6c958649-b6tr7,wav.3g1bs314.ingestion-6c6c958649-b6tr7,1.0947736653709825,3.2932992084754584,41,78
+IT,calls,Feed distribution,wav.3g1bs578.ingestion-6c6c958649-b6tr7,wav.3g1bs578.ingestion-6c6c958649-b6tr7,1.8661341092112558,1.8661341092112558,1,78
+IT,calls,Feed distribution,wav.3g1bs598.ingestion-6c6c958649-2mxjb,wav.3g1bs6ge.ingestion-6c6c958649-2mxjb,1.0804292265184723,2.2761973567316196,14,78
+IT,calls,Feed distribution,wav.3g1bs5d1.ingestion-6c6c958649-2mxjb,wav.3etk23rk.ingestion-766775b6cb-4r849,1.4775503747066108,1.926229009586689,8,78
+IT,calls,Feed distribution,wav.3g1bs5fn.ingestion-6c6c958649-b6tr7,wav.3g1bs5fn.ingestion-6c6c958649-b6tr7,1.3353932306866148,1.3353932306866148,1,78
+IT,calls,Feed distribution,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,1.874687662304261,1.874687662304261,1,78
+IT,calls,Feed distribution,wav.3g1bs5oe.ingestion-6c6c958649-b6tr7,wav.3g1bs3jv.ingestion-6c6c958649-2mxjb,1.6506113436161935,2.4813215560314843,15,78
+IT,calls,Feed distribution,wav.3g1bs5v1.ingestion-6c6c958649-b6tr7,wav.3g1bs598.ingestion-6c6c958649-2mxjb,1.8561812825284478,2.1163391110682093,5,78
+IT,calls,Feed distribution,wav.3g1bs65s.ingestion-6c6c958649-qxpbt,wav.3etk24ul.ingestion-766775b6cb-f8lrc,1.4492451657260201,2.5087953533184826,14,78
+IT,calls,Feed distribution,wav.3g1bs6du.ingestion-6c6c958649-qxpbt,wav.3etk23rk.ingestion-766775b6cb-4r849,1.0070926855170343,1.294543838795264,4,78
+IT,calls,Feed distribution,wav.3g1bs6e4.ingestion-6c6c958649-qxpbt,wav.3etk41da.ingestion-766775b6cb-pcm28,1.7207141042201917,3.3235594115011047,33,78
+IT,calls,Feed distribution,wav.3g1bs6gb.ingestion-6c6c958649-b6tr7,wav.3g1bs6e4.ingestion-6c6c958649-qxpbt,1.029607056623291,1.480977127313038,5,78
+IT,calls,Feed distribution,wav.3g1bs6ge.ingestion-6c6c958649-2mxjb,wav.3g1bs5oe.ingestion-6c6c958649-b6tr7,1.655672325990989,2.6893210924582105,28,78
+IT,calls,Heat,wav.3etjb08k.ingestion-766775b6cb-pcm28,wav.3etjb14r.ingestion-766775b6cb-pcm28,1.7028104187461925,3.2716403031940366,7,98
+IT,calls,Heat,wav.3etjb0jr.ingestion-766775b6cb-pcm28,wav.3etjb0jr.ingestion-766775b6cb-pcm28,1.3108925587281646,1.3108925587281646,1,98
+IT,calls,Heat,wav.3etjb0ks.ingestion-766775b6cb-4r849,wav.3etjb0ks.ingestion-766775b6cb-4r849,1.1712254100557444,1.1712254100557444,1,98
+IT,calls,Heat,wav.3etjb14r.ingestion-766775b6cb-pcm28,wav.3etjb14r.ingestion-766775b6cb-pcm28,1.073222420445218,1.073222420445218,1,98
+IT,calls,Heat,wav.3etjb1am.ingestion-766775b6cb-4r849,wav.3etjb1nb.ingestion-766775b6cb-pcm28,1.5409313440870416,3.0728522223183856,20,98
+IT,calls,Heat,wav.3etjb1hv.ingestion-766775b6cb-4r849,wav.3etjb1hv.ingestion-766775b6cb-4r849,1.2065990728195526,1.2065990728195526,1,98
+IT,calls,Heat,wav.3etjb1iv.ingestion-766775b6cb-f8lrc,wav.3etjb1hv.ingestion-766775b6cb-4r849,1.3751214943579582,1.727516955260914,3,98
+IT,calls,Heat,wav.3etjb1nb.ingestion-766775b6cb-pcm28,wav.3etjm8la.ingestion-766775b6cb-f8lrc,1.130856668038763,2.0563719349754237,3,98
+IT,calls,Heat,wav.3etjb210.ingestion-766775b6cb-pcm28,wav.3etjb210.ingestion-766775b6cb-pcm28,1.1221944723859405,1.1221944723859405,1,98
+IT,calls,Heat,wav.3etjb221.ingestion-766775b6cb-f8lrc,wav.3etjb4rb.ingestion-766775b6cb-4r849,1.7674694217179336,2.371281390865976,6,98
+IT,calls,Heat,wav.3etjb2cs.ingestion-766775b6cb-f8lrc,wav.3etjb31o.ingestion-766775b6cb-4r849,1.0468481575297777,2.6579009360090815,17,98
+IT,calls,Heat,wav.3etjb2mf.ingestion-766775b6cb-4r849,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,1.3370249271531467,1.5819167276966863,6,98
+IT,calls,Heat,wav.3etjb2th.ingestion-766775b6cb-f8lrc,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,0.7687448384303636,0.9943700899735849,2,98
+IT,calls,Heat,wav.3etjb31o.ingestion-766775b6cb-4r849,wav.3etjb672.ingestion-766775b6cb-4r849,1.276033876527229,2.4110370368106326,8,98
+IT,calls,Heat,wav.3etjb3cb.ingestion-766775b6cb-f8lrc,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,1.1363863012763014,1.7055287232297598,6,98
+IT,calls,Heat,wav.3etjb3ib.ingestion-766775b6cb-pcm28,wav.3etjmfsq.ingestion-766775b6cb-pcm28,1.3754737910372437,2.2851743775025315,7,98
+IT,calls,Heat,wav.3etjb3oc.ingestion-766775b6cb-4r849,wav.3etjb1am.ingestion-766775b6cb-4r849,1.5654771931974425,2.0080206232702174,4,98
+IT,calls,Heat,wav.3etjb4ct.ingestion-766775b6cb-pcm28,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,2.1548425102281525,2.6457361252780536,6,98
+IT,calls,Heat,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,wav.3etjb31o.ingestion-766775b6cb-4r849,1.3300963269979305,1.8143572276073663,5,98
+IT,calls,Heat,wav.3etjb4ls.ingestion-766775b6cb-pcm28,wav.3etjb672.ingestion-766775b6cb-4r849,1.4633846233896608,2.6749388630537156,4,98
+IT,calls,Heat,wav.3etjb4rb.ingestion-766775b6cb-4r849,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,1.6116474385670176,1.791047341283707,4,98
+IT,calls,Heat,wav.3etjb541.ingestion-766775b6cb-f8lrc,wav.3etjb2cs.ingestion-766775b6cb-f8lrc,0.9413247097998267,2.3228906780356624,8,98
+IT,calls,Heat,wav.3etjb594.ingestion-766775b6cb-4r849,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,1.0803849794809393,1.7648545547417696,3,98
+IT,calls,Heat,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,2.4736217827712226,2.4736217827712226,1,98
+IT,calls,Heat,wav.3etjb672.ingestion-766775b6cb-4r849,wav.3etjb672.ingestion-766775b6cb-4r849,1.4254351524690212,1.4254351524690212,1,98
+IT,calls,Heat,wav.3etjb760.ingestion-766775b6cb-pcm28,wav.3etjb9gm.ingestion-766775b6cb-pcm28,1.393793240854432,1.8293457925575953,12,98
+IT,calls,Heat,wav.3etjb7bj.ingestion-766775b6cb-f8lrc,wav.3etjb7bj.ingestion-766775b6cb-f8lrc,1.2773111944362523,1.2773111944362523,1,98
+IT,calls,Heat,wav.3etjb85q.ingestion-766775b6cb-pcm28,wav.3etjbeu9.ingestion-766775b6cb-pcm28,1.8064499955240174,2.29556587271493,3,98
+IT,calls,Heat,wav.3etjb8d8.ingestion-766775b6cb-pcm28,wav.3etjbi3j.ingestion-766775b6cb-pcm28,1.6741219075386233,3.562727076046232,61,98
+IT,calls,Heat,wav.3etjb8qa.ingestion-766775b6cb-4r849,wav.3etjbi3j.ingestion-766775b6cb-pcm28,1.8159549157222241,4.245123160149751,78,98
+IT,calls,Heat,wav.3etjb8tu.ingestion-766775b6cb-pcm28,wav.3etjb9i5.ingestion-766775b6cb-f8lrc,1.6621225939769662,2.945258432469308,33,98
+IT,calls,Heat,wav.3etjb9gm.ingestion-766775b6cb-pcm28,wav.3etjb9og.ingestion-766775b6cb-pcm28,0.8751386559502087,2.2022732801451474,14,98
+IT,calls,Heat,wav.3etjb9i5.ingestion-766775b6cb-f8lrc,wav.3etjb9gm.ingestion-766775b6cb-pcm28,2.1732608550900667,2.1917516844988287,2,98
+IT,calls,Heat,wav.3etjb9og.ingestion-766775b6cb-pcm28,wav.3etjbhl8.ingestion-766775b6cb-pcm28,2.285493958579818,3.467691686727604,48,98
+IT,calls,Heat,wav.3etjbbdt.ingestion-766775b6cb-pcm28,wav.3etjbif0.ingestion-766775b6cb-pcm28,1.8779722610075082,2.2119129260301196,4,98
+IT,calls,Heat,wav.3etjbd50.ingestion-766775b6cb-pcm28,wav.3etjbd50.ingestion-766775b6cb-pcm28,0.9640835816874238,0.9640835816874238,1,98
+IT,calls,Heat,wav.3etjbdk6.ingestion-766775b6cb-f8lrc,wav.3etjboi2.ingestion-766775b6cb-f8lrc,1.6987705656595722,3.1826120190802034,6,98
+IT,calls,Heat,wav.3etjbeq9.ingestion-766775b6cb-pcm28,wav.3etjbeq9.ingestion-766775b6cb-pcm28,1.0924115463932906,1.0924115463932906,1,98
+IT,calls,Heat,wav.3etjbeu9.ingestion-766775b6cb-pcm28,wav.3etjb9gm.ingestion-766775b6cb-pcm28,1.7377511376834758,2.753524561814547,25,98
+IT,calls,Heat,wav.3etjbfk5.ingestion-766775b6cb-pcm28,wav.3etjbd50.ingestion-766775b6cb-pcm28,1.4450897351103171,1.6266188224777045,4,98
+IT,calls,Heat,wav.3etjbh1l.ingestion-766775b6cb-pcm28,wav.3etjm8la.ingestion-766775b6cb-f8lrc,1.4136541262935176,2.4455348790709546,7,98
+IT,calls,Heat,wav.3etjbhl8.ingestion-766775b6cb-pcm28,wav.3etjb9i5.ingestion-766775b6cb-f8lrc,1.7731844998423378,1.9761059845665239,2,98
+IT,calls,Heat,wav.3etjbi3j.ingestion-766775b6cb-pcm28,wav.3etjbeq9.ingestion-766775b6cb-pcm28,0.8361939280461071,2.3854470602425386,22,98
+IT,calls,Heat,wav.3etjbicf.ingestion-766775b6cb-f8lrc,wav.3etjbicf.ingestion-766775b6cb-f8lrc,0.837115651420331,0.837115651420331,1,98
+IT,calls,Heat,wav.3etjbif0.ingestion-766775b6cb-pcm28,wav.3etjb9gm.ingestion-766775b6cb-pcm28,0.9275048500407754,1.9181672157487302,14,98
+IT,calls,Heat,wav.3etjbk0k.ingestion-766775b6cb-pcm28,wav.3etjbfk5.ingestion-766775b6cb-pcm28,0.8509754024034831,0.9182936613906144,2,98
+IT,calls,Heat,wav.3etjbk7m.ingestion-766775b6cb-pcm28,wav.3etjbk7m.ingestion-766775b6cb-pcm28,1.9467838473960053,1.9467838473960053,1,98
+IT,calls,Heat,wav.3etjbks7.ingestion-766775b6cb-4r849,wav.3etjbks7.ingestion-766775b6cb-4r849,1.3351399548365017,1.3351399548365017,1,98
+IT,calls,Heat,wav.3etjblkr.ingestion-766775b6cb-pcm28,wav.3etjbnuc.ingestion-766775b6cb-4r849,1.1200953974772707,4.358497773852524,68,98
+IT,calls,Heat,wav.3etjbllc.ingestion-766775b6cb-f8lrc,wav.3etjbllc.ingestion-766775b6cb-f8lrc,1.3199709119783634,1.3199709119783634,1,98
+IT,calls,Heat,wav.3etjbmdo.ingestion-766775b6cb-f8lrc,wav.3etjbnuc.ingestion-766775b6cb-4r849,1.190588804129328,2.7304254504003405,14,98
+IT,calls,Heat,wav.3etjbmrf.ingestion-766775b6cb-pcm28,wav.3etjbmrf.ingestion-766775b6cb-pcm28,1.3564060775436457,1.3564060775436457,1,98
+IT,calls,Heat,wav.3etjbms0.ingestion-766775b6cb-f8lrc,wav.3etjbp56.ingestion-766775b6cb-pcm28,1.2121174723999693,2.2005594239248407,12,98
+IT,calls,Heat,wav.3etjbn1f.ingestion-766775b6cb-4r849,wav.3etjbsje.ingestion-766775b6cb-f8lrc,0.8115247645763723,1.4043459566581238,9,98
+IT,calls,Heat,wav.3etjbnh6.ingestion-766775b6cb-pcm28,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,1.543293175825196,2.4468998481691915,14,98
+IT,calls,Heat,wav.3etjbnt9.ingestion-766775b6cb-pcm28,wav.3etjbmdo.ingestion-766775b6cb-f8lrc,1.9791206433921993,2.21258659443098,5,98
+IT,calls,Heat,wav.3etjbnuc.ingestion-766775b6cb-4r849,wav.3etjbnuc.ingestion-766775b6cb-4r849,1.534405291797279,1.534405291797279,1,98
+IT,calls,Heat,wav.3etjboco.ingestion-766775b6cb-pcm28,wav.3etjbq42.ingestion-766775b6cb-pcm28,1.1309143747994512,2.518015065800549,31,98
+IT,calls,Heat,wav.3etjboi2.ingestion-766775b6cb-f8lrc,wav.3etjbif0.ingestion-766775b6cb-pcm28,1.80370324533578,1.8094435287993083,2,98
+IT,calls,Heat,wav.3etjbosj.ingestion-766775b6cb-4r849,wav.3etjbr46.ingestion-766775b6cb-pcm28,1.308731599787496,1.5242730332508216,5,98
+IT,calls,Heat,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,1.6484077284435377,1.6484077284435377,1,98
+IT,calls,Heat,wav.3etjbp56.ingestion-766775b6cb-pcm28,wav.3etjmhca.ingestion-766775b6cb-4r849,2.069044076557173,3.176073408267122,17,98
+IT,calls,Heat,wav.3etjbp86.ingestion-766775b6cb-f8lrc,wav.3etjbnt9.ingestion-766775b6cb-pcm28,2.7983042598206618,3.906190483428865,29,98
+IT,calls,Heat,wav.3etjbpr9.ingestion-766775b6cb-f8lrc,wav.3etjbks7.ingestion-766775b6cb-4r849,2.037268945756658,2.7378048266615287,15,98
+IT,calls,Heat,wav.3etjbq38.ingestion-766775b6cb-4r849,wav.3etjbq38.ingestion-766775b6cb-4r849,0.9653837671355958,0.9653837671355958,1,98
+IT,calls,Heat,wav.3etjbq42.ingestion-766775b6cb-pcm28,wav.3etjbr46.ingestion-766775b6cb-pcm28,1.472172152155828,2.316036009215412,14,98
+IT,calls,Heat,wav.3etjbq69.ingestion-766775b6cb-4r849,wav.3etjbq89.ingestion-766775b6cb-f8lrc,2.1706609076467185,3.235041181663781,9,98
+IT,calls,Heat,wav.3etjbq89.ingestion-766775b6cb-f8lrc,wav.3etjbnuc.ingestion-766775b6cb-4r849,0.969619759357963,1.0662165764807259,2,98
+IT,calls,Heat,wav.3etjbr0j.ingestion-766775b6cb-f8lrc,wav.3etjbr0j.ingestion-766775b6cb-f8lrc,0.5772357125368145,0.5772357125368145,1,98
+IT,calls,Heat,wav.3etjbr46.ingestion-766775b6cb-pcm28,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,1.516254587844299,1.59097871333155,3,98
+IT,calls,Heat,wav.3etjbrag.ingestion-766775b6cb-4r849,wav.3etjbosj.ingestion-766775b6cb-4r849,1.065073456407827,2.304854039697838,19,98
+IT,calls,Heat,wav.3etjbrpu.ingestion-766775b6cb-pcm28,wav.3etjbrpu.ingestion-766775b6cb-pcm28,1.3071013242972054,1.3071013242972054,1,98
+IT,calls,Heat,wav.3etjbsec.ingestion-766775b6cb-4r849,wav.3etjbtn2.ingestion-766775b6cb-f8lrc,1.0698240158949444,1.2597968010532576,2,98
+IT,calls,Heat,wav.3etjbsje.ingestion-766775b6cb-f8lrc,wav.3etjbhl8.ingestion-766775b6cb-pcm28,1.4790644277633442,2.675837121199726,34,98
+IT,calls,Heat,wav.3etjbsuf.ingestion-766775b6cb-pcm28,wav.3etjb3ib.ingestion-766775b6cb-pcm28,1.7644549494368318,2.97032452536291,37,98
+IT,calls,Heat,wav.3etjbtn2.ingestion-766775b6cb-f8lrc,wav.3etjbsec.ingestion-766775b6cb-4r849,1.0645725389390674,1.264740632711756,2,98
+IT,calls,Heat,wav.3etjbtoi.ingestion-766775b6cb-4r849,wav.3etjbtoi.ingestion-766775b6cb-4r849,1.1789409969703424,1.1789409969703424,1,98
+IT,calls,Heat,wav.3etjbukd.ingestion-766775b6cb-f8lrc,wav.3etjm1s9.ingestion-766775b6cb-4r849,1.5195629102012431,1.5384061392071797,3,98
+IT,calls,Heat,wav.3etjm0qb.ingestion-766775b6cb-f8lrc,wav.3etjbsec.ingestion-766775b6cb-4r849,2.155363892423865,2.2946743889815755,5,98
+IT,calls,Heat,wav.3etjm1s9.ingestion-766775b6cb-4r849,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,1.6961784159809954,1.8392860847055688,3,98
+IT,calls,Heat,wav.3etjm4eg.ingestion-766775b6cb-pcm28,wav.3etjmfl3.ingestion-766775b6cb-f8lrc,2.028825977079178,3.9707668169067225,51,98
+IT,calls,Heat,wav.3etjm6b7.ingestion-766775b6cb-f8lrc,wav.3etjboi2.ingestion-766775b6cb-f8lrc,1.2639681263242002,3.3530942131867314,43,98
+IT,calls,Heat,wav.3etjm8la.ingestion-766775b6cb-f8lrc,wav.3etjm8la.ingestion-766775b6cb-f8lrc,0.8483755957347152,0.8483755957347152,1,98
+IT,calls,Heat,wav.3etjm933.ingestion-766775b6cb-4r849,wav.3etjm933.ingestion-766775b6cb-4r849,2.8713156048034,2.8713156048034,1,98
+IT,calls,Heat,wav.3etjm9tc.ingestion-766775b6cb-f8lrc,wav.3etjm933.ingestion-766775b6cb-4r849,3.6747721304822054,4.104289778196258,2,98
+IT,calls,Heat,wav.3etjmbet.ingestion-766775b6cb-pcm28,wav.3etjm933.ingestion-766775b6cb-4r849,2.5998832744015807,4.421873827279436,12,98
+IT,calls,Heat,wav.3etjmbfe.ingestion-766775b6cb-4r849,wav.3etjb7bj.ingestion-766775b6cb-f8lrc,1.8831647616090146,3.4016188330450574,40,98
+IT,calls,Heat,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,1.048870732778231,1.048870732778231,1,98
+IT,calls,Heat,wav.3etjmcgv.ingestion-766775b6cb-4r849,wav.3etjbeu9.ingestion-766775b6cb-pcm28,2.75140534188421,3.9586347976458036,5,98
+IT,calls,Heat,wav.3etjmcsj.ingestion-766775b6cb-f8lrc,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,2.417441158577886,4.245444981283481,34,98
+IT,calls,Heat,wav.3etjmd8j.ingestion-766775b6cb-f8lrc,wav.3etjmd8j.ingestion-766775b6cb-f8lrc,2.5224183944579277,2.5224183944579277,1,98
+IT,calls,Heat,wav.3etjmdqv.ingestion-766775b6cb-f8lrc,wav.3etjmhca.ingestion-766775b6cb-4r849,1.6067565278217815,3.4030567953331103,5,98
+IT,calls,Heat,wav.3etjmf6j.ingestion-766775b6cb-4r849,wav.3etjmf6j.ingestion-766775b6cb-4r849,0.9130136757315583,0.9130136757315583,1,98
+IT,calls,Heat,wav.3etjmfbh.ingestion-766775b6cb-4r849,wav.3etjbtn2.ingestion-766775b6cb-f8lrc,1.9431762644884982,3.3012119232755777,22,98
+IT,calls,Heat,wav.3etjmfl3.ingestion-766775b6cb-f8lrc,wav.3etjmfl3.ingestion-766775b6cb-f8lrc,1.2245885808391237,1.2245885808391237,1,98
+IT,calls,Heat,wav.3etjmfsq.ingestion-766775b6cb-pcm28,wav.3etjmfsq.ingestion-766775b6cb-pcm28,1.4586676016354168,1.4586676016354168,1,98
+IT,calls,Heat,wav.3etjmgk9.ingestion-766775b6cb-f8lrc,wav.3etjmbfe.ingestion-766775b6cb-4r849,2.405144914024725,4.970096805696053,81,98
+IT,calls,Heat,wav.3etjmhca.ingestion-766775b6cb-4r849,wav.3etjmfbh.ingestion-766775b6cb-4r849,2.9185742451510985,4.094415068278826,16,98
+IT,calls,Injury or death,wav.3g1c0mto.ingestion-6c6c958649-b6tr7,wav.3h617efn.ingestion-57d4dcd5f5-87xdh,4.736978984170424,8.106156960197042,26,27
+IT,calls,Injury or death,wav.3g1c0n9m.ingestion-6c6c958649-b6tr7,wav.3g1c0n9m.ingestion-6c6c958649-b6tr7,1.5251235076644725,1.5251235076644725,1,27
+IT,calls,Injury or death,wav.3g1c0nd5.ingestion-6c6c958649-2mxjb,wav.3g1c0nd5.ingestion-6c6c958649-2mxjb,1.7953745283710836,1.7953745283710836,1,27
+IT,calls,Injury or death,wav.3h617d28.ingestion-57d4dcd5f5-qdxm2,wav.3h617gb5.ingestion-57d4dcd5f5-qdxm2,1.466763512447409,2.026082818081683,3,27
+IT,calls,Injury or death,wav.3h617d7l.ingestion-57d4dcd5f5-qdxm2,wav.3h617d90.ingestion-57d4dcd5f5-h45dk,1.994850754286475,3.594506766383884,2,27
+IT,calls,Injury or death,wav.3h617d90.ingestion-57d4dcd5f5-h45dk,wav.3h617d90.ingestion-57d4dcd5f5-h45dk,2.0921662924508397,2.0921662924508397,1,27
+IT,calls,Injury or death,wav.3h617dtc.ingestion-57d4dcd5f5-qdxm2,wav.3h617et3.ingestion-57d4dcd5f5-qdxm2,0.8642535368322437,1.0941491056487354,3,27
+IT,calls,Injury or death,wav.3h617dti.ingestion-57d4dcd5f5-qdxm2,wav.3h617f2n.ingestion-57d4dcd5f5-qdxm2,0.8553868508896759,1.4907613497374597,4,27
+IT,calls,Injury or death,wav.3h617e36.ingestion-57d4dcd5f5-87xdh,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,1.1223411820743783,1.342862017170553,3,27
+IT,calls,Injury or death,wav.3h617e56.ingestion-57d4dcd5f5-87xdh,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,1.3666035088858843,2.263728087353284,13,27
+IT,calls,Injury or death,wav.3h617ed0.ingestion-57d4dcd5f5-87xdh,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,2.1810708902489546,2.900915550466311,12,27
+IT,calls,Injury or death,wav.3h617efn.ingestion-57d4dcd5f5-87xdh,wav.3h617g6q.ingestion-57d4dcd5f5-h45dk,1.308290670604617,1.5184122614154554,4,27
+IT,calls,Injury or death,wav.3h617eke.ingestion-57d4dcd5f5-qdxm2,wav.3h617f2n.ingestion-57d4dcd5f5-qdxm2,1.0509897479897272,1.5754278082601112,6,27
+IT,calls,Injury or death,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,1.260399650784506,1.260399650784506,1,27
+IT,calls,Injury or death,wav.3h617esi.ingestion-57d4dcd5f5-87xdh,wav.3h617esi.ingestion-57d4dcd5f5-87xdh,0.8238199446840065,0.8238199446840065,1,27
+IT,calls,Injury or death,wav.3h617ess.ingestion-57d4dcd5f5-87xdh,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,0.880505472245186,2.1170865834471533,6,27
+IT,calls,Injury or death,wav.3h617et3.ingestion-57d4dcd5f5-qdxm2,wav.3h617et3.ingestion-57d4dcd5f5-qdxm2,0.6072604520735762,0.6072604520735762,1,27
+IT,calls,Injury or death,wav.3h617f2n.ingestion-57d4dcd5f5-qdxm2,wav.3h617dtc.ingestion-57d4dcd5f5-qdxm2,0.8143227390176752,1.5016315315333957,10,27
+IT,calls,Injury or death,wav.3h617f3d.ingestion-57d4dcd5f5-h45dk,wav.3h617e56.ingestion-57d4dcd5f5-87xdh,1.6877077282299329,3.372136014711964,17,27
+IT,calls,Injury or death,wav.3h617f3l.ingestion-57d4dcd5f5-87xdh,wav.3h617g32.ingestion-57d4dcd5f5-h45dk,1.4752849160494805,3.38516714647275,14,27
+IT,calls,Injury or death,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,0.9575296701425611,0.9575296701425611,1,27
+IT,calls,Injury or death,wav.3h617ft5.ingestion-57d4dcd5f5-qdxm2,wav.3h617ft5.ingestion-57d4dcd5f5-qdxm2,1.5495965245320027,1.5495965245320027,1,27
+IT,calls,Injury or death,wav.3h617g32.ingestion-57d4dcd5f5-h45dk,wav.3h617f2n.ingestion-57d4dcd5f5-qdxm2,1.3617306463754055,3.465690125167355,15,27
+IT,calls,Injury or death,wav.3h617g6q.ingestion-57d4dcd5f5-h45dk,wav.3h617f3l.ingestion-57d4dcd5f5-87xdh,0.8180848617040625,0.9008522604461774,2,27
+IT,calls,Injury or death,wav.3h617g9s.ingestion-57d4dcd5f5-qdxm2,wav.3h617g9s.ingestion-57d4dcd5f5-qdxm2,0.9013247665715051,0.9013247665715051,1,27
+IT,calls,Injury or death,wav.3h617ga3.ingestion-57d4dcd5f5-87xdh,wav.3h617d7l.ingestion-57d4dcd5f5-qdxm2,1.860711914394871,2.5906222398204855,2,27
+IT,calls,Injury or death,wav.3h617gb5.ingestion-57d4dcd5f5-qdxm2,wav.3h617gb5.ingestion-57d4dcd5f5-qdxm2,1.9351989806634269,1.9351989806634269,1,27
+IT,calls,Mother-kid reunion,wav.3gp2njlp.ingestion-67f8c46c97-lfpgh,wav.3gp2nkie.ingestion-67f8c46c97-8zk2f,0.9725524088393559,1.2962640442108972,3,46
+IT,calls,Mother-kid reunion,wav.3gp2njvf.ingestion-67f8c46c97-8zk2f,wav.3gp2njvf.ingestion-67f8c46c97-8zk2f,1.2588671440162793,1.2588671440162793,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nkd1.ingestion-67f8c46c97-8zk2f,wav.3gp2npej.ingestion-67f8c46c97-8mft8,1.7293535778044848,2.491122581886367,5,46
+IT,calls,Mother-kid reunion,wav.3gp2nkie.ingestion-67f8c46c97-8zk2f,wav.3gp2nkie.ingestion-67f8c46c97-8zk2f,1.4959035208311748,1.4959035208311748,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nkkb.ingestion-67f8c46c97-lfpgh,wav.3gp2nkkb.ingestion-67f8c46c97-lfpgh,1.6771927291415896,1.6771927291415896,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nks0.ingestion-67f8c46c97-lfpgh,wav.3gp2nks0.ingestion-67f8c46c97-lfpgh,1.038931255019427,1.038931255019427,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nkve.ingestion-67f8c46c97-8zk2f,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,1.3815873387781599,1.4817022178690544,3,46
+IT,calls,Mother-kid reunion,wav.3gp2nkvu.ingestion-67f8c46c97-8mft8,wav.3gp2nkvu.ingestion-67f8c46c97-8mft8,1.0817398843177384,1.0817398843177384,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nl0c.ingestion-67f8c46c97-8mft8,wav.3gp2nks0.ingestion-67f8c46c97-lfpgh,1.3912351117716069,1.6316247764888294,3,46
+IT,calls,Mother-kid reunion,wav.3gp2nl40.ingestion-67f8c46c97-8zk2f,wav.3gp2nn2p.ingestion-67f8c46c97-8mft8,1.7777105023809192,4.629281208111994,46,46
+IT,calls,Mother-kid reunion,wav.3gp2nl4e.ingestion-67f8c46c97-8zk2f,wav.3gp2nkvu.ingestion-67f8c46c97-8mft8,0.9709088168597719,2.110643999704341,13,46
+IT,calls,Mother-kid reunion,wav.3gp2nl8d.ingestion-67f8c46c97-8mft8,wav.3gp2notr.ingestion-67f8c46c97-lfpgh,1.1886611298013023,1.3522864678942346,2,46
+IT,calls,Mother-kid reunion,wav.3gp2nlfm.ingestion-67f8c46c97-8mft8,wav.3gp2nm9l.ingestion-67f8c46c97-8zk2f,1.0315772762470257,4.303857046343623,44,46
+IT,calls,Mother-kid reunion,wav.3gp2nlo7.ingestion-67f8c46c97-8mft8,wav.3gp2nl4e.ingestion-67f8c46c97-8zk2f,4.157388730709704,5.9995073547997295,32,46
+IT,calls,Mother-kid reunion,wav.3gp2nm96.ingestion-67f8c46c97-lfpgh,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,1.0910078902422156,1.567539578652758,5,46
+IT,calls,Mother-kid reunion,wav.3gp2nm9l.ingestion-67f8c46c97-8zk2f,wav.3gp2nn9u.ingestion-67f8c46c97-lfpgh,1.3742324406763844,2.1546114099229547,3,46
+IT,calls,Mother-kid reunion,wav.3gp2nm9r.ingestion-67f8c46c97-lfpgh,wav.3gp2nm9l.ingestion-67f8c46c97-8zk2f,1.5895165690144575,2.3208130512038876,10,46
+IT,calls,Mother-kid reunion,wav.3gp2nmbf.ingestion-67f8c46c97-8mft8,wav.3gp2nm9r.ingestion-67f8c46c97-lfpgh,1.6273817354970483,2.6280643216240147,3,46
+IT,calls,Mother-kid reunion,wav.3gp2nmbk.ingestion-67f8c46c97-8mft8,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,1.6911642294754567,2.2747945261132463,12,46
+IT,calls,Mother-kid reunion,wav.3gp2nmhr.ingestion-67f8c46c97-8mft8,wav.3gp2nnac.ingestion-67f8c46c97-8zk2f,0.9784593485536672,1.7761937939078185,13,46
+IT,calls,Mother-kid reunion,wav.3gp2nmpa.ingestion-67f8c46c97-8mft8,wav.3gp2nnac.ingestion-67f8c46c97-8zk2f,1.6055326033804516,1.7007566190830663,2,46
+IT,calls,Mother-kid reunion,wav.3gp2nmso.ingestion-67f8c46c97-8mft8,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,1.730522907681226,6.274269122752471,46,46
+IT,calls,Mother-kid reunion,wav.3gp2nmss.ingestion-67f8c46c97-lfpgh,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,1.6256153887233347,1.9031284080813191,7,46
+IT,calls,Mother-kid reunion,wav.3gp2nmtl.ingestion-67f8c46c97-8zk2f,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,1.5179638866753309,2.972453036439279,25,46
+IT,calls,Mother-kid reunion,wav.3gp2nn2p.ingestion-67f8c46c97-8mft8,wav.3gp2nl8d.ingestion-67f8c46c97-8mft8,1.6139706174624382,1.705997546351261,2,46
+IT,calls,Mother-kid reunion,wav.3gp2nn5r.ingestion-67f8c46c97-lfpgh,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,2.124477786015295,2.660564810036062,5,46
+IT,calls,Mother-kid reunion,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,0.6895170160279793,0.6895170160279793,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nn9u.ingestion-67f8c46c97-lfpgh,wav.3gp2nm9r.ingestion-67f8c46c97-lfpgh,3.9593575876196,4.15081249510069,4,46
+IT,calls,Mother-kid reunion,wav.3gp2nn9v.ingestion-67f8c46c97-8zk2f,wav.3gp2nn9v.ingestion-67f8c46c97-8zk2f,1.3625772666065483,1.3625772666065483,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nnac.ingestion-67f8c46c97-8zk2f,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,1.1034935609121148,1.7136864150350808,11,46
+IT,calls,Mother-kid reunion,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,wav.3gp2no4p.ingestion-67f8c46c97-8zk2f,1.2220794019339656,1.7436542363195808,3,46
+IT,calls,Mother-kid reunion,wav.3gp2nnmk.ingestion-67f8c46c97-8zk2f,wav.3gp2nnmk.ingestion-67f8c46c97-8zk2f,1.6626080401951773,1.6626080401951773,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,0.9755798948860236,0.9755798948860236,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nnon.ingestion-67f8c46c97-8mft8,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,1.4211076705392882,2.7014381787290125,12,46
+IT,calls,Mother-kid reunion,wav.3gp2nnot.ingestion-67f8c46c97-8mft8,wav.3gp2nl8d.ingestion-67f8c46c97-8mft8,1.3149496254221857,2.028956326935441,9,46
+IT,calls,Mother-kid reunion,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,1.6731914560407544,2.6100701197874563,13,46
+IT,calls,Mother-kid reunion,wav.3gp2no4p.ingestion-67f8c46c97-8zk2f,wav.3gp2no4p.ingestion-67f8c46c97-8zk2f,0.6945329106353132,0.6945329106353132,1,46
+IT,calls,Mother-kid reunion,wav.3gp2no50.ingestion-67f8c46c97-8mft8,wav.3gp2nocu.ingestion-67f8c46c97-8mft8,1.3692760135028383,2.324332578395907,17,46
+IT,calls,Mother-kid reunion,wav.3gp2no77.ingestion-67f8c46c97-8zk2f,wav.3gp2no77.ingestion-67f8c46c97-8zk2f,0.9073057641338982,0.9073057641338982,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nocu.ingestion-67f8c46c97-8mft8,wav.3gp2nl4e.ingestion-67f8c46c97-8zk2f,1.3491549894490094,1.8396968873090374,6,46
+IT,calls,Mother-kid reunion,wav.3gp2noob.ingestion-67f8c46c97-lfpgh,wav.3gp2noob.ingestion-67f8c46c97-lfpgh,0.6625257519269083,0.6625257519269083,1,46
+IT,calls,Mother-kid reunion,wav.3gp2noti.ingestion-67f8c46c97-8zk2f,wav.3gp2nl4e.ingestion-67f8c46c97-8zk2f,1.467783685138748,1.6054079449952114,2,46
+IT,calls,Mother-kid reunion,wav.3gp2notr.ingestion-67f8c46c97-lfpgh,wav.3gp2notr.ingestion-67f8c46c97-lfpgh,1.6031622548867082,1.6031622548867082,1,46
+IT,calls,Mother-kid reunion,wav.3gp2npej.ingestion-67f8c46c97-8mft8,wav.3gp2npej.ingestion-67f8c46c97-8mft8,1.234670463560118,1.234670463560118,1,46
+IT,calls,Mother-kid reunion,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,0.7980396354548667,1.037222898462419,5,46
+IT,calls,Mother-kid reunion,wav.3gp2npsq.ingestion-67f8c46c97-lfpgh,wav.3gp2notr.ingestion-67f8c46c97-lfpgh,1.3648516881296286,1.4953310331604908,3,46
+IT,calls,Mother-kid separation,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,3.3523791794803075,3.3523791794803075,1,30
+IT,calls,Mother-kid separation,wav.3gp2os20.ingestion-67f8c46c97-8mft8,wav.3gp2osb0.ingestion-67f8c46c97-8mft8,2.055916787790243,3.701379706545588,9,30
+IT,calls,Mother-kid separation,wav.3gp2os92.ingestion-67f8c46c97-8zk2f,wav.3gp2ot1e.ingestion-67f8c46c97-8mft8,2.0574192712776385,2.1121969455353202,4,30
+IT,calls,Mother-kid separation,wav.3gp2osb0.ingestion-67f8c46c97-8mft8,wav.3gp2osb0.ingestion-67f8c46c97-8mft8,2.2986756691247376,2.2986756691247376,1,30
+IT,calls,Mother-kid separation,wav.3gp2osdn.ingestion-67f8c46c97-8zk2f,wav.3gp2osdn.ingestion-67f8c46c97-8zk2f,1.4509070382539686,1.4509070382539686,1,30
+IT,calls,Mother-kid separation,wav.3gp2osfu.ingestion-67f8c46c97-lfpgh,wav.3gp2osfu.ingestion-67f8c46c97-lfpgh,1.3876183109309561,1.3876183109309561,1,30
+IT,calls,Mother-kid separation,wav.3gp2osnt.ingestion-67f8c46c97-8zk2f,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,1.708883191088201,2.6513021476811605,7,30
+IT,calls,Mother-kid separation,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,1.5953896526430194,1.5953896526430194,1,30
+IT,calls,Mother-kid separation,wav.3gp2ot1e.ingestion-67f8c46c97-8mft8,wav.3gp2ot1e.ingestion-67f8c46c97-8mft8,1.2356528964652351,1.2356528964652351,1,30
+IT,calls,Mother-kid separation,wav.3gp2otde.ingestion-67f8c46c97-8zk2f,wav.3gp2otde.ingestion-67f8c46c97-8zk2f,1.0212398452945548,1.0212398452945548,1,30
+IT,calls,Mother-kid separation,wav.3gp2otek.ingestion-67f8c46c97-8zk2f,wav.3gp2otek.ingestion-67f8c46c97-8zk2f,1.236270148903427,1.236270148903427,1,30
+IT,calls,Mother-kid separation,wav.3gp2otrf.ingestion-67f8c46c97-8zk2f,wav.3gp2otrf.ingestion-67f8c46c97-8zk2f,1.9465135186464098,1.9465135186464098,1,30
+IT,calls,Mother-kid separation,wav.3gp2otrn.ingestion-67f8c46c97-8mft8,wav.3gp2otrn.ingestion-67f8c46c97-8mft8,2.7765510988209074,2.7765510988209074,1,30
+IT,calls,Mother-kid separation,wav.3gp2oudn.ingestion-67f8c46c97-8zk2f,wav.3gp2ouhl.ingestion-67f8c46c97-lfpgh,2.8412470539335737,4.818959628331734,15,30
+IT,calls,Mother-kid separation,wav.3gp2ouhl.ingestion-67f8c46c97-lfpgh,wav.3gp2ov1j.ingestion-67f8c46c97-8zk2f,2.1051993375178513,2.171902986351748,2,30
+IT,calls,Mother-kid separation,wav.3gp2oujd.ingestion-67f8c46c97-8zk2f,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,1.8761563624284558,2.4035181763815565,5,30
+IT,calls,Mother-kid separation,wav.3gp2our0.ingestion-67f8c46c97-8mft8,wav.3gp2ov1j.ingestion-67f8c46c97-8zk2f,1.6740887496639372,2.9121876865426004,10,30
+IT,calls,Mother-kid separation,wav.3gp2ous3.ingestion-67f8c46c97-8zk2f,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,1.9947338758767714,2.111770463757186,2,30
+IT,calls,Mother-kid separation,wav.3gp2ouv1.ingestion-67f8c46c97-lfpgh,wav.3gp2ouv1.ingestion-67f8c46c97-lfpgh,2.819863010295623,2.819863010295623,1,30
+IT,calls,Mother-kid separation,wav.3gp2ov1j.ingestion-67f8c46c97-8zk2f,wav.3gp2ov1j.ingestion-67f8c46c97-8zk2f,1.6016695087711226,1.6016695087711226,1,30
+IT,calls,Mother-kid separation,wav.3gp2ov6m.ingestion-67f8c46c97-8mft8,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,1.5491460675665352,3.04207202301,10,30
+IT,calls,Mother-kid separation,wav.3gp2ovg8.ingestion-67f8c46c97-lfpgh,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,1.7380491084971241,4.050536504281914,16,30
+IT,calls,Mother-kid separation,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,wav.3gp2ovmg.ingestion-67f8c46c97-8zk2f,1.9397571924783759,3.1162805202204087,7,30
+IT,calls,Mother-kid separation,wav.3gp2ovmg.ingestion-67f8c46c97-8zk2f,wav.3gp2ovmg.ingestion-67f8c46c97-8zk2f,1.9071765038676634,1.9071765038676634,1,30
+IT,calls,Mother-kid separation,wav.3gp2p08s.ingestion-67f8c46c97-lfpgh,wav.3gp2p0cm.ingestion-67f8c46c97-lfpgh,1.3914334622584905,4.0472516451115315,8,30
+IT,calls,Mother-kid separation,wav.3gp2p08v.ingestion-67f8c46c97-8zk2f,wav.3gp2ovg8.ingestion-67f8c46c97-lfpgh,2.363985754003593,2.603907915812458,4,30
+IT,calls,Mother-kid separation,wav.3gp2p0ae.ingestion-67f8c46c97-8zk2f,wav.3gp2otek.ingestion-67f8c46c97-8zk2f,1.7200800798740736,2.387499630148757,4,30
+IT,calls,Mother-kid separation,wav.3gp2p0cm.ingestion-67f8c46c97-lfpgh,wav.3gp2p0q5.ingestion-67f8c46c97-8mft8,1.3807896151352994,2.26906045349052,2,30
+IT,calls,Mother-kid separation,wav.3gp2p0l3.ingestion-67f8c46c97-8mft8,wav.3gp2otek.ingestion-67f8c46c97-8zk2f,1.5180023212050073,3.536218534950474,14,30
+IT,calls,Mother-kid separation,wav.3gp2p0q5.ingestion-67f8c46c97-8mft8,wav.3gp2p0q5.ingestion-67f8c46c97-8mft8,1.4284197652561266,1.4284197652561266,1,30
+IT,calls,Parturition,wav.3etja32j.ingestion-766775b6cb-f8lrc,wav.3etja32j.ingestion-766775b6cb-f8lrc,1.098095907825314,1.098095907825314,1,60
+IT,calls,Parturition,wav.3etjrebq.ingestion-766775b6cb-f8lrc,wav.3etjrebq.ingestion-766775b6cb-f8lrc,1.5804549001052104,1.5804549001052104,1,60
+IT,calls,Parturition,wav.3etjretf.ingestion-766775b6cb-f8lrc,wav.3etjtj8b.ingestion-766775b6cb-pcm28,2.1503921168600204,2.1922401702602494,2,60
+IT,calls,Parturition,wav.3etjrfi2.ingestion-766775b6cb-f8lrc,wav.3etjrfi2.ingestion-766775b6cb-f8lrc,1.4294935524229802,1.4294935524229802,1,60
+IT,calls,Parturition,wav.3etjrfqd.ingestion-766775b6cb-4r849,wav.3etjriap.ingestion-766775b6cb-pcm28,1.7564928089491303,2.963869324878271,14,60
+IT,calls,Parturition,wav.3etjri3d.ingestion-766775b6cb-f8lrc,wav.3etjri3d.ingestion-766775b6cb-f8lrc,1.9577587688127052,1.9577587688127052,1,60
+IT,calls,Parturition,wav.3etjriap.ingestion-766775b6cb-pcm28,wav.3etjriap.ingestion-766775b6cb-pcm28,1.2218023291934417,1.2218023291934417,1,60
+IT,calls,Parturition,wav.3etjrktu.ingestion-766775b6cb-f8lrc,wav.3etjrktu.ingestion-766775b6cb-f8lrc,1.0456387945584869,1.0456387945584869,1,60
+IT,calls,Parturition,wav.3etjrll1.ingestion-766775b6cb-pcm28,wav.3etjrll1.ingestion-766775b6cb-pcm28,1.0359197726323006,1.0359197726323006,1,60
+IT,calls,Parturition,wav.3etjrlo1.ingestion-766775b6cb-pcm28,wav.3etjupm0.ingestion-766775b6cb-f8lrc,2.3515920883923944,3.0277914435560827,12,60
+IT,calls,Parturition,wav.3etjrlsp.ingestion-766775b6cb-4r849,wav.3etjrlsp.ingestion-766775b6cb-4r849,1.1772293320745437,1.1772293320745437,1,60
+IT,calls,Parturition,wav.3etjtj8b.ingestion-766775b6cb-pcm28,wav.3etjtj8b.ingestion-766775b6cb-pcm28,2.9085957604448605,2.9085957604448605,1,60
+IT,calls,Parturition,wav.3etjtjo6.ingestion-766775b6cb-f8lrc,wav.3etjtl9v.ingestion-766775b6cb-pcm28,2.5703701519568516,3.5248024324849667,2,60
+IT,calls,Parturition,wav.3etjtjsc.ingestion-766775b6cb-4r849,wav.3etjtk23.ingestion-766775b6cb-pcm28,1.3493611487042911,1.5823002955013945,2,60
+IT,calls,Parturition,wav.3etjtk1q.ingestion-766775b6cb-4r849,wav.3etjupdq.ingestion-766775b6cb-4r849,2.4062812965631273,2.6024202151374927,3,60
+IT,calls,Parturition,wav.3etjtk23.ingestion-766775b6cb-pcm28,wav.3etjtjsc.ingestion-766775b6cb-4r849,2.772632726557973,3.0550852950566187,2,60
+IT,calls,Parturition,wav.3etjtksp.ingestion-766775b6cb-pcm28,wav.3etjtksp.ingestion-766775b6cb-pcm28,1.9651982344240737,1.9651982344240737,1,60
+IT,calls,Parturition,wav.3etjtl31.ingestion-766775b6cb-4r849,wav.3etjtl31.ingestion-766775b6cb-4r849,0.8585376390347871,0.8585376390347871,1,60
+IT,calls,Parturition,wav.3etjtl93.ingestion-766775b6cb-f8lrc,wav.3etjtl93.ingestion-766775b6cb-f8lrc,0.9290150563966221,0.9290150563966221,1,60
+IT,calls,Parturition,wav.3etjtl9v.ingestion-766775b6cb-pcm28,wav.3etja32j.ingestion-766775b6cb-f8lrc,2.51862829130076,3.007450503057211,3,60
+IT,calls,Parturition,wav.3etjtlvp.ingestion-766775b6cb-4r849,wav.3etjtlvp.ingestion-766775b6cb-4r849,2.0087518403352775,2.0087518403352775,1,60
+IT,calls,Parturition,wav.3etjtm3o.ingestion-766775b6cb-f8lrc,wav.3etjtm3o.ingestion-766775b6cb-f8lrc,1.8176245638089243,1.8176245638089243,1,60
+IT,calls,Parturition,wav.3etjtm81.ingestion-766775b6cb-pcm28,wav.3etjtmar.ingestion-766775b6cb-pcm28,3.9918128695669526,5.748868987522005,7,60
+IT,calls,Parturition,wav.3etjtmar.ingestion-766775b6cb-pcm28,wav.3etjtnfc.ingestion-766775b6cb-pcm28,2.4176651343726245,2.808754062418128,3,60
+IT,calls,Parturition,wav.3etjtmjm.ingestion-766775b6cb-pcm28,wav.3etjtmjm.ingestion-766775b6cb-pcm28,2.332898842718905,2.332898842718905,1,60
+IT,calls,Parturition,wav.3etjtmmt.ingestion-766775b6cb-4r849,wav.3etjuukc.ingestion-766775b6cb-pcm28,2.1526259525851885,3.2684945975511335,11,60
+IT,calls,Parturition,wav.3etjtmsi.ingestion-766775b6cb-pcm28,wav.3etjurv0.ingestion-766775b6cb-pcm28,1.5097173769391228,3.2425166752316756,22,60
+IT,calls,Parturition,wav.3etjtn00.ingestion-766775b6cb-4r849,wav.3etjtn00.ingestion-766775b6cb-4r849,1.5748836158678725,1.5748836158678725,1,60
+IT,calls,Parturition,wav.3etjtn6u.ingestion-766775b6cb-f8lrc,wav.3etjtn6u.ingestion-766775b6cb-f8lrc,2.2411765519620217,2.2411765519620217,1,60
+IT,calls,Parturition,wav.3etjtnbi.ingestion-766775b6cb-pcm28,wav.3etjtn6u.ingestion-766775b6cb-f8lrc,3.087428373802478,3.6682805147445,8,60
+IT,calls,Parturition,wav.3etjtnfc.ingestion-766775b6cb-pcm28,wav.3etjtp10.ingestion-766775b6cb-f8lrc,3.0769853818452426,8.932612502686734,59,60
+IT,calls,Parturition,wav.3etjtoc0.ingestion-766775b6cb-f8lrc,wav.3etjuq14.ingestion-766775b6cb-pcm28,2.688845492624504,3.7679428906005463,11,60
+IT,calls,Parturition,wav.3etjtonr.ingestion-766775b6cb-4r849,wav.3etjrfi2.ingestion-766775b6cb-f8lrc,1.7980022463822332,2.1874412319041867,3,60
+IT,calls,Parturition,wav.3etjtp10.ingestion-766775b6cb-f8lrc,wav.3etjtl9v.ingestion-766775b6cb-pcm28,3.0603202266394285,4.609201523120293,10,60
+IT,calls,Parturition,wav.3etjtpop.ingestion-766775b6cb-f8lrc,wav.3etjtpop.ingestion-766775b6cb-f8lrc,1.7612565597087855,1.7612565597087855,1,60
+IT,calls,Parturition,wav.3etjtq0s.ingestion-766775b6cb-f8lrc,wav.3etjtq0s.ingestion-766775b6cb-f8lrc,1.7198127956654319,1.7198127956654319,1,60
+IT,calls,Parturition,wav.3etjum33.ingestion-766775b6cb-f8lrc,wav.3etjum33.ingestion-766775b6cb-f8lrc,0.6518642439252894,0.6518642439252894,1,60
+IT,calls,Parturition,wav.3etjunj8.ingestion-766775b6cb-f8lrc,wav.3etjutgs.ingestion-766775b6cb-f8lrc,0.8697795566002658,3.351343983186883,15,60
+IT,calls,Parturition,wav.3etjuohl.ingestion-766775b6cb-f8lrc,wav.3etjupdq.ingestion-766775b6cb-4r849,1.1815671634245222,1.758324985605205,2,60
+IT,calls,Parturition,wav.3etjup26.ingestion-766775b6cb-f8lrc,wav.3etjtmmt.ingestion-766775b6cb-4r849,1.8408960912542724,2.802026505841719,7,60
+IT,calls,Parturition,wav.3etjupdq.ingestion-766775b6cb-4r849,wav.3etjuqof.ingestion-766775b6cb-f8lrc,1.077859109241919,2.473533796316929,11,60
+IT,calls,Parturition,wav.3etjupl4.ingestion-766775b6cb-4r849,wav.3etjunj8.ingestion-766775b6cb-f8lrc,1.347553047952303,1.825028194736763,4,60
+IT,calls,Parturition,wav.3etjupm0.ingestion-766775b6cb-f8lrc,wav.3etjuohl.ingestion-766775b6cb-f8lrc,1.9592636198933182,4.041819339385477,36,60
+IT,calls,Parturition,wav.3etjuq14.ingestion-766775b6cb-pcm28,wav.3etjut1n.ingestion-766775b6cb-pcm28,1.2978235652421362,1.7344516920545034,5,60
+IT,calls,Parturition,wav.3etjuq8i.ingestion-766775b6cb-4r849,wav.3etjuq8i.ingestion-766775b6cb-4r849,2.1768420881418704,2.1768420881418704,1,60
+IT,calls,Parturition,wav.3etjuqof.ingestion-766775b6cb-f8lrc,wav.3etjur92.ingestion-766775b6cb-4r849,1.246329907896993,1.8064162548941103,3,60
+IT,calls,Parturition,wav.3etjur92.ingestion-766775b6cb-4r849,wav.3etjusnp.ingestion-766775b6cb-4r849,0.9510263461572294,2.120945661906313,8,60
+IT,calls,Parturition,wav.3etjurkv.ingestion-766775b6cb-f8lrc,wav.3etjutuc.ingestion-766775b6cb-pcm28,1.754610013911461,2.5180357449038064,11,60
+IT,calls,Parturition,wav.3etjuro8.ingestion-766775b6cb-4r849,wav.3etjusae.ingestion-766775b6cb-f8lrc,1.594371751307389,2.8430755859780543,8,60
+IT,calls,Parturition,wav.3etjurv0.ingestion-766775b6cb-pcm28,wav.3etjtmsi.ingestion-766775b6cb-pcm28,1.8948601288441922,3.9935735893647473,20,60
+IT,calls,Parturition,wav.3etjusae.ingestion-766775b6cb-f8lrc,wav.3etjusae.ingestion-766775b6cb-f8lrc,1.3641559032544772,1.3641559032544772,1,60
+IT,calls,Parturition,wav.3etjusaj.ingestion-766775b6cb-pcm28,wav.3etjusaj.ingestion-766775b6cb-pcm28,2.440542236521301,2.440542236521301,1,60
+IT,calls,Parturition,wav.3etjusnp.ingestion-766775b6cb-4r849,wav.3etjusae.ingestion-766775b6cb-f8lrc,0.9604678089721186,1.2834239468542965,3,60
+IT,calls,Parturition,wav.3etjut1n.ingestion-766775b6cb-pcm28,wav.3etjur92.ingestion-766775b6cb-4r849,1.0408182245374884,1.3618425439658437,4,60
+IT,calls,Parturition,wav.3etjut8i.ingestion-766775b6cb-pcm28,wav.3etjut8i.ingestion-766775b6cb-pcm28,1.0505570461077414,1.0505570461077414,1,60
+IT,calls,Parturition,wav.3etjute1.ingestion-766775b6cb-4r849,wav.3etjusnp.ingestion-766775b6cb-4r849,1.2747136563318202,1.7747216326669633,4,60
+IT,calls,Parturition,wav.3etjutgs.ingestion-766775b6cb-f8lrc,wav.3etjur92.ingestion-766775b6cb-4r849,1.5231449196344762,1.7946638643193313,3,60
+IT,calls,Parturition,wav.3etjutuc.ingestion-766775b6cb-pcm28,wav.3etjurv0.ingestion-766775b6cb-pcm28,1.4508860929388134,2.471746933333128,8,60
+IT,calls,Parturition,wav.3etjuudm.ingestion-766775b6cb-4r849,wav.3etjtmmt.ingestion-766775b6cb-4r849,1.7364491239550184,2.982111989459157,7,60
+IT,calls,Parturition,wav.3etjuukc.ingestion-766775b6cb-pcm28,wav.3etjuukc.ingestion-766775b6cb-pcm28,1.7040809296126187,1.7040809296126187,1,60
+IT,calls,Presence of unknown visitors,wav.3g723d5l.ingestion-5658b4dcf-6fwch,wav.3g723d5l.ingestion-5658b4dcf-6fwch,1.6781451294380705,1.6781451294380705,1,43
+IT,calls,Presence of unknown visitors,wav.3g723da4.ingestion-5658b4dcf-m26pc,wav.3g723deu.ingestion-5658b4dcf-8mwv7,2.6051241139389987,3.2680136912774658,2,43
+IT,calls,Presence of unknown visitors,wav.3g723deu.ingestion-5658b4dcf-8mwv7,wav.3g723deu.ingestion-5658b4dcf-8mwv7,2.017506351033926,2.017506351033926,1,43
+IT,calls,Presence of unknown visitors,wav.3g723djn.ingestion-5658b4dcf-6fwch,wav.3g723jko.ingestion-5658b4dcf-6fwch,2.17279314347991,2.430840047750201,5,43
+IT,calls,Presence of unknown visitors,wav.3g723drs.ingestion-5658b4dcf-8mwv7,wav.3g723lel.ingestion-5658b4dcf-6fwch,0.99047312597836,3.4648937067279064,20,43
+IT,calls,Presence of unknown visitors,wav.3g723e6e.ingestion-5658b4dcf-8mwv7,wav.3g723drs.ingestion-5658b4dcf-8mwv7,2.433271876980805,2.662842839337543,7,43
+IT,calls,Presence of unknown visitors,wav.3g723e8o.ingestion-5658b4dcf-6fwch,wav.3g723e8o.ingestion-5658b4dcf-6fwch,1.3835173217330419,1.3835173217330419,1,43
+IT,calls,Presence of unknown visitors,wav.3g723ev0.ingestion-5658b4dcf-6fwch,wav.3g723ev0.ingestion-5658b4dcf-6fwch,2.07084355807159,2.07084355807159,1,43
+IT,calls,Presence of unknown visitors,wav.3g723g6m.ingestion-5658b4dcf-8mwv7,wav.3g723ev0.ingestion-5658b4dcf-6fwch,1.9043323788673614,3.6513738116471264,28,43
+IT,calls,Presence of unknown visitors,wav.3g723g8a.ingestion-5658b4dcf-8mwv7,wav.3g723jep.ingestion-5658b4dcf-6fwch,1.586360667634942,3.0176835154394115,15,43
+IT,calls,Presence of unknown visitors,wav.3g723g9s.ingestion-5658b4dcf-6fwch,wav.3g723g9s.ingestion-5658b4dcf-6fwch,0.9550519028037995,0.9550519028037995,1,43
+IT,calls,Presence of unknown visitors,wav.3g723gq2.ingestion-5658b4dcf-m26pc,wav.3g723lel.ingestion-5658b4dcf-6fwch,1.9750804976604908,2.3201774013028387,4,43
+IT,calls,Presence of unknown visitors,wav.3g723grc.ingestion-5658b4dcf-6fwch,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,1.74075984732484,2.9310078477347368,11,43
+IT,calls,Presence of unknown visitors,wav.3g723gve.ingestion-5658b4dcf-m26pc,wav.3g723e8o.ingestion-5658b4dcf-6fwch,3.367338136446599,4.545213665403699,9,43
+IT,calls,Presence of unknown visitors,wav.3g723h63.ingestion-5658b4dcf-6fwch,wav.3g723ev0.ingestion-5658b4dcf-6fwch,2.0843673213807272,2.6889465146431832,12,43
+IT,calls,Presence of unknown visitors,wav.3g723h81.ingestion-5658b4dcf-m26pc,wav.3g723hs8.ingestion-5658b4dcf-6fwch,2.8432338468299476,2.9752248086003865,2,43
+IT,calls,Presence of unknown visitors,wav.3g723hs8.ingestion-5658b4dcf-6fwch,wav.3g723hs8.ingestion-5658b4dcf-6fwch,1.5401447257020238,1.5401447257020238,1,43
+IT,calls,Presence of unknown visitors,wav.3g723i3k.ingestion-5658b4dcf-m26pc,wav.3g723j6h.ingestion-5658b4dcf-6fwch,4.434583179184326,4.704494465248049,3,43
+IT,calls,Presence of unknown visitors,wav.3g723i7i.ingestion-5658b4dcf-6fwch,wav.3g723i7i.ingestion-5658b4dcf-6fwch,3.12699238725147,3.12699238725147,1,43
+IT,calls,Presence of unknown visitors,wav.3g723ih9.ingestion-5658b4dcf-m26pc,wav.3g723ih9.ingestion-5658b4dcf-m26pc,1.7801514600370791,1.7801514600370791,1,43
+IT,calls,Presence of unknown visitors,wav.3g723j6h.ingestion-5658b4dcf-6fwch,wav.3g723h81.ingestion-5658b4dcf-m26pc,4.92530174071346,5.493127376212441,4,43
+IT,calls,Presence of unknown visitors,wav.3g723jep.ingestion-5658b4dcf-6fwch,wav.3g723jep.ingestion-5658b4dcf-6fwch,1.0741006405524376,1.0741006405524376,1,43
+IT,calls,Presence of unknown visitors,wav.3g723ji4.ingestion-5658b4dcf-m26pc,wav.3g723l7f.ingestion-5658b4dcf-6fwch,1.1374656625985766,1.160308497831181,2,43
+IT,calls,Presence of unknown visitors,wav.3g723jko.ingestion-5658b4dcf-6fwch,wav.3g723jko.ingestion-5658b4dcf-6fwch,1.071495109445165,1.071495109445165,1,43
+IT,calls,Presence of unknown visitors,wav.3g723ju0.ingestion-5658b4dcf-8mwv7,wav.3g723lmb.ingestion-5658b4dcf-8mwv7,1.2226801578783038,1.7842463716074068,4,43
+IT,calls,Presence of unknown visitors,wav.3g723kuc.ingestion-5658b4dcf-8mwv7,wav.3g723lel.ingestion-5658b4dcf-6fwch,1.5815394304185364,3.7100881397411904,18,43
+IT,calls,Presence of unknown visitors,wav.3g723kuf.ingestion-5658b4dcf-8mwv7,wav.3g723i7i.ingestion-5658b4dcf-6fwch,2.1553598407505135,4.2864276138930855,26,43
+IT,calls,Presence of unknown visitors,wav.3g723l1m.ingestion-5658b4dcf-m26pc,wav.3g723lhv.ingestion-5658b4dcf-m26pc,2.827522108007673,3.371107495833326,3,43
+IT,calls,Presence of unknown visitors,wav.3g723l7f.ingestion-5658b4dcf-6fwch,wav.3g723l7f.ingestion-5658b4dcf-6fwch,1.4253674659023443,1.4253674659023443,1,43
+IT,calls,Presence of unknown visitors,wav.3g723lel.ingestion-5658b4dcf-6fwch,wav.3g723jep.ingestion-5658b4dcf-6fwch,1.2851399391745162,4.1182303174914905,29,43
+IT,calls,Presence of unknown visitors,wav.3g723lhv.ingestion-5658b4dcf-m26pc,wav.3g723jko.ingestion-5658b4dcf-6fwch,3.0366243766356154,3.2923809053660946,3,43
+IT,calls,Presence of unknown visitors,wav.3g723lmb.ingestion-5658b4dcf-8mwv7,wav.3g723lmb.ingestion-5658b4dcf-8mwv7,1.2234299653580885,1.2234299653580885,1,43
+IT,calls,Presence of unknown visitors,wav.3g723lrh.ingestion-5658b4dcf-m26pc,wav.3g723n6o.ingestion-5658b4dcf-6fwch,2.264664675140623,2.311475402688126,2,43
+IT,calls,Presence of unknown visitors,wav.3g723lri.ingestion-5658b4dcf-6fwch,wav.3g723l7f.ingestion-5658b4dcf-6fwch,1.649927833350859,2.5109880487842156,6,43
+IT,calls,Presence of unknown visitors,wav.3g723m19.ingestion-5658b4dcf-6fwch,wav.3g723m19.ingestion-5658b4dcf-6fwch,0.6248429501572443,0.6248429501572443,1,43
+IT,calls,Presence of unknown visitors,wav.3g723m7r.ingestion-5658b4dcf-m26pc,wav.3g723n02.ingestion-5658b4dcf-8mwv7,1.6915671395904095,2.4863455614336605,5,43
+IT,calls,Presence of unknown visitors,wav.3g723m86.ingestion-5658b4dcf-6fwch,wav.3g723m86.ingestion-5658b4dcf-6fwch,1.0528155537674688,1.0528155537674688,1,43
+IT,calls,Presence of unknown visitors,wav.3g723mm6.ingestion-5658b4dcf-8mwv7,wav.3g723mm6.ingestion-5658b4dcf-8mwv7,1.9340312472864991,1.9340312472864991,1,43
+IT,calls,Presence of unknown visitors,wav.3g723n02.ingestion-5658b4dcf-8mwv7,wav.3g723n02.ingestion-5658b4dcf-8mwv7,2.466661378399946,2.466661378399946,1,43
+IT,calls,Presence of unknown visitors,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,wav.3g723m7r.ingestion-5658b4dcf-m26pc,1.8397282766181815,2.5092857257401855,3,43
+IT,calls,Presence of unknown visitors,wav.3g723n2k.ingestion-5658b4dcf-6fwch,wav.3g723jep.ingestion-5658b4dcf-6fwch,2.4474569851409482,2.5124505242120576,3,43
+IT,calls,Presence of unknown visitors,wav.3g723n3b.ingestion-5658b4dcf-m26pc,wav.3g723mm6.ingestion-5658b4dcf-8mwv7,2.5224950827372115,4.275005810013673,23,43
+IT,calls,Presence of unknown visitors,wav.3g723n6o.ingestion-5658b4dcf-6fwch,wav.3g723n6o.ingestion-5658b4dcf-6fwch,0.9423572495166662,0.9423572495166662,1,43
+IT,calls,Social isolation,wav.3g724eh8.ingestion-5658b4dcf-m26pc,wav.3g724eh8.ingestion-5658b4dcf-m26pc,1.7722350507130864,1.7722350507130864,1,12
+IT,calls,Social isolation,wav.3g724f81.ingestion-5658b4dcf-6fwch,wav.3g724f81.ingestion-5658b4dcf-6fwch,0.9898695319684918,0.9898695319684918,1,12
+IT,calls,Social isolation,wav.3g724icd.ingestion-5658b4dcf-6fwch,wav.3g724icd.ingestion-5658b4dcf-6fwch,2.5596083209606566,2.5596083209606566,1,12
+IT,calls,Social isolation,wav.3g724icn.ingestion-5658b4dcf-m26pc,wav.3g724icn.ingestion-5658b4dcf-m26pc,1.567856398905933,1.567856398905933,1,12
+IT,calls,Social isolation,wav.3g7272mv.ingestion-5658b4dcf-8mwv7,wav.3g7272q1.ingestion-5658b4dcf-6fwch,2.54910213804367,2.7003353736435525,2,12
+IT,calls,Social isolation,wav.3g7272q1.ingestion-5658b4dcf-6fwch,wav.3g7272q1.ingestion-5658b4dcf-6fwch,1.5775383467702766,1.5775383467702766,1,12
+IT,calls,Social isolation,wav.3g7274pi.ingestion-5658b4dcf-m26pc,wav.3g7272q1.ingestion-5658b4dcf-6fwch,1.0684698413132194,2.57956670497255,4,12
+IT,calls,Social isolation,wav.3g7275d6.ingestion-5658b4dcf-8mwv7,wav.3g7275e9.ingestion-5658b4dcf-6fwch,1.435275997687805,2.779675784843805,2,12
+IT,calls,Social isolation,wav.3g7275e9.ingestion-5658b4dcf-6fwch,wav.3g7275d6.ingestion-5658b4dcf-8mwv7,1.8239122471159521,2.5185658020084727,2,12
+IT,calls,Social isolation,wav.3g7276al.ingestion-5658b4dcf-6fwch,wav.3g7272q1.ingestion-5658b4dcf-6fwch,0.9431904552547223,1.7357934705026232,2,12
+IT,calls,Social isolation,wav.3g7277ec.ingestion-5658b4dcf-8mwv7,wav.3g724icn.ingestion-5658b4dcf-m26pc,2.511193822097986,3.8467782090025584,3,12
+IT,calls,Social isolation,wav.3g72780c.ingestion-5658b4dcf-m26pc,wav.3g72780c.ingestion-5658b4dcf-m26pc,2.5725160876867896,2.5725160876867896,1,12
+UK,calls,ShortIsolation,99003,99003,3.1012768108042286,3.1012768108042286,1,8
+UK,calls,ShortIsolation,99006,99030,2.574010343830301,4.325127923317092,6,8
+UK,calls,ShortIsolation,99010,99010,3.1311986899619395,3.1311986899619395,1,8
+UK,calls,ShortIsolation,99017,99017,5.072157280963743,5.072157280963743,1,8
+UK,calls,ShortIsolation,99018,99018,3.2617988753611606,3.2617988753611606,1,8
+UK,calls,ShortIsolation,99022,99022,4.322102541428911,4.322102541428911,1,8
+UK,calls,ShortIsolation,99030,99034,1.8770449482400178,2.1857823426623813,2,8
+UK,calls,ShortIsolation,99034,99018,3.3465700784120056,3.869065408940755,2,8
+UK,calls,FoodFrustration,99003,99003,2.1800765427222473,2.1800765427222473,1,8
+UK,calls,FoodFrustration,99006,99022,3.0177358634050093,4.153471048628803,2,8
+UK,calls,FoodFrustration,99010,99030,2.9781880553843916,3.0382488342904503,3,8
+UK,calls,FoodFrustration,99017,99017,1.4315172492091874,1.4315172492091874,1,8
+UK,calls,FoodFrustration,99018,99018,1.6811009087980673,1.6811009087980673,1,8
+UK,calls,FoodFrustration,99022,99022,3.3439768490801622,3.3439768490801622,1,8
+UK,calls,FoodFrustration,99030,99030,2.2592038800062446,2.2592038800062446,1,8
+UK,calls,FoodFrustration,99034,99034,3.0826792994477445,3.0826792994477445,1,8
+IT,peak350,Feed distribution,wav.3etk23bg.ingestion-766775b6cb-pcm28,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,1.9421344882328926,3.4095607403584043,24,78
+IT,peak350,Feed distribution,wav.3etk23rk.ingestion-766775b6cb-4r849,wav.3g1bs6du.ingestion-6c6c958649-qxpbt,2.973736088095168,7.186982520864189,48,78
+IT,peak350,Feed distribution,wav.3etk24ar.ingestion-766775b6cb-f8lrc,wav.3etk41da.ingestion-766775b6cb-pcm28,1.5606825517040512,2.541671914254182,10,78
+IT,peak350,Feed distribution,wav.3etk24u6.ingestion-766775b6cb-4r849,wav.3etk23bg.ingestion-766775b6cb-pcm28,2.201115524114527,2.5185000628128664,5,78
+IT,peak350,Feed distribution,wav.3etk24ul.ingestion-766775b6cb-f8lrc,wav.3g1bs598.ingestion-6c6c958649-2mxjb,1.124670190300142,2.518879596039179,21,78
+IT,peak350,Feed distribution,wav.3etk25sr.ingestion-766775b6cb-pcm28,wav.3g1bs598.ingestion-6c6c958649-2mxjb,1.4164308812981534,2.2421648349100995,12,78
+IT,peak350,Feed distribution,wav.3etk27hk.ingestion-766775b6cb-f8lrc,wav.3etk24u6.ingestion-766775b6cb-4r849,2.0866664150802574,3.502872777863735,26,78
+IT,peak350,Feed distribution,wav.3etk287l.ingestion-766775b6cb-pcm28,wav.3g1bs181.ingestion-6c6c958649-b6tr7,2.7768963623990968,4.008562223037929,12,78
+IT,peak350,Feed distribution,wav.3etk2945.ingestion-766775b6cb-pcm28,wav.3g1bs578.ingestion-6c6c958649-b6tr7,1.700325631102276,3.8802607886163982,42,78
+IT,peak350,Feed distribution,wav.3etk29gd.ingestion-766775b6cb-f8lrc,wav.3etk413d.ingestion-766775b6cb-pcm28,1.55220811671381,1.7381180490519046,3,78
+IT,peak350,Feed distribution,wav.3etk29h8.ingestion-766775b6cb-4r849,wav.3etk9tmc.ingestion-766775b6cb-pcm28,4.029675249018633,6.507577604993007,12,78
+IT,peak350,Feed distribution,wav.3etk29vo.ingestion-766775b6cb-pcm28,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,1.976996752028189,2.144021909087762,4,78
+IT,peak350,Feed distribution,wav.3etk2a9l.ingestion-766775b6cb-4r849,wav.3g1bs578.ingestion-6c6c958649-b6tr7,3.1330400962977314,3.5094508927018633,3,78
+IT,peak350,Feed distribution,wav.3etk2b2o.ingestion-766775b6cb-f8lrc,wav.3etk2b2o.ingestion-766775b6cb-f8lrc,1.0382807243677823,1.0382807243677823,1,78
+IT,peak350,Feed distribution,wav.3etk2bur.ingestion-766775b6cb-4r849,wav.3etk2hkc.ingestion-766775b6cb-f8lrc,2.358143387353067,2.6567583310023575,5,78
+IT,peak350,Feed distribution,wav.3etk2cg8.ingestion-766775b6cb-4r849,wav.3etk287l.ingestion-766775b6cb-pcm28,2.2921013193747015,4.615925530718165,45,78
+IT,peak350,Feed distribution,wav.3etk2dsk.ingestion-766775b6cb-pcm28,wav.3etk2dsk.ingestion-766775b6cb-pcm28,3.3899810474210654,3.3899810474210654,1,78
+IT,peak350,Feed distribution,wav.3etk2eo5.ingestion-766775b6cb-pcm28,wav.3etk2945.ingestion-766775b6cb-pcm28,1.91761516017554,3.225907908715919,18,78
+IT,peak350,Feed distribution,wav.3etk2fjv.ingestion-766775b6cb-pcm28,wav.3etk2fjv.ingestion-766775b6cb-pcm28,1.656084252284741,1.656084252284741,1,78
+IT,peak350,Feed distribution,wav.3etk2fqd.ingestion-766775b6cb-f8lrc,wav.3etk2fqd.ingestion-766775b6cb-f8lrc,1.0342164805627392,1.0342164805627392,1,78
+IT,peak350,Feed distribution,wav.3etk2hkc.ingestion-766775b6cb-f8lrc,wav.3g1bs3fg.ingestion-6c6c958649-b6tr7,2.014203261363871,4.275500355802569,51,78
+IT,peak350,Feed distribution,wav.3etk2ir9.ingestion-766775b6cb-f8lrc,wav.3etk2ir9.ingestion-766775b6cb-f8lrc,2.541926351606561,2.541926351606561,1,78
+IT,peak350,Feed distribution,wav.3etk3n0g.ingestion-766775b6cb-f8lrc,wav.3g1bs3fg.ingestion-6c6c958649-b6tr7,0.8672892713262493,1.5016994460424162,3,78
+IT,peak350,Feed distribution,wav.3etk3puj.ingestion-766775b6cb-f8lrc,wav.3etk9tg0.ingestion-766775b6cb-pcm28,0.9419370532383388,1.870563544164748,9,78
+IT,peak350,Feed distribution,wav.3etk3ruo.ingestion-766775b6cb-4r849,wav.3etk9oi4.ingestion-766775b6cb-4r849,1.8503027406061514,2.056798264786622,4,78
+IT,peak350,Feed distribution,wav.3etk40h1.ingestion-766775b6cb-f8lrc,wav.3etk9tmc.ingestion-766775b6cb-pcm28,2.7072102398279205,3.6439037794434497,11,78
+IT,peak350,Feed distribution,wav.3etk413d.ingestion-766775b6cb-pcm28,wav.3etk4684.ingestion-766775b6cb-4r849,2.035714086040427,2.455894339625603,7,78
+IT,peak350,Feed distribution,wav.3etk41da.ingestion-766775b6cb-pcm28,wav.3g1bs65s.ingestion-6c6c958649-qxpbt,1.6937364052284942,3.1135758410661385,25,78
+IT,peak350,Feed distribution,wav.3etk4684.ingestion-766775b6cb-4r849,wav.3g1brv7d.ingestion-6c6c958649-qxpbt,2.282814546102022,2.449194116089086,2,78
+IT,peak350,Feed distribution,wav.3etk4arr.ingestion-766775b6cb-f8lrc,wav.3etk27hk.ingestion-766775b6cb-f8lrc,1.7613427232221979,2.0000725552331993,2,78
+IT,peak350,Feed distribution,wav.3etk4dso.ingestion-766775b6cb-f8lrc,wav.3etk4dso.ingestion-766775b6cb-f8lrc,1.4650411086201367,1.4650411086201367,1,78
+IT,peak350,Feed distribution,wav.3etk4fj0.ingestion-766775b6cb-f8lrc,wav.3etk4fj0.ingestion-766775b6cb-f8lrc,1.41799682676002,1.41799682676002,1,78
+IT,peak350,Feed distribution,wav.3etk4g7g.ingestion-766775b6cb-4r849,wav.3g1bs5fn.ingestion-6c6c958649-b6tr7,1.20887616521423,1.7634701346462864,5,78
+IT,peak350,Feed distribution,wav.3etk4v5v.ingestion-766775b6cb-pcm28,wav.3etk4v5v.ingestion-766775b6cb-pcm28,1.4103798560989584,1.4103798560989584,1,78
+IT,peak350,Feed distribution,wav.3etk9n5a.ingestion-766775b6cb-4r849,wav.3etk9tg0.ingestion-766775b6cb-pcm28,2.1663871698811543,2.7288863557053755,6,78
+IT,peak350,Feed distribution,wav.3etk9oi4.ingestion-766775b6cb-4r849,wav.3etk9oi4.ingestion-766775b6cb-4r849,1.211716584502873,1.211716584502873,1,78
+IT,peak350,Feed distribution,wav.3etk9qm2.ingestion-766775b6cb-f8lrc,wav.3etk4g7g.ingestion-766775b6cb-4r849,1.0086945652299735,1.2499087082347673,3,78
+IT,peak350,Feed distribution,wav.3etk9s54.ingestion-766775b6cb-4r849,wav.3etk2eo5.ingestion-766775b6cb-pcm28,1.4523491578127437,1.8672151535688903,7,78
+IT,peak350,Feed distribution,wav.3etk9tg0.ingestion-766775b6cb-pcm28,wav.3etk9tg0.ingestion-766775b6cb-pcm28,0.8187471687079809,0.8187471687079809,1,78
+IT,peak350,Feed distribution,wav.3etk9tmc.ingestion-766775b6cb-pcm28,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,2.7642821148022287,7.994138344793621,77,78
+IT,peak350,Feed distribution,wav.3etka14q.ingestion-766775b6cb-f8lrc,wav.3g1bs598.ingestion-6c6c958649-2mxjb,1.7351361780241832,2.9490510658600706,32,78
+IT,peak350,Feed distribution,wav.3etka194.ingestion-766775b6cb-4r849,wav.3etka194.ingestion-766775b6cb-4r849,1.3553337836377635,1.3553337836377635,1,78
+IT,peak350,Feed distribution,wav.3g1bru4t.ingestion-6c6c958649-qxpbt,wav.3etk4v5v.ingestion-766775b6cb-pcm28,3.8586584725438775,4.5988886074212845,6,78
+IT,peak350,Feed distribution,wav.3g1bruda.ingestion-6c6c958649-qxpbt,wav.3etk9qm2.ingestion-766775b6cb-f8lrc,1.704550673441286,2.5932861832281784,15,78
+IT,peak350,Feed distribution,wav.3g1brv7d.ingestion-6c6c958649-qxpbt,wav.3g1brv7d.ingestion-6c6c958649-qxpbt,1.3799635042379568,1.3799635042379568,1,78
+IT,peak350,Feed distribution,wav.3g1bs058.ingestion-6c6c958649-2mxjb,wav.3etk4v5v.ingestion-766775b6cb-pcm28,2.2892348034878887,3.1474474865861297,15,78
+IT,peak350,Feed distribution,wav.3g1bs08q.ingestion-6c6c958649-b6tr7,wav.3g1bs08q.ingestion-6c6c958649-b6tr7,2.0526996519259995,2.0526996519259995,1,78
+IT,peak350,Feed distribution,wav.3g1bs0rr.ingestion-6c6c958649-qxpbt,wav.3g1bs0rr.ingestion-6c6c958649-qxpbt,1.1462734298320536,1.1462734298320536,1,78
+IT,peak350,Feed distribution,wav.3g1bs181.ingestion-6c6c958649-b6tr7,wav.3g1bs3jv.ingestion-6c6c958649-2mxjb,1.5455356986518958,5.720271222305998,63,78
+IT,peak350,Feed distribution,wav.3g1bs18p.ingestion-6c6c958649-2mxjb,wav.3g1bs18p.ingestion-6c6c958649-2mxjb,1.5833362984750838,1.5833362984750838,1,78
+IT,peak350,Feed distribution,wav.3g1bs19h.ingestion-6c6c958649-2mxjb,wav.3g1bs19h.ingestion-6c6c958649-2mxjb,1.626647652073777,1.626647652073777,1,78
+IT,peak350,Feed distribution,wav.3g1bs1bm.ingestion-6c6c958649-2mxjb,wav.3etk4fj0.ingestion-766775b6cb-f8lrc,1.0586266688903403,2.4455421332073803,13,78
+IT,peak350,Feed distribution,wav.3g1bs28g.ingestion-6c6c958649-qxpbt,wav.3g1bs28g.ingestion-6c6c958649-qxpbt,1.6578480078050868,1.6578480078050868,1,78
+IT,peak350,Feed distribution,wav.3g1bs2bp.ingestion-6c6c958649-qxpbt,wav.3g1bs6e4.ingestion-6c6c958649-qxpbt,1.8240982309551965,2.1672940649741057,3,78
+IT,peak350,Feed distribution,wav.3g1bs2i0.ingestion-6c6c958649-2mxjb,wav.3g1bs2i0.ingestion-6c6c958649-2mxjb,0.9884506707961385,0.9884506707961385,1,78
+IT,peak350,Feed distribution,wav.3g1bs2it.ingestion-6c6c958649-qxpbt,wav.3g1bs2it.ingestion-6c6c958649-qxpbt,1.4931209256987636,1.4931209256987636,1,78
+IT,peak350,Feed distribution,wav.3g1bs2mc.ingestion-6c6c958649-2mxjb,wav.3etk9oi4.ingestion-766775b6cb-4r849,1.2659262898111445,2.156869828182016,8,78
+IT,peak350,Feed distribution,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,wav.3etk4v5v.ingestion-766775b6cb-pcm28,2.268989999183232,3.9131249847004126,31,78
+IT,peak350,Feed distribution,wav.3g1bs314.ingestion-6c6c958649-b6tr7,wav.3g1bs28g.ingestion-6c6c958649-qxpbt,2.89469212994232,2.9258174418034186,2,78
+IT,peak350,Feed distribution,wav.3g1bs38v.ingestion-6c6c958649-qxpbt,wav.3g1bs4k0.ingestion-6c6c958649-qxpbt,1.6615778976961606,4.708683933548822,46,78
+IT,peak350,Feed distribution,wav.3g1bs3fg.ingestion-6c6c958649-b6tr7,wav.3etk41da.ingestion-766775b6cb-pcm28,1.0842428399006847,1.9306250309598905,13,78
+IT,peak350,Feed distribution,wav.3g1bs3jv.ingestion-6c6c958649-2mxjb,wav.3g1bs314.ingestion-6c6c958649-b6tr7,1.5606461985929072,5.904926569872223,70,78
+IT,peak350,Feed distribution,wav.3g1bs4k0.ingestion-6c6c958649-qxpbt,wav.3g1bs2u6.ingestion-6c6c958649-qxpbt,1.508555931015825,3.1879536473101835,49,78
+IT,peak350,Feed distribution,wav.3g1bs4vo.ingestion-6c6c958649-qxpbt,wav.3etk2945.ingestion-766775b6cb-pcm28,1.9637033693749926,3.41720991059001,13,78
+IT,peak350,Feed distribution,wav.3g1bs4vr.ingestion-6c6c958649-qxpbt,wav.3etk2b2o.ingestion-766775b6cb-f8lrc,1.5862022773835402,1.5994503716104307,2,78
+IT,peak350,Feed distribution,wav.3g1bs571.ingestion-6c6c958649-b6tr7,wav.3etk2945.ingestion-766775b6cb-pcm28,1.8179502964476868,4.282193837802188,54,78
+IT,peak350,Feed distribution,wav.3g1bs578.ingestion-6c6c958649-b6tr7,wav.3g1bs578.ingestion-6c6c958649-b6tr7,1.2634860275411564,1.2634860275411564,1,78
+IT,peak350,Feed distribution,wav.3g1bs598.ingestion-6c6c958649-2mxjb,wav.3g1bs5d1.ingestion-6c6c958649-2mxjb,1.2405243232980734,2.31384204433727,15,78
+IT,peak350,Feed distribution,wav.3g1bs5d1.ingestion-6c6c958649-2mxjb,wav.3g1bs181.ingestion-6c6c958649-b6tr7,1.792938743315148,3.7382440315517123,20,78
+IT,peak350,Feed distribution,wav.3g1bs5fn.ingestion-6c6c958649-b6tr7,wav.3etk3puj.ingestion-766775b6cb-f8lrc,1.511039696998536,3.0497342897974464,25,78
+IT,peak350,Feed distribution,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,wav.3g1bs5i9.ingestion-6c6c958649-qxpbt,1.320965005570915,1.320965005570915,1,78
+IT,peak350,Feed distribution,wav.3g1bs5oe.ingestion-6c6c958649-b6tr7,wav.3g1bs3jv.ingestion-6c6c958649-2mxjb,2.7340724562105865,3.688331633133132,8,78
+IT,peak350,Feed distribution,wav.3g1bs5v1.ingestion-6c6c958649-b6tr7,wav.3g1bs5v1.ingestion-6c6c958649-b6tr7,1.3190113835359865,1.3190113835359865,1,78
+IT,peak350,Feed distribution,wav.3g1bs65s.ingestion-6c6c958649-qxpbt,wav.3g1bs38v.ingestion-6c6c958649-qxpbt,1.4004584472145203,3.0637959021306864,13,78
+IT,peak350,Feed distribution,wav.3g1bs6du.ingestion-6c6c958649-qxpbt,wav.3g1bs38v.ingestion-6c6c958649-qxpbt,3.2499697399599885,8.757087266499422,73,78
+IT,peak350,Feed distribution,wav.3g1bs6e4.ingestion-6c6c958649-qxpbt,wav.3g1bs598.ingestion-6c6c958649-2mxjb,1.4171903678044788,3.8817470023944973,66,78
+IT,peak350,Feed distribution,wav.3g1bs6gb.ingestion-6c6c958649-b6tr7,wav.3g1bs598.ingestion-6c6c958649-2mxjb,1.199163060472434,4.279821145104507,68,78
+IT,peak350,Feed distribution,wav.3g1bs6ge.ingestion-6c6c958649-2mxjb,wav.3etk4v5v.ingestion-766775b6cb-pcm28,2.1366944899788143,3.8627795384874646,21,78
+IT,peak350,Heat,wav.3etjb08k.ingestion-766775b6cb-pcm28,wav.3etjb14r.ingestion-766775b6cb-pcm28,1.6649273187269924,2.9001393362081336,16,98
+IT,peak350,Heat,wav.3etjb0jr.ingestion-766775b6cb-pcm28,wav.3etjb0jr.ingestion-766775b6cb-pcm28,2.6842768606352334,2.6842768606352334,1,98
+IT,peak350,Heat,wav.3etjb0ks.ingestion-766775b6cb-4r849,wav.3etjb14r.ingestion-766775b6cb-pcm28,1.090183278533578,1.1112803701094276,2,98
+IT,peak350,Heat,wav.3etjb14r.ingestion-766775b6cb-pcm28,wav.3etjb14r.ingestion-766775b6cb-pcm28,0.6716878542385274,0.6716878542385274,1,98
+IT,peak350,Heat,wav.3etjb1am.ingestion-766775b6cb-4r849,wav.3etjb1iv.ingestion-766775b6cb-f8lrc,1.2954200121714121,3.1627282343889864,48,98
+IT,peak350,Heat,wav.3etjb1hv.ingestion-766775b6cb-4r849,wav.3etjb541.ingestion-766775b6cb-f8lrc,2.1483580695565623,2.329597484716868,5,98
+IT,peak350,Heat,wav.3etjb1iv.ingestion-766775b6cb-f8lrc,wav.3etjb1iv.ingestion-766775b6cb-f8lrc,0.9290324059862493,0.9290324059862493,1,98
+IT,peak350,Heat,wav.3etjb1nb.ingestion-766775b6cb-pcm28,wav.3etjb2cs.ingestion-766775b6cb-f8lrc,1.3288665022254473,1.492690134283399,2,98
+IT,peak350,Heat,wav.3etjb210.ingestion-766775b6cb-pcm28,wav.3etjb14r.ingestion-766775b6cb-pcm28,1.1529820022853619,1.263227500245372,2,98
+IT,peak350,Heat,wav.3etjb221.ingestion-766775b6cb-f8lrc,wav.3etjb4ct.ingestion-766775b6cb-pcm28,1.2997209716270055,3.1046676206836685,14,98
+IT,peak350,Heat,wav.3etjb2cs.ingestion-766775b6cb-f8lrc,wav.3etjb2th.ingestion-766775b6cb-f8lrc,1.8651879298842189,2.8256831455292186,14,98
+IT,peak350,Heat,wav.3etjb2mf.ingestion-766775b6cb-4r849,wav.3etjb3ib.ingestion-766775b6cb-pcm28,1.0627544531010622,1.3186515082814407,4,98
+IT,peak350,Heat,wav.3etjb2th.ingestion-766775b6cb-f8lrc,wav.3etjb2th.ingestion-766775b6cb-f8lrc,1.8897659856234306,1.8897659856234306,1,98
+IT,peak350,Heat,wav.3etjb31o.ingestion-766775b6cb-4r849,wav.3etjb31o.ingestion-766775b6cb-4r849,0.9671827130031465,0.9671827130031465,1,98
+IT,peak350,Heat,wav.3etjb3cb.ingestion-766775b6cb-f8lrc,wav.3etjb2mf.ingestion-766775b6cb-4r849,1.4177629500106146,1.6399118770162142,2,98
+IT,peak350,Heat,wav.3etjb3ib.ingestion-766775b6cb-pcm28,wav.3etjb2cs.ingestion-766775b6cb-f8lrc,1.2958622953673693,1.3958421525205704,2,98
+IT,peak350,Heat,wav.3etjb3oc.ingestion-766775b6cb-4r849,wav.3etjb1am.ingestion-766775b6cb-4r849,1.2178584345717645,1.2864676033171725,2,98
+IT,peak350,Heat,wav.3etjb4ct.ingestion-766775b6cb-pcm28,wav.3etjb594.ingestion-766775b6cb-4r849,1.0221175234763857,1.6712021789018778,3,98
+IT,peak350,Heat,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,wav.3etjb2cs.ingestion-766775b6cb-f8lrc,1.2002101663424145,1.793990775334262,7,98
+IT,peak350,Heat,wav.3etjb4ls.ingestion-766775b6cb-pcm28,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,1.3896133291544186,2.0631061385175227,8,98
+IT,peak350,Heat,wav.3etjb4rb.ingestion-766775b6cb-4r849,wav.3etjbrpu.ingestion-766775b6cb-pcm28,1.8923977132616339,2.0576907557034763,2,98
+IT,peak350,Heat,wav.3etjb541.ingestion-766775b6cb-f8lrc,wav.3etjboi2.ingestion-766775b6cb-f8lrc,1.3954907940550925,1.4836079412682786,4,98
+IT,peak350,Heat,wav.3etjb594.ingestion-766775b6cb-4r849,wav.3etjb4rb.ingestion-766775b6cb-4r849,1.326853156041345,1.3960867685354248,2,98
+IT,peak350,Heat,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,wav.3etjb5rv.ingestion-766775b6cb-f8lrc,1.4446465639191652,1.4446465639191652,1,98
+IT,peak350,Heat,wav.3etjb672.ingestion-766775b6cb-4r849,wav.3etjb672.ingestion-766775b6cb-4r849,1.047922635247723,1.047922635247723,1,98
+IT,peak350,Heat,wav.3etjb760.ingestion-766775b6cb-pcm28,wav.3etjbeq9.ingestion-766775b6cb-pcm28,0.9212697967298358,1.4882606105886793,6,98
+IT,peak350,Heat,wav.3etjb7bj.ingestion-766775b6cb-f8lrc,wav.3etjbfk5.ingestion-766775b6cb-pcm28,1.7909222570885224,2.5695016206104193,21,98
+IT,peak350,Heat,wav.3etjb85q.ingestion-766775b6cb-pcm28,wav.3etjmbfe.ingestion-766775b6cb-4r849,2.05293543966877,2.3954077242872414,5,98
+IT,peak350,Heat,wav.3etjb8d8.ingestion-766775b6cb-pcm28,wav.3etjbi3j.ingestion-766775b6cb-pcm28,1.2049852478945116,3.588866204273368,70,98
+IT,peak350,Heat,wav.3etjb8qa.ingestion-766775b6cb-4r849,wav.3etjbk0k.ingestion-766775b6cb-pcm28,1.3779039801119715,2.401525269003906,21,98
+IT,peak350,Heat,wav.3etjb8tu.ingestion-766775b6cb-pcm28,wav.3etjbq42.ingestion-766775b6cb-pcm28,2.0789498074153108,2.744854509966826,14,98
+IT,peak350,Heat,wav.3etjb9gm.ingestion-766775b6cb-pcm28,wav.3etjb9og.ingestion-766775b6cb-pcm28,0.8186998841167095,2.263818144505502,20,98
+IT,peak350,Heat,wav.3etjb9i5.ingestion-766775b6cb-f8lrc,wav.3etjbbdt.ingestion-766775b6cb-pcm28,1.3804882649787518,2.8792545728764236,30,98
+IT,peak350,Heat,wav.3etjb9og.ingestion-766775b6cb-pcm28,wav.3etjbhl8.ingestion-766775b6cb-pcm28,1.0853417368346676,2.846403714903861,37,98
+IT,peak350,Heat,wav.3etjbbdt.ingestion-766775b6cb-pcm28,wav.3etjbmdo.ingestion-766775b6cb-f8lrc,1.9094139348900858,3.1374580030061243,31,98
+IT,peak350,Heat,wav.3etjbd50.ingestion-766775b6cb-pcm28,wav.3etjbd50.ingestion-766775b6cb-pcm28,0.7903834228354089,0.7903834228354089,1,98
+IT,peak350,Heat,wav.3etjbdk6.ingestion-766775b6cb-f8lrc,wav.3etjb4rb.ingestion-766775b6cb-4r849,1.84836742748663,2.3671884663057163,4,98
+IT,peak350,Heat,wav.3etjbeq9.ingestion-766775b6cb-pcm28,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,1.4466847886218888,2.4918666993322884,28,98
+IT,peak350,Heat,wav.3etjbeu9.ingestion-766775b6cb-pcm28,wav.3etjm6b7.ingestion-766775b6cb-f8lrc,2.1586182307278134,2.5021115236229203,5,98
+IT,peak350,Heat,wav.3etjbfk5.ingestion-766775b6cb-pcm28,wav.3etjbhl8.ingestion-766775b6cb-pcm28,1.04469954307318,2.1351021127596113,16,98
+IT,peak350,Heat,wav.3etjbh1l.ingestion-766775b6cb-pcm28,wav.3etjbukd.ingestion-766775b6cb-f8lrc,1.0470440219251986,2.4805417322199745,9,98
+IT,peak350,Heat,wav.3etjbhl8.ingestion-766775b6cb-pcm28,wav.3etjbhl8.ingestion-766775b6cb-pcm28,0.6937278923279195,0.6937278923279195,1,98
+IT,peak350,Heat,wav.3etjbi3j.ingestion-766775b6cb-pcm28,wav.3etjbfk5.ingestion-766775b6cb-pcm28,0.9335359428088206,2.5763728209916574,30,98
+IT,peak350,Heat,wav.3etjbicf.ingestion-766775b6cb-f8lrc,wav.3etjbn1f.ingestion-766775b6cb-4r849,0.5655241463775816,1.037426495304889,5,98
+IT,peak350,Heat,wav.3etjbif0.ingestion-766775b6cb-pcm28,wav.3etjbicf.ingestion-766775b6cb-f8lrc,0.7415309615373099,1.3949409435022218,13,98
+IT,peak350,Heat,wav.3etjbk0k.ingestion-766775b6cb-pcm28,wav.3etjbfk5.ingestion-766775b6cb-pcm28,0.7599722402977521,1.3249756505428707,4,98
+IT,peak350,Heat,wav.3etjbk7m.ingestion-766775b6cb-pcm28,wav.3etjbsje.ingestion-766775b6cb-f8lrc,0.8227997183905508,1.709908449349194,21,98
+IT,peak350,Heat,wav.3etjbks7.ingestion-766775b6cb-4r849,wav.3etjb4h8.ingestion-766775b6cb-f8lrc,1.5639146100649057,2.101855866674608,9,98
+IT,peak350,Heat,wav.3etjblkr.ingestion-766775b6cb-pcm28,wav.3etjbpr9.ingestion-766775b6cb-f8lrc,1.2685871135377889,3.0733981439625038,37,98
+IT,peak350,Heat,wav.3etjbllc.ingestion-766775b6cb-f8lrc,wav.3etjbllc.ingestion-766775b6cb-f8lrc,0.682031207343022,0.682031207343022,1,98
+IT,peak350,Heat,wav.3etjbmdo.ingestion-766775b6cb-f8lrc,wav.3etjbq69.ingestion-766775b6cb-4r849,2.9578990681721837,3.858147532723922,3,98
+IT,peak350,Heat,wav.3etjbmrf.ingestion-766775b6cb-pcm28,wav.3etjbq69.ingestion-766775b6cb-4r849,2.650199012349257,3.7562317303244592,5,98
+IT,peak350,Heat,wav.3etjbms0.ingestion-766775b6cb-f8lrc,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,1.661295573781534,2.7098723596381595,24,98
+IT,peak350,Heat,wav.3etjbn1f.ingestion-766775b6cb-4r849,wav.3etjbsje.ingestion-766775b6cb-f8lrc,0.7975423397384721,0.9298559509188727,4,98
+IT,peak350,Heat,wav.3etjbnh6.ingestion-766775b6cb-pcm28,wav.3etjbsje.ingestion-766775b6cb-f8lrc,1.5915152240268673,2.151078214759848,11,98
+IT,peak350,Heat,wav.3etjbnt9.ingestion-766775b6cb-pcm28,wav.3etjbnh6.ingestion-766775b6cb-pcm28,1.200677372216843,2.7327968574144967,35,98
+IT,peak350,Heat,wav.3etjbnuc.ingestion-766775b6cb-4r849,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,1.3608557875668361,1.8977877558542005,5,98
+IT,peak350,Heat,wav.3etjboco.ingestion-766775b6cb-pcm28,wav.3etjbrag.ingestion-766775b6cb-4r849,1.2074964938899055,2.671038837586338,49,98
+IT,peak350,Heat,wav.3etjboi2.ingestion-766775b6cb-f8lrc,wav.3etjmfl3.ingestion-766775b6cb-f8lrc,1.8441091202775568,2.978265962130938,30,98
+IT,peak350,Heat,wav.3etjbosj.ingestion-766775b6cb-4r849,wav.3etjbmdo.ingestion-766775b6cb-f8lrc,0.9120692534315169,2.341338336858783,18,98
+IT,peak350,Heat,wav.3etjbp4s.ingestion-766775b6cb-f8lrc,wav.3etjblkr.ingestion-766775b6cb-pcm28,2.0967133226299812,2.448142352708031,10,98
+IT,peak350,Heat,wav.3etjbp56.ingestion-766775b6cb-pcm28,wav.3etjbp56.ingestion-766775b6cb-pcm28,2.131594707422644,2.131594707422644,1,98
+IT,peak350,Heat,wav.3etjbp86.ingestion-766775b6cb-f8lrc,wav.3etjbq69.ingestion-766775b6cb-4r849,2.7438369589167686,6.468576449828693,64,98
+IT,peak350,Heat,wav.3etjbpr9.ingestion-766775b6cb-f8lrc,wav.3etjbsje.ingestion-766775b6cb-f8lrc,1.4093714880626118,2.140073701462984,26,98
+IT,peak350,Heat,wav.3etjbq38.ingestion-766775b6cb-4r849,wav.3etjbsje.ingestion-766775b6cb-f8lrc,1.1373509752280926,1.7488083746671697,19,98
+IT,peak350,Heat,wav.3etjbq42.ingestion-766775b6cb-pcm28,wav.3etjbq89.ingestion-766775b6cb-f8lrc,1.1452343499519264,2.770721105682957,19,98
+IT,peak350,Heat,wav.3etjbq69.ingestion-766775b6cb-4r849,wav.3etjbpr9.ingestion-766775b6cb-f8lrc,2.2954745573543947,2.423744038619481,2,98
+IT,peak350,Heat,wav.3etjbq89.ingestion-766775b6cb-f8lrc,wav.3etjbnh6.ingestion-766775b6cb-pcm28,0.787317694117317,2.202814609849009,30,98
+IT,peak350,Heat,wav.3etjbr0j.ingestion-766775b6cb-f8lrc,wav.3etjbrag.ingestion-766775b6cb-4r849,0.7242805328963613,1.3015164329760802,10,98
+IT,peak350,Heat,wav.3etjbr46.ingestion-766775b6cb-pcm28,wav.3etjbnuc.ingestion-766775b6cb-4r849,1.5073662449485747,1.7280655980214596,4,98
+IT,peak350,Heat,wav.3etjbrag.ingestion-766775b6cb-4r849,wav.3etjbpr9.ingestion-766775b6cb-f8lrc,1.0824035915714696,1.5648593873796601,10,98
+IT,peak350,Heat,wav.3etjbrpu.ingestion-766775b6cb-pcm28,wav.3etjbicf.ingestion-766775b6cb-f8lrc,1.2544426704613056,3.763845922090078,74,98
+IT,peak350,Heat,wav.3etjbsec.ingestion-766775b6cb-4r849,wav.3etjbsec.ingestion-766775b6cb-4r849,1.0165513938533077,1.0165513938533077,1,98
+IT,peak350,Heat,wav.3etjbsje.ingestion-766775b6cb-f8lrc,wav.3etjbicf.ingestion-766775b6cb-f8lrc,0.9878154289225756,1.2307546710351207,2,98
+IT,peak350,Heat,wav.3etjbsuf.ingestion-766775b6cb-pcm28,wav.3etjbnuc.ingestion-766775b6cb-4r849,1.5617684539132357,3.3077184194521787,53,98
+IT,peak350,Heat,wav.3etjbtn2.ingestion-766775b6cb-f8lrc,wav.3etjbtn2.ingestion-766775b6cb-f8lrc,1.0610176222178243,1.0610176222178243,1,98
+IT,peak350,Heat,wav.3etjbtoi.ingestion-766775b6cb-4r849,wav.3etjbtoi.ingestion-766775b6cb-4r849,0.7168864658270265,0.7168864658270265,1,98
+IT,peak350,Heat,wav.3etjbukd.ingestion-766775b6cb-f8lrc,wav.3etjbrpu.ingestion-766775b6cb-pcm28,2.4167386542668066,2.6453462383837274,5,98
+IT,peak350,Heat,wav.3etjm0qb.ingestion-766775b6cb-f8lrc,wav.3etjbbdt.ingestion-766775b6cb-pcm28,2.0994188047842983,3.238001047406831,32,98
+IT,peak350,Heat,wav.3etjm1s9.ingestion-766775b6cb-4r849,wav.3etjb594.ingestion-766775b6cb-4r849,1.1029717030663109,1.3388281043507992,2,98
+IT,peak350,Heat,wav.3etjm4eg.ingestion-766775b6cb-pcm28,wav.3etjmcgv.ingestion-766775b6cb-4r849,2.275424486192639,5.858027015148385,92,98
+IT,peak350,Heat,wav.3etjm6b7.ingestion-766775b6cb-f8lrc,wav.3etjbfk5.ingestion-766775b6cb-pcm28,1.9944652779701202,3.5775499898145386,29,98
+IT,peak350,Heat,wav.3etjm8la.ingestion-766775b6cb-f8lrc,wav.3etjm8la.ingestion-766775b6cb-f8lrc,2.359177065962408,2.359177065962408,1,98
+IT,peak350,Heat,wav.3etjm933.ingestion-766775b6cb-4r849,wav.3etjm6b7.ingestion-766775b6cb-f8lrc,2.2071520639592257,2.2449953134708673,2,98
+IT,peak350,Heat,wav.3etjm9tc.ingestion-766775b6cb-f8lrc,wav.3etjm6b7.ingestion-766775b6cb-f8lrc,3.0123499455011253,3.607020199955099,3,98
+IT,peak350,Heat,wav.3etjmbet.ingestion-766775b6cb-pcm28,wav.3etjm6b7.ingestion-766775b6cb-f8lrc,1.8155136174687825,3.666422987148895,30,98
+IT,peak350,Heat,wav.3etjmbfe.ingestion-766775b6cb-4r849,wav.3etjmbfe.ingestion-766775b6cb-4r849,1.4742170278693976,1.4742170278693976,1,98
+IT,peak350,Heat,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,0.9307818020607705,0.9307818020607705,1,98
+IT,peak350,Heat,wav.3etjmcgv.ingestion-766775b6cb-4r849,wav.3etjbeu9.ingestion-766775b6cb-pcm28,2.2273599447036485,3.1447782910075763,12,98
+IT,peak350,Heat,wav.3etjmcsj.ingestion-766775b6cb-f8lrc,wav.3etjmbvh.ingestion-766775b6cb-f8lrc,1.9786046204455368,3.7402852050123334,64,98
+IT,peak350,Heat,wav.3etjmd8j.ingestion-766775b6cb-f8lrc,wav.3etjmd8j.ingestion-766775b6cb-f8lrc,1.8685443984221668,1.8685443984221668,1,98
+IT,peak350,Heat,wav.3etjmdqv.ingestion-766775b6cb-f8lrc,wav.3etjmhca.ingestion-766775b6cb-4r849,1.5320148080620846,4.476303924553378,16,98
+IT,peak350,Heat,wav.3etjmf6j.ingestion-766775b6cb-4r849,wav.3etjmdqv.ingestion-766775b6cb-f8lrc,2.6043952971434434,3.4397314834793393,3,98
+IT,peak350,Heat,wav.3etjmfbh.ingestion-766775b6cb-4r849,wav.3etjbtoi.ingestion-766775b6cb-4r849,1.7894409500239292,3.5028654814096964,52,98
+IT,peak350,Heat,wav.3etjmfl3.ingestion-766775b6cb-f8lrc,wav.3etjmfl3.ingestion-766775b6cb-f8lrc,1.3135203866072045,1.3135203866072045,1,98
+IT,peak350,Heat,wav.3etjmfsq.ingestion-766775b6cb-pcm28,wav.3etjmfsq.ingestion-766775b6cb-pcm28,1.02562243974362,1.02562243974362,1,98
+IT,peak350,Heat,wav.3etjmgk9.ingestion-766775b6cb-f8lrc,wav.3etjmd8j.ingestion-766775b6cb-f8lrc,2.6268643057841126,4.728134982947289,63,98
+IT,peak350,Heat,wav.3etjmhca.ingestion-766775b6cb-4r849,wav.3etjm4eg.ingestion-766775b6cb-pcm28,2.1622593716805905,3.2838785820763374,17,98
+IT,peak350,Injury or death,wav.3g1c0mto.ingestion-6c6c958649-b6tr7,wav.3h617g6q.ingestion-57d4dcd5f5-h45dk,5.141398962480914,7.275414562178041,18,27
+IT,peak350,Injury or death,wav.3g1c0n9m.ingestion-6c6c958649-b6tr7,wav.3g1c0n9m.ingestion-6c6c958649-b6tr7,1.276132860545132,1.276132860545132,1,27
+IT,peak350,Injury or death,wav.3g1c0nd5.ingestion-6c6c958649-2mxjb,wav.3g1c0nd5.ingestion-6c6c958649-2mxjb,1.753996877017186,1.753996877017186,1,27
+IT,peak350,Injury or death,wav.3h617d28.ingestion-57d4dcd5f5-qdxm2,wav.3h617gb5.ingestion-57d4dcd5f5-qdxm2,1.1746015915204089,2.022932675700398,4,27
+IT,peak350,Injury or death,wav.3h617d7l.ingestion-57d4dcd5f5-qdxm2,wav.3h617d7l.ingestion-57d4dcd5f5-qdxm2,1.137269130037802,1.137269130037802,1,27
+IT,peak350,Injury or death,wav.3h617d90.ingestion-57d4dcd5f5-h45dk,wav.3h617e56.ingestion-57d4dcd5f5-87xdh,2.366209008869112,3.2801382809535773,15,27
+IT,peak350,Injury or death,wav.3h617dtc.ingestion-57d4dcd5f5-qdxm2,wav.3h617e56.ingestion-57d4dcd5f5-87xdh,1.0381101800466004,1.201396576848095,2,27
+IT,peak350,Injury or death,wav.3h617dti.ingestion-57d4dcd5f5-qdxm2,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,0.9267881606419212,1.4315028860822492,3,27
+IT,peak350,Injury or death,wav.3h617e36.ingestion-57d4dcd5f5-87xdh,wav.3h617e36.ingestion-57d4dcd5f5-87xdh,0.9461510596706755,0.9461510596706755,1,27
+IT,peak350,Injury or death,wav.3h617e56.ingestion-57d4dcd5f5-87xdh,wav.3h617e56.ingestion-57d4dcd5f5-87xdh,1.433853652426367,1.433853652426367,1,27
+IT,peak350,Injury or death,wav.3h617ed0.ingestion-57d4dcd5f5-87xdh,wav.3h617ess.ingestion-57d4dcd5f5-87xdh,1.2529226954430495,2.010203605313262,10,27
+IT,peak350,Injury or death,wav.3h617efn.ingestion-57d4dcd5f5-87xdh,wav.3h617g9s.ingestion-57d4dcd5f5-qdxm2,1.4427040372232875,1.5685554779987507,2,27
+IT,peak350,Injury or death,wav.3h617eke.ingestion-57d4dcd5f5-qdxm2,wav.3h617eke.ingestion-57d4dcd5f5-qdxm2,0.852646218837763,0.852646218837763,1,27
+IT,peak350,Injury or death,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,wav.3h617ed0.ingestion-57d4dcd5f5-87xdh,1.4057433751279322,2.1418255397380874,4,27
+IT,peak350,Injury or death,wav.3h617esi.ingestion-57d4dcd5f5-87xdh,wav.3h617eke.ingestion-57d4dcd5f5-qdxm2,1.1362377295028443,1.5594315034301989,5,27
+IT,peak350,Injury or death,wav.3h617ess.ingestion-57d4dcd5f5-87xdh,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,1.3912569168267859,1.7003522104529871,2,27
+IT,peak350,Injury or death,wav.3h617et3.ingestion-57d4dcd5f5-qdxm2,wav.3h617et3.ingestion-57d4dcd5f5-qdxm2,0.7309962158948498,0.7309962158948498,1,27
+IT,peak350,Injury or death,wav.3h617f2n.ingestion-57d4dcd5f5-qdxm2,wav.3h617efn.ingestion-57d4dcd5f5-87xdh,1.2391152883003376,1.7881726664334732,7,27
+IT,peak350,Injury or death,wav.3h617f3d.ingestion-57d4dcd5f5-h45dk,wav.3h617g32.ingestion-57d4dcd5f5-h45dk,0.9763581652810766,1.3556411056071456,7,27
+IT,peak350,Injury or death,wav.3h617f3l.ingestion-57d4dcd5f5-87xdh,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,1.0863165959147936,2.632654661165128,19,27
+IT,peak350,Injury or death,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,1.1503255848718859,1.1503255848718859,1,27
+IT,peak350,Injury or death,wav.3h617ft5.ingestion-57d4dcd5f5-qdxm2,wav.3h617g32.ingestion-57d4dcd5f5-h45dk,1.285450639874153,1.5306101384122675,3,27
+IT,peak350,Injury or death,wav.3h617g32.ingestion-57d4dcd5f5-h45dk,wav.3h617eos.ingestion-57d4dcd5f5-qdxm2,0.9750269627186195,1.4997239150119888,4,27
+IT,peak350,Injury or death,wav.3h617g6q.ingestion-57d4dcd5f5-h45dk,wav.3h617fhk.ingestion-57d4dcd5f5-87xdh,1.4316447753050006,1.8360489991177258,7,27
+IT,peak350,Injury or death,wav.3h617g9s.ingestion-57d4dcd5f5-qdxm2,wav.3h617g9s.ingestion-57d4dcd5f5-qdxm2,0.9150340204233985,0.9150340204233985,1,27
+IT,peak350,Injury or death,wav.3h617ga3.ingestion-57d4dcd5f5-87xdh,wav.3h617f3l.ingestion-57d4dcd5f5-87xdh,2.1608551342803164,2.939903609277933,7,27
+IT,peak350,Injury or death,wav.3h617gb5.ingestion-57d4dcd5f5-qdxm2,wav.3h617gb5.ingestion-57d4dcd5f5-qdxm2,1.1797092055537475,1.1797092055537475,1,27
+IT,peak350,Mother-kid reunion,wav.3gp2njlp.ingestion-67f8c46c97-lfpgh,wav.3gp2njvf.ingestion-67f8c46c97-8zk2f,1.2490629437526546,2.6454071187541013,28,46
+IT,peak350,Mother-kid reunion,wav.3gp2njvf.ingestion-67f8c46c97-8zk2f,wav.3gp2nmbk.ingestion-67f8c46c97-8mft8,1.0549404863415444,1.3784124637225141,6,46
+IT,peak350,Mother-kid reunion,wav.3gp2nkd1.ingestion-67f8c46c97-8zk2f,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,2.1212574835389946,5.270677249670105,44,46
+IT,peak350,Mother-kid reunion,wav.3gp2nkie.ingestion-67f8c46c97-8zk2f,wav.3gp2notr.ingestion-67f8c46c97-lfpgh,1.116252965887179,1.333206244415059,5,46
+IT,peak350,Mother-kid reunion,wav.3gp2nkkb.ingestion-67f8c46c97-lfpgh,wav.3gp2nl0c.ingestion-67f8c46c97-8mft8,2.8685431656091405,2.9232799103194167,3,46
+IT,peak350,Mother-kid reunion,wav.3gp2nks0.ingestion-67f8c46c97-lfpgh,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,1.168695970331834,2.393696462981959,19,46
+IT,peak350,Mother-kid reunion,wav.3gp2nkve.ingestion-67f8c46c97-8zk2f,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,2.339327218398392,3.368217669086462,7,46
+IT,peak350,Mother-kid reunion,wav.3gp2nkvu.ingestion-67f8c46c97-8mft8,wav.3gp2nmbk.ingestion-67f8c46c97-8mft8,1.2706617483400864,1.7813950999080455,6,46
+IT,peak350,Mother-kid reunion,wav.3gp2nl0c.ingestion-67f8c46c97-8mft8,wav.3gp2nl0c.ingestion-67f8c46c97-8mft8,0.8304554204099143,0.8304554204099143,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nl40.ingestion-67f8c46c97-8zk2f,wav.3gp2nmtl.ingestion-67f8c46c97-8zk2f,1.8624476422475023,6.410862381776368,46,46
+IT,peak350,Mother-kid reunion,wav.3gp2nl4e.ingestion-67f8c46c97-8zk2f,wav.3gp2nl8d.ingestion-67f8c46c97-8mft8,0.7696112683141109,0.946055319029892,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2nl8d.ingestion-67f8c46c97-8mft8,wav.3gp2nkie.ingestion-67f8c46c97-8zk2f,1.2837556993821324,1.3225783414883507,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2nlfm.ingestion-67f8c46c97-8mft8,wav.3gp2nm96.ingestion-67f8c46c97-lfpgh,1.5100407144257213,7.432087181841832,46,46
+IT,peak350,Mother-kid reunion,wav.3gp2nlo7.ingestion-67f8c46c97-8mft8,wav.3gp2nnot.ingestion-67f8c46c97-8mft8,2.9943640587859237,4.391882579535493,30,46
+IT,peak350,Mother-kid reunion,wav.3gp2nm96.ingestion-67f8c46c97-lfpgh,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,2.3650784861891694,3.6114779043391017,23,46
+IT,peak350,Mother-kid reunion,wav.3gp2nm9l.ingestion-67f8c46c97-8zk2f,wav.3gp2nm9l.ingestion-67f8c46c97-8zk2f,0.952330039233262,0.952330039233262,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nm9r.ingestion-67f8c46c97-lfpgh,wav.3gp2nmbf.ingestion-67f8c46c97-8mft8,1.9142806167585409,1.9453165242929835,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmbf.ingestion-67f8c46c97-8mft8,wav.3gp2nmbf.ingestion-67f8c46c97-8mft8,1.333647103461651,1.333647103461651,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmbk.ingestion-67f8c46c97-8mft8,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,1.805197515529808,2.8955576580764655,22,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmhr.ingestion-67f8c46c97-8mft8,wav.3gp2nmss.ingestion-67f8c46c97-lfpgh,1.955526675714003,2.797891021764471,11,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmpa.ingestion-67f8c46c97-8mft8,wav.3gp2nlo7.ingestion-67f8c46c97-8mft8,1.2245450419379798,1.4942007171794696,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmso.ingestion-67f8c46c97-8mft8,wav.3gp2npsq.ingestion-67f8c46c97-lfpgh,0.9697209359788718,4.615226178939524,44,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmss.ingestion-67f8c46c97-lfpgh,wav.3gp2nnot.ingestion-67f8c46c97-8mft8,1.9328632445229477,3.1275202184523114,20,46
+IT,peak350,Mother-kid reunion,wav.3gp2nmtl.ingestion-67f8c46c97-8zk2f,wav.3gp2npsq.ingestion-67f8c46c97-lfpgh,1.4269742402186887,3.506220115989326,35,46
+IT,peak350,Mother-kid reunion,wav.3gp2nn2p.ingestion-67f8c46c97-8mft8,wav.3gp2nn5r.ingestion-67f8c46c97-lfpgh,1.4753002157823099,1.5763956083921964,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2nn5r.ingestion-67f8c46c97-lfpgh,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,1.8255667180650088,4.267105931515898,37,46
+IT,peak350,Mother-kid reunion,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,wav.3gp2nn64.ingestion-67f8c46c97-lfpgh,1.311719967819472,1.311719967819472,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nn9u.ingestion-67f8c46c97-lfpgh,wav.3gp2nn9u.ingestion-67f8c46c97-lfpgh,1.7581644125249767,1.7581644125249767,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nn9v.ingestion-67f8c46c97-8zk2f,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,1.899836057788349,2.144775239099491,4,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnac.ingestion-67f8c46c97-8zk2f,wav.3gp2nkie.ingestion-67f8c46c97-8zk2f,1.7093563989544396,2.38916287556593,10,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,1.5283774576037996,1.5283774576037996,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnmk.ingestion-67f8c46c97-8zk2f,wav.3gp2nnmk.ingestion-67f8c46c97-8zk2f,0.7911450901843894,0.7911450901843894,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,1.9128550309399843,3.2989980832909156,13,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnon.ingestion-67f8c46c97-8mft8,wav.3gp2nnjv.ingestion-67f8c46c97-8zk2f,2.9553868733338344,4.157965606558021,9,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnot.ingestion-67f8c46c97-8mft8,wav.3gp2nnot.ingestion-67f8c46c97-8mft8,2.040919257235042,2.040919257235042,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,wav.3gp2npsq.ingestion-67f8c46c97-lfpgh,1.7807468970984148,1.804372789901387,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2no4p.ingestion-67f8c46c97-8zk2f,wav.3gp2no4p.ingestion-67f8c46c97-8zk2f,2.24280559421602,2.24280559421602,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2no50.ingestion-67f8c46c97-8mft8,wav.3gp2nmss.ingestion-67f8c46c97-lfpgh,2.088403392305233,3.102277336838623,15,46
+IT,peak350,Mother-kid reunion,wav.3gp2no77.ingestion-67f8c46c97-8zk2f,wav.3gp2nnu9.ingestion-67f8c46c97-lfpgh,1.3108132101831553,1.4290533842923385,3,46
+IT,peak350,Mother-kid reunion,wav.3gp2nocu.ingestion-67f8c46c97-8mft8,wav.3gp2nmbk.ingestion-67f8c46c97-8mft8,0.9042506083415286,0.9790285083982528,2,46
+IT,peak350,Mother-kid reunion,wav.3gp2noob.ingestion-67f8c46c97-lfpgh,wav.3gp2nl0c.ingestion-67f8c46c97-8mft8,1.3032926171020933,1.588432253211959,5,46
+IT,peak350,Mother-kid reunion,wav.3gp2noti.ingestion-67f8c46c97-8zk2f,wav.3gp2noti.ingestion-67f8c46c97-8zk2f,1.5972673155590456,1.5972673155590456,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2notr.ingestion-67f8c46c97-lfpgh,wav.3gp2noti.ingestion-67f8c46c97-8zk2f,1.4266811344176735,1.7906368092639267,6,46
+IT,peak350,Mother-kid reunion,wav.3gp2npej.ingestion-67f8c46c97-8mft8,wav.3gp2npej.ingestion-67f8c46c97-8mft8,0.6858224043017473,0.6858224043017473,1,46
+IT,peak350,Mother-kid reunion,wav.3gp2nprb.ingestion-67f8c46c97-lfpgh,wav.3gp2nnnm.ingestion-67f8c46c97-8zk2f,1.0679019012439874,1.547576550315804,7,46
+IT,peak350,Mother-kid reunion,wav.3gp2npsq.ingestion-67f8c46c97-lfpgh,wav.3gp2nkvu.ingestion-67f8c46c97-8mft8,1.5521657346835473,3.1219979251142815,30,46
+IT,peak350,Mother-kid separation,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,4.561922470506311,4.561922470506311,1,30
+IT,peak350,Mother-kid separation,wav.3gp2os20.ingestion-67f8c46c97-8mft8,wav.3gp2osb0.ingestion-67f8c46c97-8mft8,1.5389631501794212,3.288738194546021,7,30
+IT,peak350,Mother-kid separation,wav.3gp2os92.ingestion-67f8c46c97-8zk2f,wav.3gp2os92.ingestion-67f8c46c97-8zk2f,1.5577702036836998,1.5577702036836998,1,30
+IT,peak350,Mother-kid separation,wav.3gp2osb0.ingestion-67f8c46c97-8mft8,wav.3gp2osb0.ingestion-67f8c46c97-8mft8,2.0261708152693894,2.0261708152693894,1,30
+IT,peak350,Mother-kid separation,wav.3gp2osdn.ingestion-67f8c46c97-8zk2f,wav.3gp2osdn.ingestion-67f8c46c97-8zk2f,2.4715202893275965,2.4715202893275965,1,30
+IT,peak350,Mother-kid separation,wav.3gp2osfu.ingestion-67f8c46c97-lfpgh,wav.3gp2osfu.ingestion-67f8c46c97-lfpgh,1.2774530150697814,1.2774530150697814,1,30
+IT,peak350,Mother-kid separation,wav.3gp2osnt.ingestion-67f8c46c97-8zk2f,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,1.3304630570618912,3.6107384681794326,7,30
+IT,peak350,Mother-kid separation,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,1.476993035941918,1.476993035941918,1,30
+IT,peak350,Mother-kid separation,wav.3gp2ot1e.ingestion-67f8c46c97-8mft8,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,2.8887265274773872,3.8562385945731648,6,30
+IT,peak350,Mother-kid separation,wav.3gp2otde.ingestion-67f8c46c97-8zk2f,wav.3gp2otde.ingestion-67f8c46c97-8zk2f,1.3719671749591664,1.3719671749591664,1,30
+IT,peak350,Mother-kid separation,wav.3gp2otek.ingestion-67f8c46c97-8zk2f,wav.3gp2otek.ingestion-67f8c46c97-8zk2f,1.8089816574631155,1.8089816574631155,1,30
+IT,peak350,Mother-kid separation,wav.3gp2otrf.ingestion-67f8c46c97-8zk2f,wav.3gp2otrf.ingestion-67f8c46c97-8zk2f,1.3114105910959728,1.3114105910959728,1,30
+IT,peak350,Mother-kid separation,wav.3gp2otrn.ingestion-67f8c46c97-8mft8,wav.3gp2otrn.ingestion-67f8c46c97-8mft8,1.366382577605416,1.366382577605416,1,30
+IT,peak350,Mother-kid separation,wav.3gp2oudn.ingestion-67f8c46c97-8zk2f,wav.3gp2oujd.ingestion-67f8c46c97-8zk2f,2.992725657295998,4.0991131809342445,13,30
+IT,peak350,Mother-kid separation,wav.3gp2ouhl.ingestion-67f8c46c97-lfpgh,wav.3gp2ouhl.ingestion-67f8c46c97-lfpgh,1.3278375103864115,1.3278375103864115,1,30
+IT,peak350,Mother-kid separation,wav.3gp2oujd.ingestion-67f8c46c97-8zk2f,wav.3gp2ous3.ingestion-67f8c46c97-8zk2f,1.3067540335657402,1.4632095451115543,2,30
+IT,peak350,Mother-kid separation,wav.3gp2our0.ingestion-67f8c46c97-8mft8,wav.3gp2our0.ingestion-67f8c46c97-8mft8,2.33773257922201,2.33773257922201,1,30
+IT,peak350,Mother-kid separation,wav.3gp2ous3.ingestion-67f8c46c97-8zk2f,wav.3gp2ous3.ingestion-67f8c46c97-8zk2f,2.1805604887313317,2.1805604887313317,1,30
+IT,peak350,Mother-kid separation,wav.3gp2ouv1.ingestion-67f8c46c97-lfpgh,wav.3gp2ouv1.ingestion-67f8c46c97-lfpgh,1.3122896625723748,1.3122896625723748,1,30
+IT,peak350,Mother-kid separation,wav.3gp2ov1j.ingestion-67f8c46c97-8zk2f,wav.3gp2ov1j.ingestion-67f8c46c97-8zk2f,1.3854737694881096,1.3854737694881096,1,30
+IT,peak350,Mother-kid separation,wav.3gp2ov6m.ingestion-67f8c46c97-8mft8,wav.3gp2osr6.ingestion-67f8c46c97-lfpgh,1.8162788571192805,2.107342808000654,4,30
+IT,peak350,Mother-kid separation,wav.3gp2ovg8.ingestion-67f8c46c97-lfpgh,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,1.3427339216006866,1.8064490698961289,4,30
+IT,peak350,Mother-kid separation,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,0.8583779886880629,0.8583779886880629,1,30
+IT,peak350,Mother-kid separation,wav.3gp2ovmg.ingestion-67f8c46c97-8zk2f,wav.3gp2ovk0.ingestion-67f8c46c97-8mft8,0.6380559231950879,1.0741810845504098,3,30
+IT,peak350,Mother-kid separation,wav.3gp2p08s.ingestion-67f8c46c97-lfpgh,wav.3gp2os1r.ingestion-67f8c46c97-8zk2f,2.3780333874012896,2.5302185125072247,3,30
+IT,peak350,Mother-kid separation,wav.3gp2p08v.ingestion-67f8c46c97-8zk2f,wav.3gp2ovg8.ingestion-67f8c46c97-lfpgh,1.3458020420461156,1.998521906109018,3,30
+IT,peak350,Mother-kid separation,wav.3gp2p0ae.ingestion-67f8c46c97-8zk2f,wav.3gp2p0l3.ingestion-67f8c46c97-8mft8,0.8789738407202127,1.3087752547420959,3,30
+IT,peak350,Mother-kid separation,wav.3gp2p0cm.ingestion-67f8c46c97-lfpgh,wav.3gp2osfu.ingestion-67f8c46c97-lfpgh,1.9971983778656632,5.117332565710642,23,30
+IT,peak350,Mother-kid separation,wav.3gp2p0l3.ingestion-67f8c46c97-8mft8,wav.3gp2p0ae.ingestion-67f8c46c97-8zk2f,1.582853683682609,1.8515151373856373,2,30
+IT,peak350,Mother-kid separation,wav.3gp2p0q5.ingestion-67f8c46c97-8mft8,wav.3gp2otde.ingestion-67f8c46c97-8zk2f,1.8547038106415639,1.9507532385359476,3,30
+IT,peak350,Parturition,wav.3etja32j.ingestion-766775b6cb-f8lrc,wav.3etjtn6u.ingestion-766775b6cb-f8lrc,0.9576742939424497,1.4441370318763296,2,60
+IT,peak350,Parturition,wav.3etjrebq.ingestion-766775b6cb-f8lrc,wav.3etjtp10.ingestion-766775b6cb-f8lrc,1.5987442497022297,3.1513272888295343,20,60
+IT,peak350,Parturition,wav.3etjretf.ingestion-766775b6cb-f8lrc,wav.3etjrlsp.ingestion-766775b6cb-4r849,1.9779150807123695,3.110471336982058,21,60
+IT,peak350,Parturition,wav.3etjrfi2.ingestion-766775b6cb-f8lrc,wav.3etjrfi2.ingestion-766775b6cb-f8lrc,1.8353901809635376,1.8353901809635376,1,60
+IT,peak350,Parturition,wav.3etjrfqd.ingestion-766775b6cb-4r849,wav.3etjum33.ingestion-766775b6cb-f8lrc,1.7647347782030163,2.6089066076578336,11,60
+IT,peak350,Parturition,wav.3etjri3d.ingestion-766775b6cb-f8lrc,wav.3etjri3d.ingestion-766775b6cb-f8lrc,1.8191617077710425,1.8191617077710425,1,60
+IT,peak350,Parturition,wav.3etjriap.ingestion-766775b6cb-pcm28,wav.3etjrktu.ingestion-766775b6cb-f8lrc,1.8063172415741395,2.3526542590933586,2,60
+IT,peak350,Parturition,wav.3etjrktu.ingestion-766775b6cb-f8lrc,wav.3etjrll1.ingestion-766775b6cb-pcm28,1.8158551641976446,2.9921574228773604,11,60
+IT,peak350,Parturition,wav.3etjrll1.ingestion-766775b6cb-pcm28,wav.3etjrlsp.ingestion-766775b6cb-4r849,0.9717618422407006,1.059841911801973,2,60
+IT,peak350,Parturition,wav.3etjrlo1.ingestion-766775b6cb-pcm28,wav.3etjrlo1.ingestion-766775b6cb-pcm28,1.8109417577627485,1.8109417577627485,1,60
+IT,peak350,Parturition,wav.3etjrlsp.ingestion-766775b6cb-4r849,wav.3etjrlsp.ingestion-766775b6cb-4r849,1.3227352284218012,1.3227352284218012,1,60
+IT,peak350,Parturition,wav.3etjtj8b.ingestion-766775b6cb-pcm28,wav.3etjtj8b.ingestion-766775b6cb-pcm28,3.2806155817048106,3.2806155817048106,1,60
+IT,peak350,Parturition,wav.3etjtjo6.ingestion-766775b6cb-f8lrc,wav.3etjtl9v.ingestion-766775b6cb-pcm28,2.1002958411124943,2.1978986038942843,2,60
+IT,peak350,Parturition,wav.3etjtjsc.ingestion-766775b6cb-4r849,wav.3etjtk23.ingestion-766775b6cb-pcm28,0.9421299465527282,0.967643306767116,2,60
+IT,peak350,Parturition,wav.3etjtk1q.ingestion-766775b6cb-4r849,wav.3etjtk1q.ingestion-766775b6cb-4r849,1.9930184467319396,1.9930184467319396,1,60
+IT,peak350,Parturition,wav.3etjtk23.ingestion-766775b6cb-pcm28,wav.3etjtjsc.ingestion-766775b6cb-4r849,2.3354783978732443,2.6519499788976484,2,60
+IT,peak350,Parturition,wav.3etjtksp.ingestion-766775b6cb-pcm28,wav.3etjtjsc.ingestion-766775b6cb-4r849,1.4312990566864374,1.8905894499853972,4,60
+IT,peak350,Parturition,wav.3etjtl31.ingestion-766775b6cb-4r849,wav.3etjtj8b.ingestion-766775b6cb-pcm28,1.3501640003423407,1.7846597071285832,3,60
+IT,peak350,Parturition,wav.3etjtl93.ingestion-766775b6cb-f8lrc,wav.3etjtl93.ingestion-766775b6cb-f8lrc,1.4326091064041737,1.4326091064041737,1,60
+IT,peak350,Parturition,wav.3etjtl9v.ingestion-766775b6cb-pcm28,wav.3etjtl9v.ingestion-766775b6cb-pcm28,1.4802047631930408,1.4802047631930408,1,60
+IT,peak350,Parturition,wav.3etjtlvp.ingestion-766775b6cb-4r849,wav.3etjtlvp.ingestion-766775b6cb-4r849,1.0490171757965392,1.0490171757965392,1,60
+IT,peak350,Parturition,wav.3etjtm3o.ingestion-766775b6cb-f8lrc,wav.3etjtm3o.ingestion-766775b6cb-f8lrc,1.3633130374378288,1.3633130374378288,1,60
+IT,peak350,Parturition,wav.3etjtm81.ingestion-766775b6cb-pcm28,wav.3etjtm81.ingestion-766775b6cb-pcm28,1.534428700425134,1.534428700425134,1,60
+IT,peak350,Parturition,wav.3etjtmar.ingestion-766775b6cb-pcm28,wav.3etjtoc0.ingestion-766775b6cb-f8lrc,1.6257011907646102,4.446094460096331,51,60
+IT,peak350,Parturition,wav.3etjtmjm.ingestion-766775b6cb-pcm28,wav.3etjupdq.ingestion-766775b6cb-4r849,2.012331158920702,2.6719110251768905,10,60
+IT,peak350,Parturition,wav.3etjtmmt.ingestion-766775b6cb-4r849,wav.3etjuukc.ingestion-766775b6cb-pcm28,1.0443488686331015,3.57545026623261,23,60
+IT,peak350,Parturition,wav.3etjtmsi.ingestion-766775b6cb-pcm28,wav.3etjtmmt.ingestion-766775b6cb-4r849,1.6011271907164821,2.902551280234614,12,60
+IT,peak350,Parturition,wav.3etjtn00.ingestion-766775b6cb-4r849,wav.3etjtn00.ingestion-766775b6cb-4r849,1.4718051865102422,1.4718051865102422,1,60
+IT,peak350,Parturition,wav.3etjtn6u.ingestion-766775b6cb-f8lrc,wav.3etjtmjm.ingestion-766775b6cb-pcm28,2.748183229603545,2.8605332133869994,3,60
+IT,peak350,Parturition,wav.3etjtnbi.ingestion-766775b6cb-pcm28,wav.3etjtjo6.ingestion-766775b6cb-f8lrc,2.8904116729873657,3.1374852703088996,2,60
+IT,peak350,Parturition,wav.3etjtnfc.ingestion-766775b6cb-pcm28,wav.3etjtmmt.ingestion-766775b6cb-4r849,2.2811271422050114,4.532650475117156,25,60
+IT,peak350,Parturition,wav.3etjtoc0.ingestion-766775b6cb-f8lrc,wav.3etjupdq.ingestion-766775b6cb-4r849,2.2227796703984817,3.7462804601432156,21,60
+IT,peak350,Parturition,wav.3etjtonr.ingestion-766775b6cb-4r849,wav.3etjrfi2.ingestion-766775b6cb-f8lrc,1.2082296556899228,1.625808184875512,2,60
+IT,peak350,Parturition,wav.3etjtp10.ingestion-766775b6cb-f8lrc,wav.3etjutuc.ingestion-766775b6cb-pcm28,2.257877150584113,3.177684575065877,11,60
+IT,peak350,Parturition,wav.3etjtpop.ingestion-766775b6cb-f8lrc,wav.3etjupdq.ingestion-766775b6cb-4r849,2.778457286014402,2.8465582159054352,2,60
+IT,peak350,Parturition,wav.3etjtq0s.ingestion-766775b6cb-f8lrc,wav.3etjtn00.ingestion-766775b6cb-4r849,2.2056708417147894,4.97647517886091,36,60
+IT,peak350,Parturition,wav.3etjum33.ingestion-766775b6cb-f8lrc,wav.3etjrll1.ingestion-766775b6cb-pcm28,1.6083900449444246,2.2202041452612975,4,60
+IT,peak350,Parturition,wav.3etjunj8.ingestion-766775b6cb-f8lrc,wav.3etjutgs.ingestion-766775b6cb-f8lrc,2.0965793829458046,2.7774194050201615,8,60
+IT,peak350,Parturition,wav.3etjuohl.ingestion-766775b6cb-f8lrc,wav.3etjunj8.ingestion-766775b6cb-f8lrc,1.3168676101192887,1.4706322889232284,4,60
+IT,peak350,Parturition,wav.3etjup26.ingestion-766775b6cb-f8lrc,wav.3etjrlo1.ingestion-766775b6cb-pcm28,1.714239398973126,2.6746064336337927,5,60
+IT,peak350,Parturition,wav.3etjupdq.ingestion-766775b6cb-4r849,wav.3etjur92.ingestion-766775b6cb-4r849,1.1740068445137755,1.2822310974340205,2,60
+IT,peak350,Parturition,wav.3etjupl4.ingestion-766775b6cb-4r849,wav.3etjretf.ingestion-766775b6cb-f8lrc,3.07409510733315,3.706772007981116,9,60
+IT,peak350,Parturition,wav.3etjupm0.ingestion-766775b6cb-f8lrc,wav.3etjupm0.ingestion-766775b6cb-f8lrc,2.6297039091814445,2.6297039091814445,1,60
+IT,peak350,Parturition,wav.3etjuq14.ingestion-766775b6cb-pcm28,wav.3etjur92.ingestion-766775b6cb-4r849,1.1796380354818679,1.956189733659913,5,60
+IT,peak350,Parturition,wav.3etjuq8i.ingestion-766775b6cb-4r849,wav.3etjrlo1.ingestion-766775b6cb-pcm28,2.3216062349222515,2.592045975969867,3,60
+IT,peak350,Parturition,wav.3etjuqof.ingestion-766775b6cb-f8lrc,wav.3etjupdq.ingestion-766775b6cb-4r849,1.7458191690917344,1.8901261152621798,2,60
+IT,peak350,Parturition,wav.3etjur92.ingestion-766775b6cb-4r849,wav.3etjutgs.ingestion-766775b6cb-f8lrc,1.0464231843595324,1.4924893944884159,7,60
+IT,peak350,Parturition,wav.3etjurkv.ingestion-766775b6cb-f8lrc,wav.3etjuukc.ingestion-766775b6cb-pcm28,1.1172253819581792,1.9430982800635745,5,60
+IT,peak350,Parturition,wav.3etjuro8.ingestion-766775b6cb-4r849,wav.3etjuq14.ingestion-766775b6cb-pcm28,1.380891670104354,2.8345115526629563,12,60
+IT,peak350,Parturition,wav.3etjurv0.ingestion-766775b6cb-pcm28,wav.3etjurkv.ingestion-766775b6cb-f8lrc,2.1155653207172405,3.0783575773220537,13,60
+IT,peak350,Parturition,wav.3etjusae.ingestion-766775b6cb-f8lrc,wav.3etjute1.ingestion-766775b6cb-4r849,0.45966895646121286,0.9005603700007494,4,60
+IT,peak350,Parturition,wav.3etjusaj.ingestion-766775b6cb-pcm28,wav.3etjup26.ingestion-766775b6cb-f8lrc,2.791458700561777,3.069864817466763,2,60
+IT,peak350,Parturition,wav.3etjusnp.ingestion-766775b6cb-4r849,wav.3etjut8i.ingestion-766775b6cb-pcm28,0.9383432132677718,1.3060193879851447,3,60
+IT,peak350,Parturition,wav.3etjut1n.ingestion-766775b6cb-pcm28,wav.3etjutgs.ingestion-766775b6cb-f8lrc,1.8254012443293375,1.8639024233399928,2,60
+IT,peak350,Parturition,wav.3etjut8i.ingestion-766775b6cb-pcm28,wav.3etjute1.ingestion-766775b6cb-4r849,0.8019789131908714,1.3021916453069868,3,60
+IT,peak350,Parturition,wav.3etjute1.ingestion-766775b6cb-4r849,wav.3etjusnp.ingestion-766775b6cb-4r849,0.9258417677754107,1.1669416413901927,3,60
+IT,peak350,Parturition,wav.3etjutgs.ingestion-766775b6cb-f8lrc,wav.3etjutgs.ingestion-766775b6cb-f8lrc,1.182984195362115,1.182984195362115,1,60
+IT,peak350,Parturition,wav.3etjutuc.ingestion-766775b6cb-pcm28,wav.3etjtmsi.ingestion-766775b6cb-pcm28,1.3148656045702511,2.055810315280775,7,60
+IT,peak350,Parturition,wav.3etjuudm.ingestion-766775b6cb-4r849,wav.3etjuudm.ingestion-766775b6cb-4r849,0.7357910074553538,0.7357910074553538,1,60
+IT,peak350,Parturition,wav.3etjuukc.ingestion-766775b6cb-pcm28,wav.3etjtmjm.ingestion-766775b6cb-pcm28,1.322741184578013,1.3431920267905413,2,60
+IT,peak350,Presence of unknown visitors,wav.3g723d5l.ingestion-5658b4dcf-6fwch,wav.3g723gq2.ingestion-5658b4dcf-m26pc,2.6359753788431517,3.8987686648027133,3,43
+IT,peak350,Presence of unknown visitors,wav.3g723da4.ingestion-5658b4dcf-m26pc,wav.3g723djn.ingestion-5658b4dcf-6fwch,1.8238309400189763,2.836712025968476,15,43
+IT,peak350,Presence of unknown visitors,wav.3g723deu.ingestion-5658b4dcf-8mwv7,wav.3g723deu.ingestion-5658b4dcf-8mwv7,2.450045461650191,2.450045461650191,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723djn.ingestion-5658b4dcf-6fwch,wav.3g723e6e.ingestion-5658b4dcf-8mwv7,2.908711561306794,3.814487704366019,6,43
+IT,peak350,Presence of unknown visitors,wav.3g723drs.ingestion-5658b4dcf-8mwv7,wav.3g723e6e.ingestion-5658b4dcf-8mwv7,2.1173973756202202,3.1718009959687414,7,43
+IT,peak350,Presence of unknown visitors,wav.3g723e6e.ingestion-5658b4dcf-8mwv7,wav.3g723e6e.ingestion-5658b4dcf-8mwv7,3.7323445615820208,3.7323445615820208,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723e8o.ingestion-5658b4dcf-6fwch,wav.3g723e8o.ingestion-5658b4dcf-6fwch,1.680874445537106,1.680874445537106,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723ev0.ingestion-5658b4dcf-6fwch,wav.3g723ev0.ingestion-5658b4dcf-6fwch,1.3656782659192026,1.3656782659192026,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723g6m.ingestion-5658b4dcf-8mwv7,wav.3g723d5l.ingestion-5658b4dcf-6fwch,3.7184057948526945,5.075362138690651,9,43
+IT,peak350,Presence of unknown visitors,wav.3g723g8a.ingestion-5658b4dcf-8mwv7,wav.3g723i3k.ingestion-5658b4dcf-m26pc,1.1159545441247674,1.5700987420336245,4,43
+IT,peak350,Presence of unknown visitors,wav.3g723g9s.ingestion-5658b4dcf-6fwch,wav.3g723g9s.ingestion-5658b4dcf-6fwch,1.4118905258573569,1.4118905258573569,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723gq2.ingestion-5658b4dcf-m26pc,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,2.4288180396980454,7.298202965045408,42,43
+IT,peak350,Presence of unknown visitors,wav.3g723grc.ingestion-5658b4dcf-6fwch,wav.3g723m7r.ingestion-5658b4dcf-m26pc,1.8880667369221835,2.3864979867052027,3,43
+IT,peak350,Presence of unknown visitors,wav.3g723gve.ingestion-5658b4dcf-m26pc,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,3.2588534421253526,4.359500134177269,8,43
+IT,peak350,Presence of unknown visitors,wav.3g723h63.ingestion-5658b4dcf-6fwch,wav.3g723g6m.ingestion-5658b4dcf-8mwv7,1.5467170543787727,4.286771110585919,40,43
+IT,peak350,Presence of unknown visitors,wav.3g723h81.ingestion-5658b4dcf-m26pc,wav.3g723m19.ingestion-5658b4dcf-6fwch,2.21990989116502,2.401249953382652,2,43
+IT,peak350,Presence of unknown visitors,wav.3g723hs8.ingestion-5658b4dcf-6fwch,wav.3g723i7i.ingestion-5658b4dcf-6fwch,1.70748026983308,2.380889185981392,19,43
+IT,peak350,Presence of unknown visitors,wav.3g723i3k.ingestion-5658b4dcf-m26pc,wav.3g723i3k.ingestion-5658b4dcf-m26pc,0.9890636733151721,0.9890636733151721,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723i7i.ingestion-5658b4dcf-6fwch,wav.3g723kuc.ingestion-5658b4dcf-8mwv7,1.7681579097854219,2.124014185022347,4,43
+IT,peak350,Presence of unknown visitors,wav.3g723ih9.ingestion-5658b4dcf-m26pc,wav.3g723lmb.ingestion-5658b4dcf-8mwv7,1.488717891969245,1.6822414224077942,3,43
+IT,peak350,Presence of unknown visitors,wav.3g723j6h.ingestion-5658b4dcf-6fwch,wav.3g723i3k.ingestion-5658b4dcf-m26pc,3.0398393902382375,3.549909315018946,5,43
+IT,peak350,Presence of unknown visitors,wav.3g723jep.ingestion-5658b4dcf-6fwch,wav.3g723jep.ingestion-5658b4dcf-6fwch,1.5871979014241846,1.5871979014241846,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723ji4.ingestion-5658b4dcf-m26pc,wav.3g723l7f.ingestion-5658b4dcf-6fwch,0.9071657013100468,1.1030765728058507,2,43
+IT,peak350,Presence of unknown visitors,wav.3g723jko.ingestion-5658b4dcf-6fwch,wav.3g723m86.ingestion-5658b4dcf-6fwch,3.9827113804243774,6.384691804874779,11,43
+IT,peak350,Presence of unknown visitors,wav.3g723ju0.ingestion-5658b4dcf-8mwv7,wav.3g723g6m.ingestion-5658b4dcf-8mwv7,1.3961901917205655,1.4368966680748227,2,43
+IT,peak350,Presence of unknown visitors,wav.3g723kuc.ingestion-5658b4dcf-8mwv7,wav.3g723kuf.ingestion-5658b4dcf-8mwv7,2.2851747093381247,5.2292526449748244,23,43
+IT,peak350,Presence of unknown visitors,wav.3g723kuf.ingestion-5658b4dcf-8mwv7,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,1.7679309471760964,4.332188747174115,26,43
+IT,peak350,Presence of unknown visitors,wav.3g723l1m.ingestion-5658b4dcf-m26pc,wav.3g723l7f.ingestion-5658b4dcf-6fwch,1.0903953669764102,1.391189658844539,2,43
+IT,peak350,Presence of unknown visitors,wav.3g723l7f.ingestion-5658b4dcf-6fwch,wav.3g723l7f.ingestion-5658b4dcf-6fwch,1.4261298254410584,1.4261298254410584,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723lel.ingestion-5658b4dcf-6fwch,wav.3g723jep.ingestion-5658b4dcf-6fwch,2.6798801264913674,3.358647762244926,7,43
+IT,peak350,Presence of unknown visitors,wav.3g723lhv.ingestion-5658b4dcf-m26pc,wav.3g723lhv.ingestion-5658b4dcf-m26pc,0.8118236706666849,0.8118236706666849,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723lmb.ingestion-5658b4dcf-8mwv7,wav.3g723lri.ingestion-5658b4dcf-6fwch,1.5005536865962237,1.6086142867120754,2,43
+IT,peak350,Presence of unknown visitors,wav.3g723lrh.ingestion-5658b4dcf-m26pc,wav.3g723m86.ingestion-5658b4dcf-6fwch,2.428300000356221,4.426121325615258,10,43
+IT,peak350,Presence of unknown visitors,wav.3g723lri.ingestion-5658b4dcf-6fwch,wav.3g723h81.ingestion-5658b4dcf-m26pc,1.693649441506663,2.1064695108278255,8,43
+IT,peak350,Presence of unknown visitors,wav.3g723m19.ingestion-5658b4dcf-6fwch,wav.3g723m19.ingestion-5658b4dcf-6fwch,0.7655432301030142,0.7655432301030142,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723m7r.ingestion-5658b4dcf-m26pc,wav.3g723m7r.ingestion-5658b4dcf-m26pc,1.852172889782169,1.852172889782169,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723m86.ingestion-5658b4dcf-6fwch,wav.3g723m86.ingestion-5658b4dcf-6fwch,1.7855298355970552,1.7855298355970552,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723mm6.ingestion-5658b4dcf-8mwv7,wav.3g723ev0.ingestion-5658b4dcf-6fwch,1.9297775371371049,4.194428390583399,33,43
+IT,peak350,Presence of unknown visitors,wav.3g723n02.ingestion-5658b4dcf-8mwv7,wav.3g723e6e.ingestion-5658b4dcf-8mwv7,2.2574599271879072,4.300387487827251,19,43
+IT,peak350,Presence of unknown visitors,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,wav.3g723n1n.ingestion-5658b4dcf-8mwv7,2.5544437828656217,2.5544437828656217,1,43
+IT,peak350,Presence of unknown visitors,wav.3g723n2k.ingestion-5658b4dcf-6fwch,wav.3g723g8a.ingestion-5658b4dcf-8mwv7,3.052818500617051,5.261490662756338,18,43
+IT,peak350,Presence of unknown visitors,wav.3g723n3b.ingestion-5658b4dcf-m26pc,wav.3g723g8a.ingestion-5658b4dcf-8mwv7,2.1971031546409887,4.738800373907021,31,43
+IT,peak350,Presence of unknown visitors,wav.3g723n6o.ingestion-5658b4dcf-6fwch,wav.3g723n6o.ingestion-5658b4dcf-6fwch,0.5229372406422261,0.5229372406422261,1,43
+IT,peak350,Social isolation,wav.3g724eh8.ingestion-5658b4dcf-m26pc,wav.3g724f81.ingestion-5658b4dcf-6fwch,1.7780406458790028,2.0642338452215627,3,12
+IT,peak350,Social isolation,wav.3g724f81.ingestion-5658b4dcf-6fwch,wav.3g7274pi.ingestion-5658b4dcf-m26pc,0.9744646284333695,1.235249801079587,2,12
+IT,peak350,Social isolation,wav.3g724icd.ingestion-5658b4dcf-6fwch,wav.3g724icd.ingestion-5658b4dcf-6fwch,2.423728124397309,2.423728124397309,1,12
+IT,peak350,Social isolation,wav.3g724icn.ingestion-5658b4dcf-m26pc,wav.3g724icn.ingestion-5658b4dcf-m26pc,1.0653604089890674,1.0653604089890674,1,12
+IT,peak350,Social isolation,wav.3g7272mv.ingestion-5658b4dcf-8mwv7,wav.3g7275e9.ingestion-5658b4dcf-6fwch,1.578003002004878,5.174290107929194,11,12
+IT,peak350,Social isolation,wav.3g7272q1.ingestion-5658b4dcf-6fwch,wav.3g7277ec.ingestion-5658b4dcf-8mwv7,2.645406524501201,2.7131133126202727,2,12
+IT,peak350,Social isolation,wav.3g7274pi.ingestion-5658b4dcf-m26pc,wav.3g7272q1.ingestion-5658b4dcf-6fwch,1.316674990085148,1.6624628127043473,2,12
+IT,peak350,Social isolation,wav.3g7275d6.ingestion-5658b4dcf-8mwv7,wav.3g7275e9.ingestion-5658b4dcf-6fwch,1.824095924464297,1.960780370234719,2,12
+IT,peak350,Social isolation,wav.3g7275e9.ingestion-5658b4dcf-6fwch,wav.3g7275e9.ingestion-5658b4dcf-6fwch,1.1038658473134153,1.1038658473134153,1,12
+IT,peak350,Social isolation,wav.3g7276al.ingestion-5658b4dcf-6fwch,wav.3g7272q1.ingestion-5658b4dcf-6fwch,1.2360001542659023,2.600225446869417,3,12
+IT,peak350,Social isolation,wav.3g7277ec.ingestion-5658b4dcf-8mwv7,wav.3g724icn.ingestion-5658b4dcf-m26pc,1.9428319677922274,2.0323510430815537,2,12
+IT,peak350,Social isolation,wav.3g72780c.ingestion-5658b4dcf-m26pc,wav.3g72780c.ingestion-5658b4dcf-m26pc,1.2481980866166007,1.2481980866166007,1,12
+UK,peak350,ShortIsolation,99003,99003,2.2927741219474713,2.2927741219474713,1,8
+UK,peak350,ShortIsolation,99006,99030,6.240063465952406,7.662790787773669,7,8
+UK,peak350,ShortIsolation,99010,99010,2.2031730972895676,2.2031730972895676,1,8
+UK,peak350,ShortIsolation,99017,99034,6.441429826330207,7.074418949794109,2,8
+UK,peak350,ShortIsolation,99018,99018,2.7345786750397876,2.7345786750397876,1,8
+UK,peak350,ShortIsolation,99022,99022,4.949909459473037,4.949909459473037,1,8
+UK,peak350,ShortIsolation,99030,99030,1.8133038575287324,1.8133038575287324,1,8
+UK,peak350,ShortIsolation,99034,99018,2.5730635086131577,2.722083398737048,2,8
+UK,peak350,FoodFrustration,99003,99003,1.6185192221034463,1.6185192221034463,1,8
+UK,peak350,FoodFrustration,99006,99022,3.0050566342495375,3.543416966684552,2,8
+UK,peak350,FoodFrustration,99010,99003,1.7053760785150605,2.663275695823659,3,8
+UK,peak350,FoodFrustration,99017,99017,1.5731264297802474,1.5731264297802474,1,8
+UK,peak350,FoodFrustration,99018,99018,1.9253240708429957,1.9253240708429957,1,8
+UK,peak350,FoodFrustration,99022,99022,2.2835187103176326,2.2835187103176326,1,8
+UK,peak350,FoodFrustration,99030,99030,2.2031894190677583,2.2031894190677583,1,8
+UK,peak350,FoodFrustration,99034,99034,3.2190144897240587,3.2190144897240587,1,8

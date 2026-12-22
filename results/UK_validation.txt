@@ -1,0 +1,18 @@
+Verified 135 paired sign tests and both Holm adjustments for the panel.
+f0_hz two-sided within-goat context swaps (raw, own, gain): [ 38 116 242] / 256 = [0.1484375 0.453125  0.9453125]
+praat_hz two-sided within-goat context swaps (raw, own, gain): [ 8  4 44] / 256 = [0.03125  0.015625 0.171875]
+Verified 24 ranking analyses, all saved ordered pairs and assignments.
+f0_hz two-sided within-goat context swaps (raw, own, gain): [ 38 116 242] / 256 = [0.1484375 0.453125  0.9453125]
+both_report f0_hz {'n': 8.0, 'raw': 0.540478, 'own': 0.543261, 'gain': 0.002784, 'as_good': 10243.0, 'p_upper': 0.254043}
+praat_hz two-sided within-goat context swaps (raw, own, gain): [ 8  4 44] / 256 = [0.03125  0.015625 0.171875]
+both_report praat_hz {'n': 8.0, 'raw': 0.590221, 'own': 0.651032, 'gain': 0.060811, 'as_good': 73.0, 'p_upper': 0.001811}
+exclude_overlaps f0_hz {'n': 8.0, 'raw': 0.540132, 'own': 0.542912, 'gain': 0.00278, 'as_good': 10215.0, 'p_upper': 0.253348}
+exclude_overlaps praat_hz {'n': 8.0, 'raw': 0.588637, 'own': 0.649665, 'gain': 0.061028, 'as_good': 77.0, 'p_upper': 0.00191}
+within_one_semitone f0_hz {'n': 7.0, 'raw': 0.54107, 'own': 0.590785, 'gain': 0.049715, 'as_good': 162.0, 'p_upper': 0.032143}
+within_one_semitone praat_hz {'n': 7.0, 'raw': 0.534286, 'own': 0.584594, 'gain': 0.050308, 'as_good': 196.0, 'p_upper': 0.038889}
+exclude_large_gaps f0_hz {'n': 8.0, 'raw': 0.538126, 'own': 0.54813, 'gain': 0.010004, 'as_good': 8607.0, 'p_upper': 0.213467}
+exclude_large_gaps praat_hz {'n': 8.0, 'raw': 0.580231, 'own': 0.602451, 'gain': 0.02222, 'as_good': 528.0, 'p_upper': 0.013095}
+strict_agreement f0_hz {'n': 5.0, 'raw': 0.517218, 'own': 0.578528, 'gain': 0.06131, 'as_good': 11.0, 'p_upper': 0.091667}
+strict_agreement praat_hz {'n': 5.0, 'raw': 0.52875, 'own': 0.579301, 'gain': 0.050551, 'as_good': 10.0, 'p_upper': 0.083333}
+ac_targets_praat_refs hybrid {'n': 8.0, 'raw': 0.540478, 'own': 0.548026, 'gain': 0.007549, 'as_good': 7675.0, 'p_upper': 0.190352}
+praat_targets_ac_refs hybrid {'n': 8.0, 'raw': 0.590221, 'own': 0.647086, 'gain': 0.056864, 'as_good': 100.0, 'p_upper': 0.00248}
