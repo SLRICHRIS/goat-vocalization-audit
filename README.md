@@ -2,6 +2,14 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## Phases 31–32 · Full retraining and evaluation without the dominant goat
+
+[10-page report](refits/Goat_Vocalization_Phases_31_32.pdf) · [Findings and reproduction](refits/README.md) · [14 graphs](refits/figures/README.md) · [24 tables](refits/tables/) · [Exact fold calculations](refits/docs/support.md)
+
+**The earlier UK evaluation was structurally dependent on goat 99030.** In three inner training sets, every isolation example came from that goat. Rebuilding the folds recovered all 91 previously failed resamples. On the nine remaining goats, choosing models by whole-goat validation reached 57.57% macro F1. The chosen models missed every isolation call from four goats.
+
+In seven species, the earlier +0.45-point macro F1 change from selecting by animal had a central 95% range of −3.46 to +3.17 points after full retraining. Of 256 attempted draws, 141 supported all three partitions in all seven species. The release retains the failures, per-animal scores and matched frozen-prediction comparison.
+
 ## A19–A30 · Does validation change which model works on unfamiliar animals?
 
 [15-page audit](audit/Goat_Model_Selection_Audit_A19_A30.pdf) · [Twelve analyses and methods](audit/README.md) · [24 vector figures](audit/figures/README.md) · [56 tables](audit/tables/) · [Analysis plan](audit/PLAN.md) · [Verify or refit](audit/run.py)

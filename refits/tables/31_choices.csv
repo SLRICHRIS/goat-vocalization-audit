@@ -1,0 +1,15 @@
+task,original,decisions,model_changes,threshold_or_model
+Cow/cattle,False,3072,1976,2399
+Cow/cattle,True,12,6,6
+Goat,False,3011,2056,2534
+Goat,True,12,7,9
+Horse,False,3042,1829,2468
+Horse,True,12,9,11
+Pig,False,3072,1937,2351
+Pig,True,12,10,10
+Przewalski's horse,False,2422,1551,2067
+Przewalski's horse,True,12,10,11
+Sheep,False,3071,1973,2492
+Sheep,True,12,10,12
+Wild boar,False,2945,1961,2443
+Wild boar,True,12,6,10
