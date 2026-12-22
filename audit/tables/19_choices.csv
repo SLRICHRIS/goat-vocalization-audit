@@ -1,0 +1,77 @@
+task,policy,model,wins,folds,frequency
+Cow/cattle,file,ExtraTrees7,3,12,0.25
+Cow/cattle,file,Forest14,1,12,0.083333333333
+Cow/cattle,file,Logistic14,3,12,0.25
+Cow/cattle,file,Logistic7,5,12,0.41666666667
+Cow/cattle,strict,ExtraTrees7,2,12,0.16666666667
+Cow/cattle,strict,Forest14,1,12,0.083333333333
+Cow/cattle,strict,Logistic14,7,12,0.58333333333
+Cow/cattle,strict,Logistic7,2,12,0.16666666667
+Goat,file,ExtraTrees7,2,12,0.16666666667
+Goat,file,Forest14,4,12,0.33333333333
+Goat,file,Logistic14,4,12,0.33333333333
+Goat,file,Logistic7,2,12,0.16666666667
+Goat,strict,ExtraTrees7,1,12,0.083333333333
+Goat,strict,Forest14,6,12,0.5
+Goat,strict,Logistic14,4,12,0.33333333333
+Goat,strict,Logistic7,1,12,0.083333333333
+Horse,file,ExtraTrees7,0,12,0
+Horse,file,Forest14,0,12,0
+Horse,file,Logistic14,6,12,0.5
+Horse,file,Logistic7,6,12,0.5
+Horse,strict,ExtraTrees7,0,12,0
+Horse,strict,Forest14,2,12,0.16666666667
+Horse,strict,Logistic14,5,12,0.41666666667
+Horse,strict,Logistic7,5,12,0.41666666667
+Italy,excerpt,ExtraTrees7,0,12,0
+Italy,excerpt,Forest14,12,12,1
+Italy,excerpt,Logistic14,0,12,0
+Italy,excerpt,Logistic7,0,12,0
+Italy,file,ExtraTrees7,0,12,0
+Italy,file,Forest14,12,12,1
+Italy,file,Logistic14,0,12,0
+Italy,file,Logistic7,0,12,0
+Italy,strict,ExtraTrees7,0,12,0
+Italy,strict,Forest14,12,12,1
+Italy,strict,Logistic14,0,12,0
+Italy,strict,Logistic7,0,12,0
+Pig,file,ExtraTrees7,2,12,0.16666666667
+Pig,file,Forest14,4,12,0.33333333333
+Pig,file,Logistic14,4,12,0.33333333333
+Pig,file,Logistic7,2,12,0.16666666667
+Pig,strict,ExtraTrees7,0,12,0
+Pig,strict,Forest14,1,12,0.083333333333
+Pig,strict,Logistic14,6,12,0.5
+Pig,strict,Logistic7,5,12,0.41666666667
+Przewalski's horse,file,ExtraTrees7,1,12,0.083333333333
+Przewalski's horse,file,Forest14,2,12,0.16666666667
+Przewalski's horse,file,Logistic14,6,12,0.5
+Przewalski's horse,file,Logistic7,3,12,0.25
+Przewalski's horse,strict,ExtraTrees7,0,12,0
+Przewalski's horse,strict,Forest14,5,12,0.41666666667
+Przewalski's horse,strict,Logistic14,5,12,0.41666666667
+Przewalski's horse,strict,Logistic7,2,12,0.16666666667
+Sheep,file,ExtraTrees7,3,12,0.25
+Sheep,file,Forest14,5,12,0.41666666667
+Sheep,file,Logistic14,3,12,0.25
+Sheep,file,Logistic7,1,12,0.083333333333
+Sheep,strict,ExtraTrees7,3,12,0.25
+Sheep,strict,Forest14,0,12,0
+Sheep,strict,Logistic14,4,12,0.33333333333
+Sheep,strict,Logistic7,5,12,0.41666666667
+UK paired,file,ExtraTrees7,2,12,0.16666666667
+UK paired,file,Forest14,2,12,0.16666666667
+UK paired,file,Logistic14,5,12,0.41666666667
+UK paired,file,Logistic7,3,12,0.25
+UK paired,strict,ExtraTrees7,2,12,0.16666666667
+UK paired,strict,Forest14,2,12,0.16666666667
+UK paired,strict,Logistic14,5,12,0.41666666667
+UK paired,strict,Logistic7,3,12,0.25
+Wild boar,file,ExtraTrees7,3,12,0.25
+Wild boar,file,Forest14,1,12,0.083333333333
+Wild boar,file,Logistic14,2,12,0.16666666667
+Wild boar,file,Logistic7,6,12,0.5
+Wild boar,strict,ExtraTrees7,3,12,0.25
+Wild boar,strict,Forest14,2,12,0.16666666667
+Wild boar,strict,Logistic14,1,12,0.083333333333
+Wild boar,strict,Logistic7,6,12,0.5

@@ -2,6 +2,16 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## A19–A30 · Does validation change which model works on unfamiliar animals?
+
+[15-page audit](audit/Goat_Model_Selection_Audit_A19_A30.pdf) · [Twelve analyses and methods](audit/README.md) · [24 vector figures](audit/figures/README.md) · [56 tables](audit/tables/) · [Analysis plan](audit/PLAN.md) · [Verify or refit](audit/run.py)
+
+**Holding out whole animals during model selection changed the chosen configuration in 58 of 84 decisions across seven species.** On the same unseen animals, the average change was +0.45 macro F1 points with equal animal weights. The conditional 95% range with fixed predictions was −1.40 to +2.34. Weighting calls equally changed the estimate to −1.22 points. The repeated decisions share animals and training data.
+
+For the ten UK goats recorded in both isolation and frustration, only 165 of 256 resamples supported full retraining. All 165 included one prolific goat. In Italy, exposing the forest to other clips from the same inferred recording groups raised macro F1 by 8.68 points on a fixed panel after removing known waveform overlap. The archive does not identify individual Italian goats.
+
+This retrospective series uses the prefix **A** to distinguish it from the earlier ten analyses below. Both series use the same archives. The [study guide](audit/README.md) explains which conclusions depend on the split, the training population and the scoring weights.
+
 ## Phases 19–28 · What changes when the training recordings change?
 
 [15-page report](advanced/Goat_Vocalization_Phases_19_28.pdf) · [All ten analyses](advanced/README.md) · [24 graphs](advanced/figures/README.md) · [56 tables](advanced/tables/) · [Reproduce](advanced/run.py)

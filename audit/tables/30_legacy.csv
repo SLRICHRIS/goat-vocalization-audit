@@ -1,0 +1,22 @@
+task,rule,choice,actual_best,lost_f1,gap_mae
+Cow/cattle,Zero,ExtraTrees,Logistic,0.00340404043,0.052946922829
+Goat,Zero,ExtraTrees,Logistic,0.02694658717,0.12869748485
+Horse,Zero,ExtraTrees,Logistic,0.01659952901,0.012429473059
+Pig,Zero,ExtraTrees,Logistic,0.01304821799,0.02891007951
+Przewalski's horse,Zero,Logistic,Logistic,0,0.015676981811
+Sheep,Zero,ExtraTrees,ExtraTrees,0,0.085156643289
+Wild boar,Zero,Logistic,Logistic,0,0.053534286011
+Cow/cattle,Graph,ExtraTrees,Logistic,0.00340404043,0.049281757592
+Goat,Graph,ExtraTrees,Logistic,0.02694658717,0.12869748485
+Horse,Graph,Logistic,Logistic,0,0.11775753245
+Pig,Graph,ExtraTrees,Logistic,0.01304821799,0.02624012887
+Przewalski's horse,Graph,Logistic,Logistic,0,0.015142900312
+Sheep,Graph,ExtraTrees,ExtraTrees,0,0.080641242792
+Wild boar,Graph,Logistic,Logistic,0,0.050915576237
+Cow/cattle,Mean,ExtraTrees,Logistic,0.00340404043,0.018451386279
+Goat,Mean,Logistic,Logistic,0,0.092825750159
+Horse,Mean,Logistic,Logistic,0,0.064892126702
+Pig,Mean,Logistic,Logistic,0,0.023592889408
+Przewalski's horse,Mean,Logistic,Logistic,0,0.055954281695
+Sheep,Mean,Logistic,ExtraTrees,0.01898449298,0.042028101669
+Wild boar,Mean,Logistic,Logistic,0,0.0051353515116

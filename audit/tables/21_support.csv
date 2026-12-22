@@ -1,0 +1,187 @@
+task,animal_id,n0,n1,minimum
+Cow/cattle,1140,28,4,4
+Cow/cattle,1150,13,3,3
+Cow/cattle,1152,30,2,2
+Cow/cattle,1160,53,2,2
+Cow/cattle,1165,30,2,2
+Cow/cattle,1191,6,0,0
+Cow/cattle,1192,49,4,4
+Cow/cattle,1193,11,0,0
+Cow/cattle,1194,44,0,0
+Cow/cattle,1195,43,1,1
+Cow/cattle,1197,7,0,0
+Cow/cattle,1199,9,0,0
+Cow/cattle,1200,16,0,0
+Cow/cattle,1203,3,0,0
+Cow/cattle,1204,21,0,0
+Cow/cattle,1205,26,0,0
+Cow/cattle,1207,3,1,1
+Cow/cattle,1208,10,0,0
+Cow/cattle,1211,33,2,2
+Cow/cattle,1212,2,0,0
+Cow/cattle,1214,0,2,0
+Cow/cattle,1281,26,1,1
+Cow/cattle,2532,63,9,9
+Cow/cattle,5975,0,3,0
+Cow/cattle,5980,0,3,0
+Cow/cattle,5986,47,6,6
+Cow/cattle,7516,12,7,7
+Cow/cattle,9016,1,1,1
+Cow/cattle,9018,29,4,4
+Cow/cattle,9032,13,2,2
+Cow/cattle,9036,52,13,13
+Cow/cattle,9156,3,1,1
+Goat,99003,7,3,3
+Goat,99006,4,1,1
+Goat,99009,1,0,0
+Goat,99010,4,2,2
+Goat,99012,2,0,0
+Goat,99016,7,1,1
+Goat,99017,18,8,8
+Goat,99018,10,5,5
+Goat,99022,4,4,4
+Goat,99030,163,54,54
+Goat,99034,11,4,4
+Goat,99040,1,4,1
+Goat,99046,1,0,0
+Goat,99058,5,2,2
+Goat,99062,6,3,3
+Goat,99066,2,0,0
+Goat,99067,1,0,0
+Goat,99070,9,0,0
+Goat,99071,8,2,2
+Horse,99001,4,5,4
+Horse,99002,0,1,0
+Horse,99004,5,10,5
+Horse,99005,0,1,0
+Horse,99019,22,5,5
+Horse,99021,7,9,7
+Horse,99032,4,4,4
+Horse,99033,15,1,1
+Horse,99042,12,2,2
+Horse,99043,7,2,2
+Horse,99047,19,5,5
+Horse,99051,22,0,0
+Horse,99053,9,3,3
+Horse,99054,0,2,0
+Horse,99055,22,9,9
+Horse,99056,9,5,5
+Horse,99057,0,1,0
+Horse,99068,1,0,0
+Pig,15,11,8,8
+Pig,16,10,10,10
+Pig,17,10,6,6
+Pig,18,20,0,0
+Pig,19,18,6,6
+Pig,20,9,10,9
+Pig,21,11,10,10
+Pig,22,10,10,10
+Pig,23,10,10,10
+Pig,24,10,10,10
+Pig,25,12,10,10
+Pig,26,11,10,10
+Pig,27,10,7,7
+Pig,28,10,10,10
+Pig,29,10,0,0
+Pig,30,10,8,8
+Pig,31,10,10,10
+Pig,32,10,10,10
+Pig,33,11,10,10
+Pig,34,9,11,9
+Pig,35,10,10,10
+Pig,36,10,8,8
+Pig,38,0,7,0
+Pig,39,11,7,7
+Pig,40,11,0,0
+Pig,41,10,10,10
+Pig,42,11,10,10
+Pig,43,11,10,10
+Pig,44,10,10,10
+Pig,99072,10,10,10
+Przewalski's horse,99007,7,0,0
+Przewalski's horse,99011,5,4,4
+Przewalski's horse,99014,5,3,3
+Przewalski's horse,99015,1,1,1
+Przewalski's horse,99028,3,0,0
+Przewalski's horse,99030,0,1,0
+Przewalski's horse,99031,0,1,0
+Przewalski's horse,99037,6,0,0
+Przewalski's horse,99039,1,0,0
+Przewalski's horse,99041,4,0,0
+Przewalski's horse,99044,0,7,0
+Przewalski's horse,99061,11,2,2
+Przewalski's horse,99063,0,1,0
+Przewalski's horse,99065,1,0,0
+Przewalski's horse,99069,0,1,0
+Sheep,1140,2,0,0
+Sheep,1152,1,0,0
+Sheep,1165,2,1,1
+Sheep,1203,1,0,0
+Sheep,1205,2,0,0
+Sheep,2086,15,2,2
+Sheep,2116,15,2,2
+Sheep,2220,0,1,0
+Sheep,2222,0,2,0
+Sheep,2459,3,3,3
+Sheep,2466,6,0,0
+Sheep,2472,9,1,1
+Sheep,2473,2,2,2
+Sheep,2474,1,0,0
+Sheep,2536,13,3,3
+Sheep,2649,12,4,4
+Sheep,2684,8,0,0
+Sheep,2750,35,0,0
+Sheep,2850,28,2,2
+Sheep,3873,11,1,1
+Sheep,3886,13,0,0
+Sheep,3924,3,1,1
+Sheep,3926,25,3,3
+Sheep,3943,24,7,7
+Sheep,9537,11,2,2
+Sheep,9565,25,0,0
+Sheep,9585,14,0,0
+Sheep,9594,15,5,5
+Sheep,9604,4,2,2
+Sheep,9669,10,2,2
+Sheep,9670,5,3,3
+Sheep,9814,24,4,4
+Sheep,9918,3,0,0
+Sheep,9969,0,1,0
+UK contexts,99003,5,2,2
+UK contexts,99006,2,2,2
+UK contexts,99009,0,1,0
+UK contexts,99010,3,1,1
+UK contexts,99012,1,1,1
+UK contexts,99016,7,0,0
+UK contexts,99017,12,6,6
+UK contexts,99018,6,4,4
+UK contexts,99022,3,1,1
+UK contexts,99030,17,146,17
+UK contexts,99034,9,2,2
+UK contexts,99040,0,1,0
+UK contexts,99046,1,0,0
+UK contexts,99058,0,5,0
+UK contexts,99062,6,0,0
+UK contexts,99066,0,2,0
+UK contexts,99067,0,1,0
+UK contexts,99070,8,1,1
+UK contexts,99071,0,8,0
+Wild boar,99008,1,0,0
+Wild boar,99020,3,0,0
+Wild boar,99023,10,10,10
+Wild boar,99024,6,3,3
+Wild boar,99025,9,9,9
+Wild boar,99026,1,0,0
+Wild boar,99027,9,11,9
+Wild boar,99029,10,4,4
+Wild boar,99035,10,0,0
+Wild boar,99036,6,2,2
+Wild boar,99038,11,0,0
+Wild boar,99045,6,10,6
+Wild boar,99048,16,7,7
+Wild boar,99049,10,4,4
+Wild boar,99050,9,10,9
+Wild boar,99052,7,0,0
+Wild boar,99059,8,10,8
+Wild boar,99060,9,0,0
+Wild boar,99064,7,3,3

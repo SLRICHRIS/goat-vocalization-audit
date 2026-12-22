@@ -1,0 +1,3457 @@
+model,map,old_pair,side,context,calls,brier_gain
+Logistic,0,0,A,Feed distribution,1,0.00812176347731
+Logistic,0,0,B,Feed distribution,2,0.00885061763645
+Logistic,0,1,A,Feed distribution,1,0.0269412226415
+Logistic,0,1,B,Feed distribution,1,0.0559606519688
+Logistic,0,2,A,Feed distribution,1,0.0283778969192
+Logistic,0,2,B,Feed distribution,1,-0.0212053882675
+Logistic,0,3,A,Feed distribution,1,0.0343742108414
+Logistic,0,3,B,Feed distribution,1,0.0199578640212
+Logistic,0,4,A,Feed distribution,1,0.0199123081856
+Logistic,0,4,B,Feed distribution,1,0.0317400550467
+Logistic,0,5,A,Feed distribution,1,0.0112343857531
+Logistic,0,5,B,Feed distribution,1,-0.00782137996648
+Logistic,0,6,A,Feed distribution,1,0.00735194717888
+Logistic,0,6,B,Feed distribution,1,-0.00322807745719
+Logistic,0,7,A,Feed distribution,1,-0.0189669224508
+Logistic,0,7,B,Feed distribution,1,0.0338897529812
+Logistic,0,8,A,Feed distribution,1,0.0761998947999
+Logistic,0,8,B,Feed distribution,1,0.0123646972915
+Logistic,0,9,A,Feed distribution,2,-0.0033088802104
+Logistic,0,9,B,Feed distribution,1,0.0121201435155
+Logistic,0,10,A,Feed distribution,1,0.0344124869321
+Logistic,0,10,B,Feed distribution,1,0.086275963631
+Logistic,0,11,A,Feed distribution,1,-0.0173548871712
+Logistic,0,11,B,Feed distribution,1,0.00925346759467
+Logistic,0,12,A,Feed distribution,1,0.0146924170769
+Logistic,0,12,B,Feed distribution,1,0.0012462952931
+Logistic,0,13,A,Feed distribution,1,0.0241452869713
+Logistic,0,13,B,Feed distribution,1,-0.0240901658907
+Logistic,0,14,A,Feed distribution,1,0.0472352875693
+Logistic,0,14,B,Feed distribution,1,-0.00892904420774
+Logistic,0,15,A,Feed distribution,1,0.146282816715
+Logistic,0,15,B,Feed distribution,1,-0.0275354136835
+Logistic,0,16,A,Feed distribution,1,-0.00111570720941
+Logistic,0,16,B,Feed distribution,1,0.0692912709942
+Logistic,0,17,A,Feed distribution,1,0.0215257480467
+Logistic,0,17,B,Feed distribution,1,-0.00392657977829
+Logistic,0,18,A,Feed distribution,1,0.026884833472
+Logistic,0,18,B,Feed distribution,2,0.00586342707012
+Logistic,0,19,A,Feed distribution,1,-0.000330566925977
+Logistic,0,19,B,Feed distribution,1,-0.00446522661494
+Logistic,0,20,A,Feed distribution,1,0.130349669494
+Logistic,0,20,B,Feed distribution,2,0.0325489836862
+Logistic,0,21,A,Feed distribution,2,0.0420372313268
+Logistic,0,21,B,Feed distribution,1,0.0034135855793
+Logistic,0,22,A,Feed distribution,1,-0.00989021778114
+Logistic,0,22,B,Feed distribution,1,-0.0128119807409
+Logistic,0,23,A,Feed distribution,1,-0.0790710524185
+Logistic,0,23,B,Feed distribution,2,0.017867050843
+Logistic,0,24,A,Feed distribution,1,-0.0229891019758
+Logistic,0,24,B,Feed distribution,1,0.019455869774
+Logistic,0,25,A,Feed distribution,2,0.0635102225476
+Logistic,0,25,B,Feed distribution,3,0.000601373591398
+Logistic,0,26,A,Feed distribution,1,0.0223571695172
+Logistic,0,26,B,Feed distribution,1,0.02297929852
+Logistic,0,27,A,Feed distribution,1,0.0120115536553
+Logistic,0,27,B,Feed distribution,1,0.00466281963766
+Logistic,0,28,A,Feed distribution,1,0.0634084007673
+Logistic,0,28,B,Feed distribution,2,0.0507016653382
+Logistic,0,29,A,Feed distribution,2,0.0366545085669
+Logistic,0,29,B,Feed distribution,2,-0.0195630113756
+Logistic,0,30,A,Feed distribution,1,0.0424180657092
+Logistic,0,30,B,Feed distribution,1,0.0544316586219
+Logistic,0,31,A,Feed distribution,2,0.02614783131
+Logistic,0,31,B,Feed distribution,1,0.095435230551
+Logistic,0,32,A,Feed distribution,2,0.0634346223066
+Logistic,0,32,B,Feed distribution,3,0.0306474099294
+Logistic,0,33,A,Feed distribution,2,0.0668890713774
+Logistic,0,33,B,Feed distribution,1,0.00607865263018
+Logistic,0,34,A,Feed distribution,3,0.0556963623375
+Logistic,0,34,B,Feed distribution,2,0.113880599265
+Logistic,0,35,A,Feed distribution,2,0.0213013924098
+Logistic,0,35,B,Feed distribution,2,0.0890989696419
+Logistic,0,36,A,Feed distribution,2,-0.00143901865367
+Logistic,0,36,B,Feed distribution,2,0.0213932651479
+Logistic,0,37,A,Feed distribution,3,0.123138660938
+Logistic,0,37,B,Feed distribution,3,-0.015475553181
+Logistic,0,38,A,Feed distribution,3,0.00733063756927
+Logistic,0,38,B,Feed distribution,3,0.0294799018671
+Logistic,0,39,A,Feed distribution,5,0.0440928338377
+Logistic,0,39,B,Feed distribution,4,0.021554650694
+Logistic,0,40,A,Feed distribution,4,0.181501749775
+Logistic,0,40,B,Feed distribution,5,0.115616913981
+Logistic,0,41,A,Feed distribution,8,0.0273639475863
+Logistic,0,41,B,Feed distribution,3,0.0367879631881
+Logistic,0,42,A,Feed distribution,4,0.0879216835584
+Logistic,0,42,B,Feed distribution,4,0.0392867960989
+Logistic,0,43,A,Heat,1,0.0300256529446
+Logistic,0,43,B,Heat,1,-0.0129421910965
+Logistic,0,44,A,Heat,1,0.0147753617775
+Logistic,0,44,B,Heat,1,0.08296864563
+Logistic,0,45,A,Heat,1,-0.00389048619411
+Logistic,0,45,B,Heat,1,0.000214101373981
+Logistic,0,46,A,Heat,1,0.0175792543824
+Logistic,0,46,B,Heat,1,-0.0658317316569
+Logistic,0,47,A,Heat,1,-0.027285214504
+Logistic,0,47,B,Heat,1,0.00772603767211
+Logistic,0,48,A,Heat,1,0.109453033892
+Logistic,0,48,B,Heat,1,-0.0162705972827
+Logistic,0,49,A,Heat,1,-0.00303520836408
+Logistic,0,49,B,Heat,1,-0.0100000235524
+Logistic,0,50,A,Heat,1,0.0210230453855
+Logistic,0,50,B,Heat,1,0.00512851605585
+Logistic,0,51,A,Heat,1,0.00602523807484
+Logistic,0,51,B,Heat,3,0.0106662980349
+Logistic,0,52,A,Heat,1,0.0207200647587
+Logistic,0,52,B,Heat,1,0.00631331101504
+Logistic,0,53,A,Heat,1,-0.0117745453491
+Logistic,0,53,B,Heat,1,0.00487594244481
+Logistic,0,54,A,Heat,1,0.0190110592169
+Logistic,0,54,B,Heat,1,0.0142459716841
+Logistic,0,55,A,Heat,1,-0.0406850550397
+Logistic,0,55,B,Heat,1,0.0496224876628
+Logistic,0,56,A,Heat,1,-0.00172073831399
+Logistic,0,56,B,Heat,1,-0.045434303545
+Logistic,0,57,A,Heat,2,-0.0230460431188
+Logistic,0,57,B,Heat,1,0.05197468822
+Logistic,0,58,A,Heat,1,-0.0110227869413
+Logistic,0,58,B,Heat,1,-0.00544405070879
+Logistic,0,59,A,Heat,1,0.0445224197238
+Logistic,0,59,B,Heat,1,0.00987473019773
+Logistic,0,60,A,Heat,1,-0.0055595146324
+Logistic,0,60,B,Heat,1,-0.00307896290279
+Logistic,0,61,A,Heat,1,0.0130987702864
+Logistic,0,61,B,Heat,1,0.0375172557534
+Logistic,0,62,A,Heat,5,0.014383751795
+Logistic,0,62,B,Heat,1,0.0257344653516
+Logistic,0,63,A,Heat,1,0.0211450732544
+Logistic,0,63,B,Heat,2,0.0107904604864
+Logistic,0,64,A,Heat,1,0.0155659701148
+Logistic,0,64,B,Heat,1,-0.017661161805
+Logistic,0,65,A,Heat,2,0.034249591406
+Logistic,0,65,B,Heat,1,0.0917999839646
+Logistic,0,66,A,Heat,1,0.0586616890838
+Logistic,0,66,B,Heat,1,-0.0341539477643
+Logistic,0,67,A,Heat,1,0.0168657366804
+Logistic,0,67,B,Heat,2,0.0326754203611
+Logistic,0,68,A,Heat,2,-0.0121688001198
+Logistic,0,68,B,Heat,1,0.0216316297753
+Logistic,0,69,A,Heat,2,0.0262894668702
+Logistic,0,69,B,Heat,1,0.0117546167465
+Logistic,0,70,A,Heat,1,-0.00321012727988
+Logistic,0,70,B,Heat,2,0.046712297551
+Logistic,0,71,A,Heat,2,0.0290187853037
+Logistic,0,71,B,Heat,3,0.0204398244802
+Logistic,0,72,A,Heat,1,-0.0286063359683
+Logistic,0,72,B,Heat,3,0.0298168270509
+Logistic,0,73,A,Heat,2,0.046905029208
+Logistic,0,73,B,Heat,1,-0.0198192125073
+Logistic,0,74,A,Heat,1,0.0126479852888
+Logistic,0,74,B,Heat,2,0.0203909052094
+Logistic,0,75,A,Heat,2,-0.013270623005
+Logistic,0,75,B,Heat,2,0.067996417182
+Logistic,0,76,A,Heat,2,0.0348885585881
+Logistic,0,76,B,Heat,2,0.0553919165485
+Logistic,0,77,A,Heat,2,0.0289003241319
+Logistic,0,77,B,Heat,4,0.00658247573087
+Logistic,0,78,A,Heat,2,-0.018998184418
+Logistic,0,78,B,Heat,2,-0.0388514312258
+Logistic,0,79,A,Heat,1,0.0448999022684
+Logistic,0,79,B,Heat,1,0.0424592864487
+Logistic,0,80,A,Heat,3,0.0491765798
+Logistic,0,80,B,Heat,2,0.0131713432223
+Logistic,0,81,A,Heat,2,0.0145489447591
+Logistic,0,81,B,Heat,3,-0.00314416468351
+Logistic,0,82,A,Heat,2,0.035655659146
+Logistic,0,82,B,Heat,3,0.104365603565
+Logistic,0,83,A,Heat,3,0.0282411557973
+Logistic,0,83,B,Heat,3,0.00525353545787
+Logistic,0,84,A,Heat,3,0.0133825801101
+Logistic,0,84,B,Heat,2,0.0338764036386
+Logistic,0,85,A,Heat,3,0.0510033755865
+Logistic,0,85,B,Heat,3,0.0122298046471
+Logistic,0,86,A,Heat,4,0.0384750964636
+Logistic,0,86,B,Heat,3,0.033540482055
+Logistic,0,87,A,Heat,4,0.0279085109202
+Logistic,0,87,B,Heat,3,-0.0234080387806
+Logistic,0,88,A,Heat,4,0.0996264841266
+Logistic,0,88,B,Heat,3,0.0275021511143
+Logistic,0,89,A,Heat,3,0.0339149008333
+Logistic,0,89,B,Heat,3,-0.00578721077336
+Logistic,0,90,A,Heat,5,-0.0231665710566
+Logistic,0,90,B,Heat,6,0.0158392197028
+Logistic,0,91,A,Heat,4,0.0709651387517
+Logistic,0,91,B,Heat,3,0.184620578466
+Logistic,0,92,A,Heat,4,0.0899095150063
+Logistic,0,92,B,Heat,4,0.0476020620318
+Logistic,0,93,A,Heat,4,-0.0124797021071
+Logistic,0,93,B,Heat,3,0.0640792338512
+Logistic,0,94,A,Heat,6,-0.0078512963712
+Logistic,0,94,B,Heat,5,0.0479574905276
+Logistic,0,95,A,Heat,5,0.0353842873873
+Logistic,0,95,B,Heat,5,0.0257909652293
+Logistic,0,96,A,Heat,6,0.0475019134986
+Logistic,0,96,B,Heat,8,-0.00938367650082
+Logistic,0,97,A,Injury or death,1,0.00343108761674
+Logistic,0,97,B,Injury or death,1,9.30881153598e-05
+Logistic,0,98,A,Injury or death,1,-0.000232204303429
+Logistic,0,98,B,Injury or death,1,-0.00387575458662
+Logistic,0,99,A,Injury or death,1,0.00086612235575
+Logistic,0,99,B,Injury or death,1,0.0027239967096
+Logistic,0,100,A,Injury or death,1,0.0139174145925
+Logistic,0,100,B,Injury or death,1,0.000120112950992
+Logistic,0,101,A,Injury or death,1,-0.00844484098271
+Logistic,0,101,B,Injury or death,1,0.000192778643371
+Logistic,0,102,A,Injury or death,1,0.00757985473089
+Logistic,0,102,B,Injury or death,1,0.0103447529592
+Logistic,0,103,A,Injury or death,1,0.0135857676322
+Logistic,0,103,B,Injury or death,1,0.009050916402
+Logistic,0,104,A,Injury or death,1,0.00018228299639
+Logistic,0,104,B,Injury or death,2,0.000248666083858
+Logistic,0,105,A,Injury or death,1,0.0131814061657
+Logistic,0,105,B,Injury or death,1,-0.00332888442978
+Logistic,0,106,A,Injury or death,1,0.00146438569975
+Logistic,0,106,B,Injury or death,1,-0.000157964275445
+Logistic,0,107,A,Injury or death,3,-0.00113125812729
+Logistic,0,107,B,Injury or death,2,0.144544829107
+Logistic,0,108,A,Injury or death,1,0.00600855819348
+Logistic,0,108,B,Injury or death,1,9.22051806323e-05
+Logistic,0,109,A,Injury or death,1,0.00273285875126
+Logistic,0,109,B,Injury or death,1,8.76654909136e-05
+Logistic,0,110,A,Injury or death,2,2.71705375462e-07
+Logistic,0,110,B,Injury or death,2,0.0032580932992
+Logistic,0,111,A,Mother-kid reunion,1,-0.00976835783618
+Logistic,0,111,B,Mother-kid reunion,1,0.00356424833082
+Logistic,0,112,A,Mother-kid reunion,1,-0.0153994784169
+Logistic,0,112,B,Mother-kid reunion,1,-0.0462707923083
+Logistic,0,113,A,Mother-kid reunion,1,0.00212754579637
+Logistic,0,113,B,Mother-kid reunion,1,0.00204107964033
+Logistic,0,114,A,Mother-kid reunion,1,-0.0221550144961
+Logistic,0,114,B,Mother-kid reunion,1,-0.00393285968749
+Logistic,0,115,A,Mother-kid reunion,1,0.01737759075
+Logistic,0,115,B,Mother-kid reunion,1,0.00113549643676
+Logistic,0,116,A,Mother-kid reunion,1,-5.64840912791e-06
+Logistic,0,116,B,Mother-kid reunion,1,0.00594080847435
+Logistic,0,117,A,Mother-kid reunion,1,0.0414877784392
+Logistic,0,117,B,Mother-kid reunion,1,0.00355306366523
+Logistic,0,118,A,Mother-kid reunion,1,-0.00888209726096
+Logistic,0,118,B,Mother-kid reunion,1,0.00698281753435
+Logistic,0,119,A,Mother-kid reunion,1,0.126741068192
+Logistic,0,119,B,Mother-kid reunion,2,0.0115476747648
+Logistic,0,120,A,Mother-kid reunion,1,0.0265186004737
+Logistic,0,120,B,Mother-kid reunion,1,0.0243714258063
+Logistic,0,121,A,Mother-kid reunion,1,-0.0692782540757
+Logistic,0,121,B,Mother-kid reunion,1,0.0691653493133
+Logistic,0,122,A,Mother-kid reunion,2,0.00979029373244
+Logistic,0,122,B,Mother-kid reunion,1,0.0442806408329
+Logistic,0,123,A,Mother-kid reunion,1,0.0284276666398
+Logistic,0,123,B,Mother-kid reunion,1,0.0256545100041
+Logistic,0,124,A,Mother-kid reunion,3,0.0405211499538
+Logistic,0,124,B,Mother-kid reunion,1,0.0358020448051
+Logistic,0,125,A,Mother-kid reunion,2,0.0256173783399
+Logistic,0,125,B,Mother-kid reunion,3,0.0278597383632
+Logistic,0,126,A,Mother-kid reunion,1,0.00834973171432
+Logistic,0,126,B,Mother-kid reunion,2,0.000316970804672
+Logistic,0,127,A,Mother-kid reunion,1,-0.00234698868868
+Logistic,0,127,B,Mother-kid reunion,1,0.0181800313519
+Logistic,0,128,A,Mother-kid reunion,3,0.00633477280874
+Logistic,0,128,B,Mother-kid reunion,2,0.0557016697521
+Logistic,0,129,A,Mother-kid reunion,2,-0.00966962596062
+Logistic,0,129,B,Mother-kid reunion,2,0.013717056761
+Logistic,0,130,A,Mother-kid reunion,3,0.00715293341503
+Logistic,0,130,B,Mother-kid reunion,2,0.0921516046089
+Logistic,0,131,A,Mother-kid reunion,4,0.168644543084
+Logistic,0,131,B,Mother-kid reunion,2,0.0737025835259
+Logistic,0,132,A,Mother-kid reunion,2,0.0516816323353
+Logistic,0,132,B,Mother-kid reunion,3,0.0203060370289
+Logistic,0,133,A,Mother-kid reunion,4,0.0289098508931
+Logistic,0,133,B,Mother-kid reunion,3,0.0148979772673
+Logistic,0,134,A,Mother-kid reunion,4,0.0426886410986
+Logistic,0,134,B,Mother-kid reunion,4,-0.0253498325065
+Logistic,0,135,A,Mother-kid reunion,5,0.0376360017269
+Logistic,0,135,B,Mother-kid reunion,7,0.0206848716737
+Logistic,0,136,A,Mother-kid separation,1,0.0582385770154
+Logistic,0,136,B,Mother-kid separation,1,-0.00810762082204
+Logistic,0,137,A,Mother-kid separation,1,0.0255750968719
+Logistic,0,137,B,Mother-kid separation,1,0.0196672964918
+Logistic,0,138,A,Mother-kid separation,1,-0.0254229711767
+Logistic,0,138,B,Mother-kid separation,1,-0.0658742315166
+Logistic,0,139,A,Mother-kid separation,1,0.0780448480724
+Logistic,0,139,B,Mother-kid separation,1,0.0280865728397
+Logistic,0,140,A,Mother-kid separation,1,0.0100611896098
+Logistic,0,140,B,Mother-kid separation,1,-0.00133753960516
+Logistic,0,141,A,Mother-kid separation,1,0.0821157486144
+Logistic,0,141,B,Mother-kid separation,1,-0.00405370556046
+Logistic,0,142,A,Mother-kid separation,1,-0.0755044584584
+Logistic,0,142,B,Mother-kid separation,1,0.0755127358332
+Logistic,0,143,A,Mother-kid separation,1,0.0508445932851
+Logistic,0,143,B,Mother-kid separation,1,0.0120265862647
+Logistic,0,144,A,Mother-kid separation,1,0.306480584668
+Logistic,0,144,B,Mother-kid separation,2,0.120503328806
+Logistic,0,145,A,Mother-kid separation,1,0.0493430443038
+Logistic,0,145,B,Mother-kid separation,1,0.109791926006
+Logistic,0,146,A,Mother-kid separation,1,-0.00226101186087
+Logistic,0,146,B,Mother-kid separation,2,0.0562269385153
+Logistic,0,147,A,Mother-kid separation,1,-0.020601880039
+Logistic,0,147,B,Mother-kid separation,1,-0.0177141735936
+Logistic,0,148,A,Mother-kid separation,1,0.0646003157974
+Logistic,0,148,B,Mother-kid separation,2,0.187846769789
+Logistic,0,149,A,Mother-kid separation,2,0.131638632855
+Logistic,0,149,B,Mother-kid separation,1,0.123944033169
+Logistic,0,150,A,Mother-kid separation,2,0.0995605069762
+Logistic,0,150,B,Mother-kid separation,1,0.0816664592874
+Logistic,0,151,A,Mother-kid separation,3,0.155991222
+Logistic,0,151,B,Mother-kid separation,2,0.266593444965
+Logistic,0,152,A,Parturition,1,-0.0226405824471
+Logistic,0,152,B,Parturition,1,0.121007716438
+Logistic,0,153,A,Parturition,1,-0.0249165657304
+Logistic,0,153,B,Parturition,1,0.0112810918659
+Logistic,0,154,A,Parturition,1,0.00921213422182
+Logistic,0,154,B,Parturition,1,0.000390420541254
+Logistic,0,155,A,Parturition,1,-0.0209600760171
+Logistic,0,155,B,Parturition,1,-0.0157383099117
+Logistic,0,156,A,Parturition,1,0.0246234353547
+Logistic,0,156,B,Parturition,1,0.0320034267794
+Logistic,0,157,A,Parturition,1,-0.0372838098357
+Logistic,0,157,B,Parturition,1,-1.55827593349e-05
+Logistic,0,158,A,Parturition,1,0.0125416352861
+Logistic,0,158,B,Parturition,1,0.0199434019196
+Logistic,0,159,A,Parturition,1,0.0420611112937
+Logistic,0,159,B,Parturition,1,-0.00642425454214
+Logistic,0,160,A,Parturition,1,-0.00834476428615
+Logistic,0,160,B,Parturition,1,0.0555802696873
+Logistic,0,161,A,Parturition,1,-0.0607737246019
+Logistic,0,161,B,Parturition,1,-0.0107428129775
+Logistic,0,162,A,Parturition,1,0.0532663568665
+Logistic,0,162,B,Parturition,1,0.0147942922073
+Logistic,0,163,A,Parturition,1,-0.00185401541968
+Logistic,0,163,B,Parturition,1,0.0662968112433
+Logistic,0,164,A,Parturition,1,0.00938737068304
+Logistic,0,164,B,Parturition,1,0.0979637449083
+Logistic,0,165,A,Parturition,1,0.0443976528422
+Logistic,0,165,B,Parturition,1,0.00539668489371
+Logistic,0,166,A,Parturition,1,0.136214801459
+Logistic,0,166,B,Parturition,1,0.0231005311506
+Logistic,0,167,A,Parturition,1,0.0485785349258
+Logistic,0,167,B,Parturition,2,0.0100418619339
+Logistic,0,168,A,Parturition,1,-0.0331085151751
+Logistic,0,168,B,Parturition,1,0.0210970540237
+Logistic,0,169,A,Parturition,1,-0.00632490663551
+Logistic,0,169,B,Parturition,1,0.00947578412742
+Logistic,0,170,A,Parturition,2,0.0629389533139
+Logistic,0,170,B,Parturition,1,-0.0120204954304
+Logistic,0,171,A,Parturition,2,0.0216400550523
+Logistic,0,171,B,Parturition,1,0.0557996059906
+Logistic,0,172,A,Parturition,1,0.263424418469
+Logistic,0,172,B,Parturition,1,0.0216209645903
+Logistic,0,173,A,Parturition,1,0.0097486258246
+Logistic,0,173,B,Parturition,1,0.0710608282363
+Logistic,0,174,A,Parturition,1,0.0130387295352
+Logistic,0,174,B,Parturition,1,0.0638892646996
+Logistic,0,175,A,Parturition,1,0.0554373529533
+Logistic,0,175,B,Parturition,2,0.0625551341594
+Logistic,0,176,A,Parturition,1,0.0387316339085
+Logistic,0,176,B,Parturition,1,0.10859068729
+Logistic,0,177,A,Parturition,2,0.0380697819606
+Logistic,0,177,B,Parturition,1,0.0438080104086
+Logistic,0,178,A,Parturition,1,0.104453338266
+Logistic,0,178,B,Parturition,1,0.0201508970668
+Logistic,0,179,A,Parturition,1,0.18664918971
+Logistic,0,179,B,Parturition,2,0.0611634684751
+Logistic,0,180,A,Parturition,2,0.151949270587
+Logistic,0,180,B,Parturition,2,0.0869911446343
+Logistic,0,181,A,Parturition,2,-0.0206563846674
+Logistic,0,181,B,Parturition,2,0.0775127684147
+Logistic,0,182,A,Parturition,2,0.0710243382247
+Logistic,0,182,B,Parturition,1,-0.107530454086
+Logistic,0,183,A,Parturition,3,0.139610765896
+Logistic,0,183,B,Parturition,2,0.176682475084
+Logistic,0,184,A,Parturition,4,0.0690862124551
+Logistic,0,184,B,Parturition,2,0.183695797997
+Logistic,0,185,A,Parturition,4,0.063581674562
+Logistic,0,185,B,Parturition,2,0.00419648697193
+Logistic,0,186,A,Presence of unknown visitors,1,0.0659725485499
+Logistic,0,186,B,Presence of unknown visitors,1,-0.00853620417701
+Logistic,0,187,A,Presence of unknown visitors,1,0.019228916097
+Logistic,0,187,B,Presence of unknown visitors,1,0.033984077623
+Logistic,0,188,A,Presence of unknown visitors,1,-0.0081109245247
+Logistic,0,188,B,Presence of unknown visitors,1,-0.0116538585536
+Logistic,0,189,A,Presence of unknown visitors,1,0.0214508403423
+Logistic,0,189,B,Presence of unknown visitors,6,0.0611557568846
+Logistic,0,190,A,Presence of unknown visitors,1,-0.0401648587626
+Logistic,0,190,B,Presence of unknown visitors,1,-0.0406654357403
+Logistic,0,191,A,Presence of unknown visitors,1,0.068335558738
+Logistic,0,191,B,Presence of unknown visitors,1,-0.00451970236217
+Logistic,0,192,A,Presence of unknown visitors,1,0.0206695441981
+Logistic,0,192,B,Presence of unknown visitors,1,0.00695114598415
+Logistic,0,193,A,Presence of unknown visitors,1,0.0289727960917
+Logistic,0,193,B,Presence of unknown visitors,1,-0.0547188519656
+Logistic,0,194,A,Presence of unknown visitors,1,0.0669107129849
+Logistic,0,194,B,Presence of unknown visitors,2,0.0239825632928
+Logistic,0,195,A,Presence of unknown visitors,1,0.00613232079636
+Logistic,0,195,B,Presence of unknown visitors,1,-0.00111720514542
+Logistic,0,196,A,Presence of unknown visitors,2,0.0502942415608
+Logistic,0,196,B,Presence of unknown visitors,1,0.0641268148301
+Logistic,0,197,A,Presence of unknown visitors,1,-0.0123916653591
+Logistic,0,197,B,Presence of unknown visitors,1,0.0369709176015
+Logistic,0,198,A,Presence of unknown visitors,2,0.0138992556898
+Logistic,0,198,B,Presence of unknown visitors,1,0.00668025704679
+Logistic,0,199,A,Presence of unknown visitors,1,0.0500439531711
+Logistic,0,199,B,Presence of unknown visitors,1,0.0715258565515
+Logistic,0,200,A,Presence of unknown visitors,1,0.0590048904816
+Logistic,0,200,B,Presence of unknown visitors,1,0.050304761385
+Logistic,0,201,A,Presence of unknown visitors,2,0.0493887409988
+Logistic,0,201,B,Presence of unknown visitors,2,0.130992835795
+Logistic,0,202,A,Presence of unknown visitors,2,0.0315401899487
+Logistic,0,202,B,Presence of unknown visitors,1,0.054704323006
+Logistic,0,203,A,Presence of unknown visitors,2,0.107604465174
+Logistic,0,203,B,Presence of unknown visitors,2,0.155519701068
+Logistic,0,204,A,Presence of unknown visitors,2,0.023099412837
+Logistic,0,204,B,Presence of unknown visitors,3,-0.000215141225994
+Logistic,0,205,A,Presence of unknown visitors,2,0.0388235028578
+Logistic,0,205,B,Presence of unknown visitors,3,0.0679654926271
+Logistic,0,206,A,Presence of unknown visitors,3,0.147679873323
+Logistic,0,206,B,Presence of unknown visitors,3,0.0551599794046
+Logistic,0,207,A,Presence of unknown visitors,5,0.036588552886
+Logistic,0,207,B,Presence of unknown visitors,6,0.0213080640823
+Logistic,0,208,A,Presence of unknown visitors,13,0.0823494868546
+Logistic,0,208,B,Presence of unknown visitors,9,0.124574143026
+Logistic,0,209,A,Social isolation,1,0.0142316378657
+Logistic,0,209,B,Social isolation,1,0.056558591553
+Logistic,0,210,A,Social isolation,1,0.0369783187896
+Logistic,0,210,B,Social isolation,1,-0.0111174630683
+Logistic,0,211,A,Social isolation,1,0.0339397603067
+Logistic,0,211,B,Social isolation,1,-0.0335746778151
+Logistic,0,212,A,Social isolation,1,0.13311834774
+Logistic,0,212,B,Social isolation,1,0.0463825889282
+Logistic,0,213,A,Social isolation,1,0.159784892195
+Logistic,0,213,B,Social isolation,2,-0.0136539225502
+Logistic,0,214,A,Social isolation,1,0.0475176330328
+Logistic,0,214,B,Social isolation,2,0.259121673773
+Logistic,0,215,A,Social isolation,4,0.479345418916
+Logistic,0,215,B,Social isolation,2,0.666044912079
+Forest,0,0,A,Feed distribution,1,0.00672312524562
+Forest,0,0,B,Feed distribution,2,-0.0210986919379
+Forest,0,1,A,Feed distribution,1,-0.0010454512364
+Forest,0,1,B,Feed distribution,1,0.0670520103323
+Forest,0,2,A,Feed distribution,1,-0.0034400715623
+Forest,0,2,B,Feed distribution,1,-0.00562509102794
+Forest,0,3,A,Feed distribution,1,0.0734872029448
+Forest,0,3,B,Feed distribution,1,-0.00153969585026
+Forest,0,4,A,Feed distribution,1,0.0179463291907
+Forest,0,4,B,Feed distribution,1,0.117635357807
+Forest,0,5,A,Feed distribution,1,0.0181990861595
+Forest,0,5,B,Feed distribution,1,0.0359560356538
+Forest,0,6,A,Feed distribution,1,0.0441415117465
+Forest,0,6,B,Feed distribution,1,0.121622664017
+Forest,0,7,A,Feed distribution,1,-0.00251718484397
+Forest,0,7,B,Feed distribution,1,0.0204736243395
+Forest,0,8,A,Feed distribution,1,0.16369824908
+Forest,0,8,B,Feed distribution,1,0.0316282698777
+Forest,0,9,A,Feed distribution,2,-0.0091511584937
+Forest,0,9,B,Feed distribution,1,0.232467136706
+Forest,0,10,A,Feed distribution,1,0.0489122693755
+Forest,0,10,B,Feed distribution,1,0.0653063251627
+Forest,0,11,A,Feed distribution,1,-0.0390780240475
+Forest,0,11,B,Feed distribution,1,0.0462932783133
+Forest,0,12,A,Feed distribution,1,0.0175760667638
+Forest,0,12,B,Feed distribution,1,-0.00250137833557
+Forest,0,13,A,Feed distribution,1,0.00567145679456
+Forest,0,13,B,Feed distribution,1,-0.0308603195636
+Forest,0,14,A,Feed distribution,1,0.0303622424365
+Forest,0,14,B,Feed distribution,1,0.0765046109595
+Forest,0,15,A,Feed distribution,1,0.136837722443
+Forest,0,15,B,Feed distribution,1,0.0282312536696
+Forest,0,16,A,Feed distribution,1,0.00653651175413
+Forest,0,16,B,Feed distribution,1,0.0107613258713
+Forest,0,17,A,Feed distribution,1,0.0539524346844
+Forest,0,17,B,Feed distribution,1,0.0555830198329
+Forest,0,18,A,Feed distribution,1,-0.00451545637645
+Forest,0,18,B,Feed distribution,2,0.0775415815725
+Forest,0,19,A,Feed distribution,1,-0.0081062577437
+Forest,0,19,B,Feed distribution,1,0.065063545489
+Forest,0,20,A,Feed distribution,1,0.167617986088
+Forest,0,20,B,Feed distribution,2,0.0189914601342
+Forest,0,21,A,Feed distribution,2,0.0863358840562
+Forest,0,21,B,Feed distribution,1,-0.0245022520169
+Forest,0,22,A,Feed distribution,1,0.0164301540835
+Forest,0,22,B,Feed distribution,1,-0.0658948448381
+Forest,0,23,A,Feed distribution,1,-0.110762632755
+Forest,0,23,B,Feed distribution,2,0.0629063921887
+Forest,0,24,A,Feed distribution,1,0.0312700711332
+Forest,0,24,B,Feed distribution,1,-0.00319763991561
+Forest,0,25,A,Feed distribution,2,0.0341570721141
+Forest,0,25,B,Feed distribution,3,-0.0105693275024
+Forest,0,26,A,Feed distribution,1,0.0364674856614
+Forest,0,26,B,Feed distribution,1,-0.00157245117328
+Forest,0,27,A,Feed distribution,1,0.0348608887946
+Forest,0,27,B,Feed distribution,1,-0.0106653364705
+Forest,0,28,A,Feed distribution,1,0.068346661295
+Forest,0,28,B,Feed distribution,2,0.0142186662496
+Forest,0,29,A,Feed distribution,2,0.486079869063
+Forest,0,29,B,Feed distribution,2,0.000312113313252
+Forest,0,30,A,Feed distribution,1,0.130629272735
+Forest,0,30,B,Feed distribution,1,0.0799901731938
+Forest,0,31,A,Feed distribution,2,-0.0111114536265
+Forest,0,31,B,Feed distribution,1,0.112000548852
+Forest,0,32,A,Feed distribution,2,0.0838832458175
+Forest,0,32,B,Feed distribution,3,0.131680536423
+Forest,0,33,A,Feed distribution,2,0.0548401525542
+Forest,0,33,B,Feed distribution,1,0.0104920653486
+Forest,0,34,A,Feed distribution,3,0.0299225024598
+Forest,0,34,B,Feed distribution,2,0.432994825122
+Forest,0,35,A,Feed distribution,2,0.100962809688
+Forest,0,35,B,Feed distribution,2,0.13230154049
+Forest,0,36,A,Feed distribution,2,-0.0121727933394
+Forest,0,36,B,Feed distribution,2,0.0891438314193
+Forest,0,37,A,Feed distribution,3,0.322639911292
+Forest,0,37,B,Feed distribution,3,0.0795378094244
+Forest,0,38,A,Feed distribution,3,0.0398922409985
+Forest,0,38,B,Feed distribution,3,0.104998064212
+Forest,0,39,A,Feed distribution,5,0.0530508487801
+Forest,0,39,B,Feed distribution,4,0.0564559726672
+Forest,0,40,A,Feed distribution,4,0.297730820053
+Forest,0,40,B,Feed distribution,5,0.162228317948
+Forest,0,41,A,Feed distribution,8,0.0696224364935
+Forest,0,41,B,Feed distribution,3,0.0823119880004
+Forest,0,42,A,Feed distribution,4,0.0928478463399
+Forest,0,42,B,Feed distribution,4,0.0696130917848
+Forest,0,43,A,Heat,1,0.0376477174395
+Forest,0,43,B,Heat,1,0.00594898986056
+Forest,0,44,A,Heat,1,0.03892541759
+Forest,0,44,B,Heat,1,-0.0174224518639
+Forest,0,45,A,Heat,1,0.077188956534
+Forest,0,45,B,Heat,1,-0.0260252457337
+Forest,0,46,A,Heat,1,0.0365902482058
+Forest,0,46,B,Heat,1,0.00960147452827
+Forest,0,47,A,Heat,1,-0.0207043743982
+Forest,0,47,B,Heat,1,0.0158635962781
+Forest,0,48,A,Heat,1,0.0695093391423
+Forest,0,48,B,Heat,1,-0.0456360136428
+Forest,0,49,A,Heat,1,0.00313671636719
+Forest,0,49,B,Heat,1,0.00629791156874
+Forest,0,50,A,Heat,1,-0.00719913452976
+Forest,0,50,B,Heat,1,0.00972928088525
+Forest,0,51,A,Heat,1,0.046542341512
+Forest,0,51,B,Heat,3,-0.0118708904306
+Forest,0,52,A,Heat,1,0.0431224052479
+Forest,0,52,B,Heat,1,-0.00233693823608
+Forest,0,53,A,Heat,1,0.019591179658
+Forest,0,53,B,Heat,1,0.0531434544647
+Forest,0,54,A,Heat,1,-0.028475509147
+Forest,0,54,B,Heat,1,0.0227581917463
+Forest,0,55,A,Heat,1,0.0246604987176
+Forest,0,55,B,Heat,1,0.00968428457112
+Forest,0,56,A,Heat,1,0.0189317349796
+Forest,0,56,B,Heat,1,-0.0130654632937
+Forest,0,57,A,Heat,2,0.0738958683845
+Forest,0,57,B,Heat,1,0.055394362071
+Forest,0,58,A,Heat,1,-0.0383765476077
+Forest,0,58,B,Heat,1,0.0271938496797
+Forest,0,59,A,Heat,1,0.0378163000148
+Forest,0,59,B,Heat,1,0.482730766942
+Forest,0,60,A,Heat,1,0.0145474324066
+Forest,0,60,B,Heat,1,-0.000243043496886
+Forest,0,61,A,Heat,1,0.0586667151891
+Forest,0,61,B,Heat,1,0.0247891182761
+Forest,0,62,A,Heat,5,-0.00133196098123
+Forest,0,62,B,Heat,1,0.00307353682594
+Forest,0,63,A,Heat,1,0.0323954146336
+Forest,0,63,B,Heat,2,-0.0161917426343
+Forest,0,64,A,Heat,1,-0.0308226081836
+Forest,0,64,B,Heat,1,-0.0658723752544
+Forest,0,65,A,Heat,2,0.10659821253
+Forest,0,65,B,Heat,1,0.0432910043972
+Forest,0,66,A,Heat,1,0.100486875838
+Forest,0,66,B,Heat,1,0.00351666293358
+Forest,0,67,A,Heat,1,0.0667065263628
+Forest,0,67,B,Heat,2,0.036331309607
+Forest,0,68,A,Heat,2,-0.0173513528684
+Forest,0,68,B,Heat,1,0.120170939094
+Forest,0,69,A,Heat,2,0.0326442214188
+Forest,0,69,B,Heat,1,0.0249816089117
+Forest,0,70,A,Heat,1,0.0162169577608
+Forest,0,70,B,Heat,2,0.166732671634
+Forest,0,71,A,Heat,2,0.0245545237668
+Forest,0,71,B,Heat,3,0.0177525984411
+Forest,0,72,A,Heat,1,-0.0123138880148
+Forest,0,72,B,Heat,3,-0.0136984614322
+Forest,0,73,A,Heat,2,0.0181816567421
+Forest,0,73,B,Heat,1,0.0255752811211
+Forest,0,74,A,Heat,1,0.0401902904034
+Forest,0,74,B,Heat,2,0.00832653268481
+Forest,0,75,A,Heat,2,-0.00116648234554
+Forest,0,75,B,Heat,2,0.156553021832
+Forest,0,76,A,Heat,2,0.0331255413929
+Forest,0,76,B,Heat,2,0.146926272073
+Forest,0,77,A,Heat,2,0.0779269374229
+Forest,0,77,B,Heat,4,0.0283050600518
+Forest,0,78,A,Heat,2,0.0122248796741
+Forest,0,78,B,Heat,2,-0.0211274555666
+Forest,0,79,A,Heat,1,0.0185490450307
+Forest,0,79,B,Heat,1,0.127589230133
+Forest,0,80,A,Heat,3,0.0447071689153
+Forest,0,80,B,Heat,2,0.132927714711
+Forest,0,81,A,Heat,2,0.00611884669802
+Forest,0,81,B,Heat,3,0.0447700642519
+Forest,0,82,A,Heat,2,0.16714686162
+Forest,0,82,B,Heat,3,0.0485655600271
+Forest,0,83,A,Heat,3,0.0105936296094
+Forest,0,83,B,Heat,3,0.0226818373743
+Forest,0,84,A,Heat,3,0.00649497538408
+Forest,0,84,B,Heat,2,0.0305657723299
+Forest,0,85,A,Heat,3,0.0743655278468
+Forest,0,85,B,Heat,3,0.0180339948341
+Forest,0,86,A,Heat,4,0.061274255119
+Forest,0,86,B,Heat,3,0.056977575097
+Forest,0,87,A,Heat,4,0.0611698555423
+Forest,0,87,B,Heat,3,-0.00464716479587
+Forest,0,88,A,Heat,4,0.0195648090401
+Forest,0,88,B,Heat,3,0.0476362089553
+Forest,0,89,A,Heat,3,0.0836405204943
+Forest,0,89,B,Heat,3,0.0193504897062
+Forest,0,90,A,Heat,5,0.0182950365339
+Forest,0,90,B,Heat,6,0.0237500467673
+Forest,0,91,A,Heat,4,0.0352131254435
+Forest,0,91,B,Heat,3,0.17652399327
+Forest,0,92,A,Heat,4,0.0966782080864
+Forest,0,92,B,Heat,4,0.0411028582265
+Forest,0,93,A,Heat,4,0.00343548737473
+Forest,0,93,B,Heat,3,0.0377529998733
+Forest,0,94,A,Heat,6,0.0433669956723
+Forest,0,94,B,Heat,5,0.0249051296631
+Forest,0,95,A,Heat,5,0.0943384381705
+Forest,0,95,B,Heat,5,0.0214862998273
+Forest,0,96,A,Heat,6,0.0305777579546
+Forest,0,96,B,Heat,8,0.0540102398568
+Forest,0,97,A,Injury or death,1,0.0264203235324
+Forest,0,97,B,Injury or death,1,-0.000151379502992
+Forest,0,98,A,Injury or death,1,4.69026744877e-05
+Forest,0,98,B,Injury or death,1,0.0217939790888
+Forest,0,99,A,Injury or death,1,0.000247360699381
+Forest,0,99,B,Injury or death,1,0.180448536479
+Forest,0,100,A,Injury or death,1,0.00502000557751
+Forest,0,100,B,Injury or death,1,-0.0127711216695
+Forest,0,101,A,Injury or death,1,-0.0190783273671
+Forest,0,101,B,Injury or death,1,0.00335043183827
+Forest,0,102,A,Injury or death,1,0.00184576306003
+Forest,0,102,B,Injury or death,1,0.00241977776101
+Forest,0,103,A,Injury or death,1,0.0625994479756
+Forest,0,103,B,Injury or death,1,0.0130897468138
+Forest,0,104,A,Injury or death,1,-0.00257026443711
+Forest,0,104,B,Injury or death,2,0.0036622255278
+Forest,0,105,A,Injury or death,1,0.00308935753664
+Forest,0,105,B,Injury or death,1,0.00117910203455
+Forest,0,106,A,Injury or death,1,0.00130972450028
+Forest,0,106,B,Injury or death,1,-1.64348703365e-05
+Forest,0,107,A,Injury or death,3,0.0267714479856
+Forest,0,107,B,Injury or death,2,0.119563240025
+Forest,0,108,A,Injury or death,1,0.0720359639902
+Forest,0,108,B,Injury or death,1,0.0784591782733
+Forest,0,109,A,Injury or death,1,0.00106004972638
+Forest,0,109,B,Injury or death,1,0.0201674236578
+Forest,0,110,A,Injury or death,2,0.000209867791886
+Forest,0,110,B,Injury or death,2,-0.0173980164888
+Forest,0,111,A,Mother-kid reunion,1,0.0296103117344
+Forest,0,111,B,Mother-kid reunion,1,0.0230279947077
+Forest,0,112,A,Mother-kid reunion,1,-0.0334007485571
+Forest,0,112,B,Mother-kid reunion,1,-0.0760900619864
+Forest,0,113,A,Mother-kid reunion,1,0.00375410145726
+Forest,0,113,B,Mother-kid reunion,1,-0.00809116033832
+Forest,0,114,A,Mother-kid reunion,1,-0.022940593569
+Forest,0,114,B,Mother-kid reunion,1,0.0164218005323
+Forest,0,115,A,Mother-kid reunion,1,0.0788000291988
+Forest,0,115,B,Mother-kid reunion,1,-0.0375082623955
+Forest,0,116,A,Mother-kid reunion,1,0.00961603491749
+Forest,0,116,B,Mother-kid reunion,1,-0.0301382631304
+Forest,0,117,A,Mother-kid reunion,1,0.0216108895065
+Forest,0,117,B,Mother-kid reunion,1,0.0714827026805
+Forest,0,118,A,Mother-kid reunion,1,0.0404630675463
+Forest,0,118,B,Mother-kid reunion,1,0.028540810463
+Forest,0,119,A,Mother-kid reunion,1,0.094809791485
+Forest,0,119,B,Mother-kid reunion,2,0.0850402474569
+Forest,0,120,A,Mother-kid reunion,1,0.0885508177537
+Forest,0,120,B,Mother-kid reunion,1,0.00758201760133
+Forest,0,121,A,Mother-kid reunion,1,0.0685482707086
+Forest,0,121,B,Mother-kid reunion,1,0.329115664029
+Forest,0,122,A,Mother-kid reunion,2,0.0365609741608
+Forest,0,122,B,Mother-kid reunion,1,0.131627335909
+Forest,0,123,A,Mother-kid reunion,1,0.0460925405678
+Forest,0,123,B,Mother-kid reunion,1,0.0431936266993
+Forest,0,124,A,Mother-kid reunion,3,0.0140445847855
+Forest,0,124,B,Mother-kid reunion,1,-0.0440270186299
+Forest,0,125,A,Mother-kid reunion,2,0.068436475017
+Forest,0,125,B,Mother-kid reunion,3,-0.0127702143211
+Forest,0,126,A,Mother-kid reunion,1,-0.00691451546004
+Forest,0,126,B,Mother-kid reunion,2,-0.0266354445424
+Forest,0,127,A,Mother-kid reunion,1,0.110634686158
+Forest,0,127,B,Mother-kid reunion,1,0.00230907018543
+Forest,0,128,A,Mother-kid reunion,3,0.05593016011
+Forest,0,128,B,Mother-kid reunion,2,-0.0323499160846
+Forest,0,129,A,Mother-kid reunion,2,0.176742233039
+Forest,0,129,B,Mother-kid reunion,2,0.0273146958571
+Forest,0,130,A,Mother-kid reunion,3,0.0291588265674
+Forest,0,130,B,Mother-kid reunion,2,0.139676671796
+Forest,0,131,A,Mother-kid reunion,4,0.229990676873
+Forest,0,131,B,Mother-kid reunion,2,0.246035869623
+Forest,0,132,A,Mother-kid reunion,2,0.0519435050207
+Forest,0,132,B,Mother-kid reunion,3,0.017871804377
+Forest,0,133,A,Mother-kid reunion,4,0.113322301838
+Forest,0,133,B,Mother-kid reunion,3,0.0607525640876
+Forest,0,134,A,Mother-kid reunion,4,0.0501614033371
+Forest,0,134,B,Mother-kid reunion,4,0.0648924504828
+Forest,0,135,A,Mother-kid reunion,5,0.2180279347
+Forest,0,135,B,Mother-kid reunion,7,0.0896250774329
+Forest,0,136,A,Mother-kid separation,1,0.0543640938036
+Forest,0,136,B,Mother-kid separation,1,0.0390366389465
+Forest,0,137,A,Mother-kid separation,1,-0.00127793813567
+Forest,0,137,B,Mother-kid separation,1,0.026718034459
+Forest,0,138,A,Mother-kid separation,1,0.0255850184067
+Forest,0,138,B,Mother-kid separation,1,0.00576757299765
+Forest,0,139,A,Mother-kid separation,1,0.148521837625
+Forest,0,139,B,Mother-kid separation,1,0.0696915739393
+Forest,0,140,A,Mother-kid separation,1,-0.0191500702514
+Forest,0,140,B,Mother-kid separation,1,0.0466080880628
+Forest,0,141,A,Mother-kid separation,1,-0.00486000779548
+Forest,0,141,B,Mother-kid separation,1,0.0153528986638
+Forest,0,142,A,Mother-kid separation,1,0.00206458365452
+Forest,0,142,B,Mother-kid separation,1,0.216712925055
+Forest,0,143,A,Mother-kid separation,1,0.12063915586
+Forest,0,143,B,Mother-kid separation,1,0.0866938759108
+Forest,0,144,A,Mother-kid separation,1,0.200927006369
+Forest,0,144,B,Mother-kid separation,2,0.141002444301
+Forest,0,145,A,Mother-kid separation,1,0.141647896806
+Forest,0,145,B,Mother-kid separation,1,0.395423532581
+Forest,0,146,A,Mother-kid separation,1,0.0727462006325
+Forest,0,146,B,Mother-kid separation,2,0.0850353981088
+Forest,0,147,A,Mother-kid separation,1,0.098300254537
+Forest,0,147,B,Mother-kid separation,1,0.10403772194
+Forest,0,148,A,Mother-kid separation,1,0.141599328201
+Forest,0,148,B,Mother-kid separation,2,0.188390746995
+Forest,0,149,A,Mother-kid separation,2,0.152359297896
+Forest,0,149,B,Mother-kid separation,1,0.129644630402
+Forest,0,150,A,Mother-kid separation,2,0.0221210045155
+Forest,0,150,B,Mother-kid separation,1,0.138239315067
+Forest,0,151,A,Mother-kid separation,3,0.258595997785
+Forest,0,151,B,Mother-kid separation,2,0.226903425077
+Forest,0,152,A,Parturition,1,-0.0248781826695
+Forest,0,152,B,Parturition,1,0.0812009951517
+Forest,0,153,A,Parturition,1,0.0347320887466
+Forest,0,153,B,Parturition,1,0.0259208406586
+Forest,0,154,A,Parturition,1,-0.0131455942984
+Forest,0,154,B,Parturition,1,0.0806139097992
+Forest,0,155,A,Parturition,1,-0.0333680777056
+Forest,0,155,B,Parturition,1,0.00215040161909
+Forest,0,156,A,Parturition,1,0.0102336658209
+Forest,0,156,B,Parturition,1,0.31504652893
+Forest,0,157,A,Parturition,1,0.0223161019021
+Forest,0,157,B,Parturition,1,0.0208481341546
+Forest,0,158,A,Parturition,1,0.178192610373
+Forest,0,158,B,Parturition,1,0.0585058245665
+Forest,0,159,A,Parturition,1,0.0153469609752
+Forest,0,159,B,Parturition,1,0.02882189556
+Forest,0,160,A,Parturition,1,-0.0450530261269
+Forest,0,160,B,Parturition,1,0.0267776936913
+Forest,0,161,A,Parturition,1,-0.0393900978312
+Forest,0,161,B,Parturition,1,-0.0678834381723
+Forest,0,162,A,Parturition,1,-0.0218563323187
+Forest,0,162,B,Parturition,1,0.00932468774335
+Forest,0,163,A,Parturition,1,-0.0322408474509
+Forest,0,163,B,Parturition,1,0.0320630476397
+Forest,0,164,A,Parturition,1,0.0603343306125
+Forest,0,164,B,Parturition,1,0.0720043421495
+Forest,0,165,A,Parturition,1,0.122368957913
+Forest,0,165,B,Parturition,1,0.00364956456977
+Forest,0,166,A,Parturition,1,0.273633200569
+Forest,0,166,B,Parturition,1,-0.0167764747248
+Forest,0,167,A,Parturition,1,0.0347481194342
+Forest,0,167,B,Parturition,2,0.0413838928505
+Forest,0,168,A,Parturition,1,0.00618500546283
+Forest,0,168,B,Parturition,1,0.0238482457622
+Forest,0,169,A,Parturition,1,0.0285647211359
+Forest,0,169,B,Parturition,1,0.135181193112
+Forest,0,170,A,Parturition,2,0.0521277622282
+Forest,0,170,B,Parturition,1,-0.00733987482228
+Forest,0,171,A,Parturition,2,-0.0466860195831
+Forest,0,171,B,Parturition,1,0.292806226124
+Forest,0,172,A,Parturition,1,0.140686283748
+Forest,0,172,B,Parturition,1,0.181806658304
+Forest,0,173,A,Parturition,1,0.0297806913532
+Forest,0,173,B,Parturition,1,0.0541888228739
+Forest,0,174,A,Parturition,1,0.128907638971
+Forest,0,174,B,Parturition,1,0.193028504954
+Forest,0,175,A,Parturition,1,-0.0489202173302
+Forest,0,175,B,Parturition,2,0.0859274935967
+Forest,0,176,A,Parturition,1,0.093114056204
+Forest,0,176,B,Parturition,1,0.397298559273
+Forest,0,177,A,Parturition,2,0.0473924977382
+Forest,0,177,B,Parturition,1,0.194960300726
+Forest,0,178,A,Parturition,1,0.089647266285
+Forest,0,178,B,Parturition,1,0.0533183561409
+Forest,0,179,A,Parturition,1,0.0414568573928
+Forest,0,179,B,Parturition,2,0.492673043972
+Forest,0,180,A,Parturition,2,0.1441600044
+Forest,0,180,B,Parturition,2,0.0403093213875
+Forest,0,181,A,Parturition,2,0.00439028570553
+Forest,0,181,B,Parturition,2,0.224786450385
+Forest,0,182,A,Parturition,2,0.000317524772673
+Forest,0,182,B,Parturition,1,-0.0260106632241
+Forest,0,183,A,Parturition,3,0.134957168875
+Forest,0,183,B,Parturition,2,0.399376523224
+Forest,0,184,A,Parturition,4,0.0363319646071
+Forest,0,184,B,Parturition,2,0.170484975237
+Forest,0,185,A,Parturition,4,0.0357507558189
+Forest,0,185,B,Parturition,2,0.0270467285971
+Forest,0,186,A,Presence of unknown visitors,1,0.0315565910243
+Forest,0,186,B,Presence of unknown visitors,1,0.0329294715595
+Forest,0,187,A,Presence of unknown visitors,1,-0.0175386857872
+Forest,0,187,B,Presence of unknown visitors,1,0.105525585106
+Forest,0,188,A,Presence of unknown visitors,1,-0.0656620971697
+Forest,0,188,B,Presence of unknown visitors,1,0.031193429433
+Forest,0,189,A,Presence of unknown visitors,1,0.30723283044
+Forest,0,189,B,Presence of unknown visitors,6,0.0838293911145
+Forest,0,190,A,Presence of unknown visitors,1,0.0345902149632
+Forest,0,190,B,Presence of unknown visitors,1,-0.05596094602
+Forest,0,191,A,Presence of unknown visitors,1,0.0277484502663
+Forest,0,191,B,Presence of unknown visitors,1,0.0124819450025
+Forest,0,192,A,Presence of unknown visitors,1,0.0448690557194
+Forest,0,192,B,Presence of unknown visitors,1,0.0070718147413
+Forest,0,193,A,Presence of unknown visitors,1,0.0668669851602
+Forest,0,193,B,Presence of unknown visitors,1,0.0108395869256
+Forest,0,194,A,Presence of unknown visitors,1,0.170101153168
+Forest,0,194,B,Presence of unknown visitors,2,0.0198234872835
+Forest,0,195,A,Presence of unknown visitors,1,0.0408461031572
+Forest,0,195,B,Presence of unknown visitors,1,0.0512244239175
+Forest,0,196,A,Presence of unknown visitors,2,0.03902232764
+Forest,0,196,B,Presence of unknown visitors,1,0.00444471977612
+Forest,0,197,A,Presence of unknown visitors,1,-0.0835263279182
+Forest,0,197,B,Presence of unknown visitors,1,0.0625168726256
+Forest,0,198,A,Presence of unknown visitors,2,0.142156017539
+Forest,0,198,B,Presence of unknown visitors,1,-0.010703241341
+Forest,0,199,A,Presence of unknown visitors,1,0.106921298002
+Forest,0,199,B,Presence of unknown visitors,1,0.292868010339
+Forest,0,200,A,Presence of unknown visitors,1,0.136760133792
+Forest,0,200,B,Presence of unknown visitors,1,0.139503106348
+Forest,0,201,A,Presence of unknown visitors,2,0.0921280405207
+Forest,0,201,B,Presence of unknown visitors,2,0.142706627482
+Forest,0,202,A,Presence of unknown visitors,2,0.0169127725483
+Forest,0,202,B,Presence of unknown visitors,1,0.1363662226
+Forest,0,203,A,Presence of unknown visitors,2,0.193424504313
+Forest,0,203,B,Presence of unknown visitors,2,0.182743999977
+Forest,0,204,A,Presence of unknown visitors,2,0.0388612144462
+Forest,0,204,B,Presence of unknown visitors,3,-0.000633007246267
+Forest,0,205,A,Presence of unknown visitors,2,0.090382884529
+Forest,0,205,B,Presence of unknown visitors,3,0.0776021462364
+Forest,0,206,A,Presence of unknown visitors,3,0.180446763878
+Forest,0,206,B,Presence of unknown visitors,3,0.115468720178
+Forest,0,207,A,Presence of unknown visitors,5,0.189173182062
+Forest,0,207,B,Presence of unknown visitors,6,0.168004726566
+Forest,0,208,A,Presence of unknown visitors,13,0.202681941226
+Forest,0,208,B,Presence of unknown visitors,9,0.250827904792
+Forest,0,209,A,Social isolation,1,0.0450713949637
+Forest,0,209,B,Social isolation,1,-0.0699330004587
+Forest,0,210,A,Social isolation,1,0.0521820881208
+Forest,0,210,B,Social isolation,1,-0.0292476566547
+Forest,0,211,A,Social isolation,1,0.106356918781
+Forest,0,211,B,Social isolation,1,0.0742375153243
+Forest,0,212,A,Social isolation,1,0.264346894305
+Forest,0,212,B,Social isolation,1,0.0759486812437
+Forest,0,213,A,Social isolation,1,0.391614712852
+Forest,0,213,B,Social isolation,2,0.113010904733
+Forest,0,214,A,Social isolation,1,0.27402729931
+Forest,0,214,B,Social isolation,2,0.288383839237
+Forest,0,215,A,Social isolation,4,0.302501511179
+Forest,0,215,B,Social isolation,2,0.473646035558
+Logistic,1,0,A,Feed distribution,1,-0.0259522734518
+Logistic,1,0,B,Feed distribution,2,0.0211106166289
+Logistic,1,1,A,Feed distribution,1,-0.0383731996768
+Logistic,1,1,B,Feed distribution,1,-0.0175529583303
+Logistic,1,2,A,Feed distribution,1,-0.0149606338241
+Logistic,1,2,B,Feed distribution,1,-0.0158964860065
+Logistic,1,3,A,Feed distribution,1,0.0357821862619
+Logistic,1,3,B,Feed distribution,1,-0.0050051982543
+Logistic,1,4,A,Feed distribution,1,-0.00261691701029
+Logistic,1,4,B,Feed distribution,1,-0.0295052188179
+Logistic,1,5,A,Feed distribution,1,-0.00715898947271
+Logistic,1,5,B,Feed distribution,1,-0.0194273294648
+Logistic,1,6,A,Feed distribution,1,0.0117628817465
+Logistic,1,6,B,Feed distribution,1,0.0235387632244
+Logistic,1,7,A,Feed distribution,1,0.0114050081029
+Logistic,1,7,B,Feed distribution,1,0.0254932061597
+Logistic,1,8,A,Feed distribution,1,-0.00473031387164
+Logistic,1,8,B,Feed distribution,1,-0.0250353052616
+Logistic,1,9,A,Feed distribution,2,0.0239346599147
+Logistic,1,9,B,Feed distribution,1,0.0242904202468
+Logistic,1,10,A,Feed distribution,1,0.045309130974
+Logistic,1,10,B,Feed distribution,1,0.0790832078818
+Logistic,1,11,A,Feed distribution,1,0.0197338711509
+Logistic,1,11,B,Feed distribution,1,0.0044563217918
+Logistic,1,12,A,Feed distribution,1,-0.0309429463634
+Logistic,1,12,B,Feed distribution,1,-0.00388596890191
+Logistic,1,13,A,Feed distribution,1,0.0568713760729
+Logistic,1,13,B,Feed distribution,1,0.0162750045248
+Logistic,1,14,A,Feed distribution,1,-0.00649117271635
+Logistic,1,14,B,Feed distribution,1,0.0202799837544
+Logistic,1,15,A,Feed distribution,1,0.103624371649
+Logistic,1,15,B,Feed distribution,1,0.0118426579245
+Logistic,1,16,A,Feed distribution,1,-0.00107791506787
+Logistic,1,16,B,Feed distribution,1,0.0642210810195
+Logistic,1,17,A,Feed distribution,1,-0.0579699975355
+Logistic,1,17,B,Feed distribution,1,0.00152443201923
+Logistic,1,18,A,Feed distribution,1,-0.0215913463594
+Logistic,1,18,B,Feed distribution,2,0.0794894665715
+Logistic,1,19,A,Feed distribution,1,-0.00728080686297
+Logistic,1,19,B,Feed distribution,1,-0.00116204147059
+Logistic,1,20,A,Feed distribution,1,0.0917132407471
+Logistic,1,20,B,Feed distribution,2,0.0380318696887
+Logistic,1,21,A,Feed distribution,2,0.0282866026451
+Logistic,1,21,B,Feed distribution,1,0.0550639893849
+Logistic,1,22,A,Feed distribution,1,-0.0360812652097
+Logistic,1,22,B,Feed distribution,1,0.0280310231123
+Logistic,1,23,A,Feed distribution,1,0.0105048890483
+Logistic,1,23,B,Feed distribution,2,0.0203263340935
+Logistic,1,24,A,Feed distribution,1,0.00203001394535
+Logistic,1,24,B,Feed distribution,1,0.0577660780892
+Logistic,1,25,A,Feed distribution,2,0.0212841808432
+Logistic,1,25,B,Feed distribution,3,0.00360927086756
+Logistic,1,26,A,Feed distribution,1,0.070948227812
+Logistic,1,26,B,Feed distribution,1,0.0106342511889
+Logistic,1,27,A,Feed distribution,1,0.0501406534652
+Logistic,1,27,B,Feed distribution,1,0.0545539598355
+Logistic,1,28,A,Feed distribution,1,0.0533516276909
+Logistic,1,28,B,Feed distribution,2,-0.00942033230501
+Logistic,1,29,A,Feed distribution,2,0.0573124567717
+Logistic,1,29,B,Feed distribution,2,0.0143320520774
+Logistic,1,30,A,Feed distribution,1,0.033598944671
+Logistic,1,30,B,Feed distribution,1,0.0357196809214
+Logistic,1,31,A,Feed distribution,2,0.0360745519251
+Logistic,1,31,B,Feed distribution,1,-0.00492319182616
+Logistic,1,32,A,Feed distribution,2,0.0574295551464
+Logistic,1,32,B,Feed distribution,3,0.0584322416519
+Logistic,1,33,A,Feed distribution,2,0.0718574253076
+Logistic,1,33,B,Feed distribution,1,0.0289607982957
+Logistic,1,34,A,Feed distribution,3,0.0535622508249
+Logistic,1,34,B,Feed distribution,2,0.129495960645
+Logistic,1,35,A,Feed distribution,2,0.0238255786481
+Logistic,1,35,B,Feed distribution,2,0.0968384538718
+Logistic,1,36,A,Feed distribution,2,0.00685759851144
+Logistic,1,36,B,Feed distribution,2,0.0298772186599
+Logistic,1,37,A,Feed distribution,3,0.0892012154245
+Logistic,1,37,B,Feed distribution,3,0.00844128024345
+Logistic,1,38,A,Feed distribution,3,-0.0381073710431
+Logistic,1,38,B,Feed distribution,3,0.0427328822726
+Logistic,1,39,A,Feed distribution,5,0.0570538138175
+Logistic,1,39,B,Feed distribution,4,0.0097357388219
+Logistic,1,40,A,Feed distribution,4,0.17120977976
+Logistic,1,40,B,Feed distribution,5,0.0996815340637
+Logistic,1,41,A,Feed distribution,8,0.0270411800217
+Logistic,1,41,B,Feed distribution,3,0.0305445574008
+Logistic,1,42,A,Feed distribution,4,0.13080371412
+Logistic,1,42,B,Feed distribution,4,0.0236779935692
+Logistic,1,43,A,Heat,1,0.0778798775206
+Logistic,1,43,B,Heat,1,0.0251604021471
+Logistic,1,44,A,Heat,1,0.0267094289921
+Logistic,1,44,B,Heat,1,0.0533977083887
+Logistic,1,45,A,Heat,1,0.0156422753238
+Logistic,1,45,B,Heat,1,-0.0188243605738
+Logistic,1,46,A,Heat,1,0.0251750036573
+Logistic,1,46,B,Heat,1,0.0111104758833
+Logistic,1,47,A,Heat,1,-0.0149813342519
+Logistic,1,47,B,Heat,1,0.012883747544
+Logistic,1,48,A,Heat,1,0.0428813070665
+Logistic,1,48,B,Heat,1,0.0493368053315
+Logistic,1,49,A,Heat,1,0.00447826008936
+Logistic,1,49,B,Heat,1,-0.0288467399879
+Logistic,1,50,A,Heat,1,-0.00070679311727
+Logistic,1,50,B,Heat,1,-0.0173607372994
+Logistic,1,51,A,Heat,1,0.0397624899316
+Logistic,1,51,B,Heat,3,-0.0139731988011
+Logistic,1,52,A,Heat,1,0.0240635090629
+Logistic,1,52,B,Heat,1,0.0211449720036
+Logistic,1,53,A,Heat,1,0.0401685026594
+Logistic,1,53,B,Heat,1,0.00620083504365
+Logistic,1,54,A,Heat,1,-0.057622499347
+Logistic,1,54,B,Heat,1,0.0349393919612
+Logistic,1,55,A,Heat,1,0.0213203257265
+Logistic,1,55,B,Heat,1,0.0144105438151
+Logistic,1,56,A,Heat,1,0.00986832344391
+Logistic,1,56,B,Heat,1,0.0435061587648
+Logistic,1,57,A,Heat,2,0.0058345003751
+Logistic,1,57,B,Heat,1,0.06665403541
+Logistic,1,58,A,Heat,1,0.00826506161365
+Logistic,1,58,B,Heat,1,-0.0047846939152
+Logistic,1,59,A,Heat,1,-0.0188482227836
+Logistic,1,59,B,Heat,1,0.0110522858371
+Logistic,1,60,A,Heat,1,0.0263817959801
+Logistic,1,60,B,Heat,1,0.00495154030507
+Logistic,1,61,A,Heat,1,-0.0480251301558
+Logistic,1,61,B,Heat,1,-0.0288512026927
+Logistic,1,62,A,Heat,5,0.0358524793329
+Logistic,1,62,B,Heat,1,-0.000581317907954
+Logistic,1,63,A,Heat,1,0.00216340264217
+Logistic,1,63,B,Heat,2,-0.0238255548644
+Logistic,1,64,A,Heat,1,0.00523512014334
+Logistic,1,64,B,Heat,1,0.0565482465679
+Logistic,1,65,A,Heat,2,0.060221721679
+Logistic,1,65,B,Heat,1,0.0574403905275
+Logistic,1,66,A,Heat,1,5.49251040393e-05
+Logistic,1,66,B,Heat,1,-0.0001870021189
+Logistic,1,67,A,Heat,1,0.0120641433781
+Logistic,1,67,B,Heat,2,0.0150344701134
+Logistic,1,68,A,Heat,2,0.0302206673
+Logistic,1,68,B,Heat,1,0.00783900741209
+Logistic,1,69,A,Heat,2,0.0236005420081
+Logistic,1,69,B,Heat,1,0.00796689191165
+Logistic,1,70,A,Heat,1,0.0145003572634
+Logistic,1,70,B,Heat,2,-0.0134802438548
+Logistic,1,71,A,Heat,2,0.00480074101848
+Logistic,1,71,B,Heat,3,0.0537610709626
+Logistic,1,72,A,Heat,1,-0.0329434684236
+Logistic,1,72,B,Heat,3,-0.000201209020788
+Logistic,1,73,A,Heat,2,0.0568227956786
+Logistic,1,73,B,Heat,1,-0.0337020690431
+Logistic,1,74,A,Heat,1,-0.00251143384158
+Logistic,1,74,B,Heat,2,0.00781656243122
+Logistic,1,75,A,Heat,2,0.0437014352476
+Logistic,1,75,B,Heat,2,0.0664093259265
+Logistic,1,76,A,Heat,2,0.0210563307512
+Logistic,1,76,B,Heat,2,0.0481960538194
+Logistic,1,77,A,Heat,2,0.0176298866972
+Logistic,1,77,B,Heat,4,0.0161522058726
+Logistic,1,78,A,Heat,2,-0.00938868949502
+Logistic,1,78,B,Heat,2,0.0488394350478
+Logistic,1,79,A,Heat,1,0.0329154608173
+Logistic,1,79,B,Heat,1,0.0274697395317
+Logistic,1,80,A,Heat,3,0.0371182919969
+Logistic,1,80,B,Heat,2,0.0107857801661
+Logistic,1,81,A,Heat,2,-0.00274940796384
+Logistic,1,81,B,Heat,3,0.0163473169748
+Logistic,1,82,A,Heat,2,0.0106588920223
+Logistic,1,82,B,Heat,3,0.0869767201856
+Logistic,1,83,A,Heat,3,0.0459927209386
+Logistic,1,83,B,Heat,3,0.020290262884
+Logistic,1,84,A,Heat,3,0.0103789745153
+Logistic,1,84,B,Heat,2,-0.00503149810448
+Logistic,1,85,A,Heat,3,0.0721912507366
+Logistic,1,85,B,Heat,3,0.0408163093014
+Logistic,1,86,A,Heat,4,0.0521664530151
+Logistic,1,86,B,Heat,3,0.0380968558693
+Logistic,1,87,A,Heat,4,0.0188984010331
+Logistic,1,87,B,Heat,3,0.0591503039536
+Logistic,1,88,A,Heat,4,0.0370011592709
+Logistic,1,88,B,Heat,3,0.0156042214031
+Logistic,1,89,A,Heat,3,0.037826496904
+Logistic,1,89,B,Heat,3,0.00813192307889
+Logistic,1,90,A,Heat,5,-0.00913300921916
+Logistic,1,90,B,Heat,6,0.0284060676552
+Logistic,1,91,A,Heat,4,0.0598681298831
+Logistic,1,91,B,Heat,3,0.166913623305
+Logistic,1,92,A,Heat,4,0.0165985791835
+Logistic,1,92,B,Heat,4,-0.00947820710569
+Logistic,1,93,A,Heat,4,0.0254672174225
+Logistic,1,93,B,Heat,3,0.0201003621692
+Logistic,1,94,A,Heat,6,0.0562459303236
+Logistic,1,94,B,Heat,5,0.0173566513289
+Logistic,1,95,A,Heat,5,0.0779316618695
+Logistic,1,95,B,Heat,5,0.00526851551596
+Logistic,1,96,A,Heat,6,0.0147832200558
+Logistic,1,96,B,Heat,8,-0.00634158518413
+Logistic,1,97,A,Injury or death,1,0.0046347511785
+Logistic,1,97,B,Injury or death,1,0.000133150267443
+Logistic,1,98,A,Injury or death,1,-0.000724577759057
+Logistic,1,98,B,Injury or death,1,0.00557824907816
+Logistic,1,99,A,Injury or death,1,0.000551165990577
+Logistic,1,99,B,Injury or death,1,0.0021062931765
+Logistic,1,100,A,Injury or death,1,-0.00322233863375
+Logistic,1,100,B,Injury or death,1,0.00029160118415
+Logistic,1,101,A,Injury or death,1,0.0127684257602
+Logistic,1,101,B,Injury or death,1,-6.4746343915e-05
+Logistic,1,102,A,Injury or death,1,0.00289683008182
+Logistic,1,102,B,Injury or death,1,0.0278655160625
+Logistic,1,103,A,Injury or death,1,0.0119702111145
+Logistic,1,103,B,Injury or death,1,-0.0057079239018
+Logistic,1,104,A,Injury or death,1,0.000338912349426
+Logistic,1,104,B,Injury or death,2,0.000414497678447
+Logistic,1,105,A,Injury or death,1,0.0103452250613
+Logistic,1,105,B,Injury or death,1,-0.0141630678727
+Logistic,1,106,A,Injury or death,1,0.0118054975111
+Logistic,1,106,B,Injury or death,1,-9.50705423268e-05
+Logistic,1,107,A,Injury or death,3,-0.00218077721678
+Logistic,1,107,B,Injury or death,2,0.12374590537
+Logistic,1,108,A,Injury or death,1,0.00298254465255
+Logistic,1,108,B,Injury or death,1,0.000740340158935
+Logistic,1,109,A,Injury or death,1,0.00105239728219
+Logistic,1,109,B,Injury or death,1,-1.76511389405e-05
+Logistic,1,110,A,Injury or death,2,-2.01873802934e-05
+Logistic,1,110,B,Injury or death,2,0.00491045013547
+Logistic,1,111,A,Mother-kid reunion,1,0.00442786102154
+Logistic,1,111,B,Mother-kid reunion,1,-0.0141658790512
+Logistic,1,112,A,Mother-kid reunion,1,-0.00766068533799
+Logistic,1,112,B,Mother-kid reunion,1,-0.027494514416
+Logistic,1,113,A,Mother-kid reunion,1,0.0122951215081
+Logistic,1,113,B,Mother-kid reunion,1,-0.0074073712516
+Logistic,1,114,A,Mother-kid reunion,1,-0.0108105035594
+Logistic,1,114,B,Mother-kid reunion,1,-0.00250403987218
+Logistic,1,115,A,Mother-kid reunion,1,0.0420355559686
+Logistic,1,115,B,Mother-kid reunion,1,-0.0342403643813
+Logistic,1,116,A,Mother-kid reunion,1,-0.00306414192844
+Logistic,1,116,B,Mother-kid reunion,1,0.0033120727093
+Logistic,1,117,A,Mother-kid reunion,1,0.00705399417802
+Logistic,1,117,B,Mother-kid reunion,1,0.00343735198579
+Logistic,1,118,A,Mother-kid reunion,1,-3.57078659907e-05
+Logistic,1,118,B,Mother-kid reunion,1,0.013253452961
+Logistic,1,119,A,Mother-kid reunion,1,0.11254459039
+Logistic,1,119,B,Mother-kid reunion,2,0.0116871558936
+Logistic,1,120,A,Mother-kid reunion,1,0.0361829251057
+Logistic,1,120,B,Mother-kid reunion,1,0.0201291543141
+Logistic,1,121,A,Mother-kid reunion,1,-0.00643269523102
+Logistic,1,121,B,Mother-kid reunion,1,0.044446776474
+Logistic,1,122,A,Mother-kid reunion,2,0.00610625909312
+Logistic,1,122,B,Mother-kid reunion,1,0.057222260116
+Logistic,1,123,A,Mother-kid reunion,1,0.0108704607339
+Logistic,1,123,B,Mother-kid reunion,1,-0.00365381172237
+Logistic,1,124,A,Mother-kid reunion,3,0.0110131689444
+Logistic,1,124,B,Mother-kid reunion,1,0.0288855917929
+Logistic,1,125,A,Mother-kid reunion,2,0.0154073997878
+Logistic,1,125,B,Mother-kid reunion,3,0.00543400723656
+Logistic,1,126,A,Mother-kid reunion,1,0.00617433015123
+Logistic,1,126,B,Mother-kid reunion,2,-0.0162432252368
+Logistic,1,127,A,Mother-kid reunion,1,0.00996069912014
+Logistic,1,127,B,Mother-kid reunion,1,0.00309345831954
+Logistic,1,128,A,Mother-kid reunion,3,0.0376948150343
+Logistic,1,128,B,Mother-kid reunion,2,-0.0232637222038
+Logistic,1,129,A,Mother-kid reunion,2,0.00680196442653
+Logistic,1,129,B,Mother-kid reunion,2,0.000889661463432
+Logistic,1,130,A,Mother-kid reunion,3,0.019122804559
+Logistic,1,130,B,Mother-kid reunion,2,0.094860665858
+Logistic,1,131,A,Mother-kid reunion,4,0.0884701672211
+Logistic,1,131,B,Mother-kid reunion,2,0.0297519991286
+Logistic,1,132,A,Mother-kid reunion,2,0.000377583390728
+Logistic,1,132,B,Mother-kid reunion,3,0.00841072191546
+Logistic,1,133,A,Mother-kid reunion,4,0.021727676825
+Logistic,1,133,B,Mother-kid reunion,3,0.00878209152603
+Logistic,1,134,A,Mother-kid reunion,4,0.0421804646177
+Logistic,1,134,B,Mother-kid reunion,4,-0.0192209830654
+Logistic,1,135,A,Mother-kid reunion,5,0.0465668846146
+Logistic,1,135,B,Mother-kid reunion,7,0.0147760826496
+Logistic,1,136,A,Mother-kid separation,1,0.030204463622
+Logistic,1,136,B,Mother-kid separation,1,-0.0165292351731
+Logistic,1,137,A,Mother-kid separation,1,0.0440329207187
+Logistic,1,137,B,Mother-kid separation,1,-0.0037319647716
+Logistic,1,138,A,Mother-kid separation,1,0.0211394974225
+Logistic,1,138,B,Mother-kid separation,1,-0.0305094640738
+Logistic,1,139,A,Mother-kid separation,1,0.149964852738
+Logistic,1,139,B,Mother-kid separation,1,0.00475795548273
+Logistic,1,140,A,Mother-kid separation,1,0.0101426212688
+Logistic,1,140,B,Mother-kid separation,1,-0.0349015418884
+Logistic,1,141,A,Mother-kid separation,1,-0.0397820952995
+Logistic,1,141,B,Mother-kid separation,1,0.0140421943798
+Logistic,1,142,A,Mother-kid separation,1,0.141333218454
+Logistic,1,142,B,Mother-kid separation,1,0.072505996804
+Logistic,1,143,A,Mother-kid separation,1,0.0654497998787
+Logistic,1,143,B,Mother-kid separation,1,0.0880656968056
+Logistic,1,144,A,Mother-kid separation,1,0.336382004998
+Logistic,1,144,B,Mother-kid separation,2,0.0807305128502
+Logistic,1,145,A,Mother-kid separation,1,0.00170968453897
+Logistic,1,145,B,Mother-kid separation,1,0.110035264681
+Logistic,1,146,A,Mother-kid separation,1,0.0291588213243
+Logistic,1,146,B,Mother-kid separation,2,0.0604605661072
+Logistic,1,147,A,Mother-kid separation,1,0.0117221221358
+Logistic,1,147,B,Mother-kid separation,1,0.0640190885283
+Logistic,1,148,A,Mother-kid separation,1,0.115909577701
+Logistic,1,148,B,Mother-kid separation,2,0.0701589524908
+Logistic,1,149,A,Mother-kid separation,2,0.166263458897
+Logistic,1,149,B,Mother-kid separation,1,0.0964762757505
+Logistic,1,150,A,Mother-kid separation,2,0.0531441284862
+Logistic,1,150,B,Mother-kid separation,1,0.110003817492
+Logistic,1,151,A,Mother-kid separation,3,0.106201975621
+Logistic,1,151,B,Mother-kid separation,2,0.137675581158
+Logistic,1,152,A,Parturition,1,0.0410511895105
+Logistic,1,152,B,Parturition,1,0.0512031305679
+Logistic,1,153,A,Parturition,1,0.0730848933754
+Logistic,1,153,B,Parturition,1,0.00213412792301
+Logistic,1,154,A,Parturition,1,-0.0598741338544
+Logistic,1,154,B,Parturition,1,-0.0890137792371
+Logistic,1,155,A,Parturition,1,-0.0180866054728
+Logistic,1,155,B,Parturition,1,-0.0509075622036
+Logistic,1,156,A,Parturition,1,0.00639078152912
+Logistic,1,156,B,Parturition,1,0.0335430592857
+Logistic,1,157,A,Parturition,1,0.013451630352
+Logistic,1,157,B,Parturition,1,-0.0141780864316
+Logistic,1,158,A,Parturition,1,0.0282834424649
+Logistic,1,158,B,Parturition,1,-0.00200839206241
+Logistic,1,159,A,Parturition,1,0.110084920328
+Logistic,1,159,B,Parturition,1,0.0195067372086
+Logistic,1,160,A,Parturition,1,-0.0128951635952
+Logistic,1,160,B,Parturition,1,0.0214922053774
+Logistic,1,161,A,Parturition,1,0.00391322432327
+Logistic,1,161,B,Parturition,1,0.0205198654468
+Logistic,1,162,A,Parturition,1,0.156721094539
+Logistic,1,162,B,Parturition,1,-0.0260419419262
+Logistic,1,163,A,Parturition,1,0.0704411347343
+Logistic,1,163,B,Parturition,1,0.0267428084012
+Logistic,1,164,A,Parturition,1,0.00901188942745
+Logistic,1,164,B,Parturition,1,0.0594490872125
+Logistic,1,165,A,Parturition,1,0.108749238206
+Logistic,1,165,B,Parturition,1,0.0139600072385
+Logistic,1,166,A,Parturition,1,0.0765695667317
+Logistic,1,166,B,Parturition,1,0.0879709966691
+Logistic,1,167,A,Parturition,1,0.0157415789305
+Logistic,1,167,B,Parturition,2,0.0249204775589
+Logistic,1,168,A,Parturition,1,0.0117749154363
+Logistic,1,168,B,Parturition,1,-0.00994356730199
+Logistic,1,169,A,Parturition,1,-0.00299412906289
+Logistic,1,169,B,Parturition,1,0.0446472722751
+Logistic,1,170,A,Parturition,2,0.101535845541
+Logistic,1,170,B,Parturition,1,0.0953810896662
+Logistic,1,171,A,Parturition,2,-0.0216220309791
+Logistic,1,171,B,Parturition,1,0.068929683902
+Logistic,1,172,A,Parturition,1,0.256455564693
+Logistic,1,172,B,Parturition,1,0.0497795808088
+Logistic,1,173,A,Parturition,1,0.0261784095268
+Logistic,1,173,B,Parturition,1,0.0810842656341
+Logistic,1,174,A,Parturition,1,0.0434546554981
+Logistic,1,174,B,Parturition,1,0.0686611307072
+Logistic,1,175,A,Parturition,1,-0.0236604162893
+Logistic,1,175,B,Parturition,2,0.0364490148406
+Logistic,1,176,A,Parturition,1,0.0529020525944
+Logistic,1,176,B,Parturition,1,0.250444824704
+Logistic,1,177,A,Parturition,2,-0.00312409286091
+Logistic,1,177,B,Parturition,1,0.0313705375805
+Logistic,1,178,A,Parturition,1,0.0729080104261
+Logistic,1,178,B,Parturition,1,0.0347861615307
+Logistic,1,179,A,Parturition,1,0.124180893603
+Logistic,1,179,B,Parturition,2,0.0591785502001
+Logistic,1,180,A,Parturition,2,0.171460640146
+Logistic,1,180,B,Parturition,2,0.0762805470593
+Logistic,1,181,A,Parturition,2,0.0232295254172
+Logistic,1,181,B,Parturition,2,0.0995420675446
+Logistic,1,182,A,Parturition,2,0.0903295562298
+Logistic,1,182,B,Parturition,1,0.0694403968891
+Logistic,1,183,A,Parturition,3,0.117607763506
+Logistic,1,183,B,Parturition,2,0.231648801672
+Logistic,1,184,A,Parturition,4,0.0369578073966
+Logistic,1,184,B,Parturition,2,0.193641494316
+Logistic,1,185,A,Parturition,4,0.0639178774486
+Logistic,1,185,B,Parturition,2,-0.0178309582374
+Logistic,1,186,A,Presence of unknown visitors,1,0.0099577772
+Logistic,1,186,B,Presence of unknown visitors,1,0.0502375516941
+Logistic,1,187,A,Presence of unknown visitors,1,0.0191281909107
+Logistic,1,187,B,Presence of unknown visitors,1,0.0353554324708
+Logistic,1,188,A,Presence of unknown visitors,1,0.0262223842705
+Logistic,1,188,B,Presence of unknown visitors,1,-0.0313181151272
+Logistic,1,189,A,Presence of unknown visitors,1,0.0363243963247
+Logistic,1,189,B,Presence of unknown visitors,6,0.0347102950093
+Logistic,1,190,A,Presence of unknown visitors,1,0.0653036280207
+Logistic,1,190,B,Presence of unknown visitors,1,0.035095839794
+Logistic,1,191,A,Presence of unknown visitors,1,-0.0377945650245
+Logistic,1,191,B,Presence of unknown visitors,1,0.0276580377992
+Logistic,1,192,A,Presence of unknown visitors,1,-0.0313712296084
+Logistic,1,192,B,Presence of unknown visitors,1,-0.00665838142032
+Logistic,1,193,A,Presence of unknown visitors,1,-0.0315636979444
+Logistic,1,193,B,Presence of unknown visitors,1,0.0136738118084
+Logistic,1,194,A,Presence of unknown visitors,1,0.0819031640774
+Logistic,1,194,B,Presence of unknown visitors,2,0.00479674587322
+Logistic,1,195,A,Presence of unknown visitors,1,0.00442226682265
+Logistic,1,195,B,Presence of unknown visitors,1,-0.0206858354208
+Logistic,1,196,A,Presence of unknown visitors,2,-0.00749794474784
+Logistic,1,196,B,Presence of unknown visitors,1,-0.0115721317363
+Logistic,1,197,A,Presence of unknown visitors,1,-0.0311585315353
+Logistic,1,197,B,Presence of unknown visitors,1,0.0397482320707
+Logistic,1,198,A,Presence of unknown visitors,2,0.0261429304981
+Logistic,1,198,B,Presence of unknown visitors,1,0.0107838006241
+Logistic,1,199,A,Presence of unknown visitors,1,0.127940363121
+Logistic,1,199,B,Presence of unknown visitors,1,0.0226531405798
+Logistic,1,200,A,Presence of unknown visitors,1,0.0209425322343
+Logistic,1,200,B,Presence of unknown visitors,1,0.0403726366754
+Logistic,1,201,A,Presence of unknown visitors,2,0.068079768255
+Logistic,1,201,B,Presence of unknown visitors,2,0.140355716281
+Logistic,1,202,A,Presence of unknown visitors,2,0.0587212413735
+Logistic,1,202,B,Presence of unknown visitors,1,0.0430494514082
+Logistic,1,203,A,Presence of unknown visitors,2,0.0911188732431
+Logistic,1,203,B,Presence of unknown visitors,2,0.109452798044
+Logistic,1,204,A,Presence of unknown visitors,2,0.0373531695525
+Logistic,1,204,B,Presence of unknown visitors,3,0.00206534802673
+Logistic,1,205,A,Presence of unknown visitors,2,-0.0196113042181
+Logistic,1,205,B,Presence of unknown visitors,3,0.0311590801415
+Logistic,1,206,A,Presence of unknown visitors,3,0.151358683832
+Logistic,1,206,B,Presence of unknown visitors,3,0.0497795562787
+Logistic,1,207,A,Presence of unknown visitors,5,0.0755029272613
+Logistic,1,207,B,Presence of unknown visitors,6,0.0356133502461
+Logistic,1,208,A,Presence of unknown visitors,13,0.079124210136
+Logistic,1,208,B,Presence of unknown visitors,9,0.133762754825
+Logistic,1,209,A,Social isolation,1,0.0100054810392
+Logistic,1,209,B,Social isolation,1,0.00845518003434
+Logistic,1,210,A,Social isolation,1,0.0391343810895
+Logistic,1,210,B,Social isolation,1,-0.00404510135427
+Logistic,1,211,A,Social isolation,1,0.0087471784365
+Logistic,1,211,B,Social isolation,1,0.00769095226581
+Logistic,1,212,A,Social isolation,1,0.139480236243
+Logistic,1,212,B,Social isolation,1,0.0611634736155
+Logistic,1,213,A,Social isolation,1,0.135464582719
+Logistic,1,213,B,Social isolation,2,-0.0234430218407
+Logistic,1,214,A,Social isolation,1,0.0186317565695
+Logistic,1,214,B,Social isolation,2,0.277509841852
+Logistic,1,215,A,Social isolation,4,0.516052020905
+Logistic,1,215,B,Social isolation,2,0.669344056174
+Forest,1,0,A,Feed distribution,1,-0.027094042964
+Forest,1,0,B,Feed distribution,2,-0.0115047389895
+Forest,1,1,A,Feed distribution,1,-0.0252678154056
+Forest,1,1,B,Feed distribution,1,0.0577677701976
+Forest,1,2,A,Feed distribution,1,-0.0115705054243
+Forest,1,2,B,Feed distribution,1,0.00461408746524
+Forest,1,3,A,Feed distribution,1,0.0372784008715
+Forest,1,3,B,Feed distribution,1,0.069394849571
+Forest,1,4,A,Feed distribution,1,0.0402406836525
+Forest,1,4,B,Feed distribution,1,0.0106849231533
+Forest,1,5,A,Feed distribution,1,-0.00641492077018
+Forest,1,5,B,Feed distribution,1,0.0681576112077
+Forest,1,6,A,Feed distribution,1,0.0384042983727
+Forest,1,6,B,Feed distribution,1,0.213034081316
+Forest,1,7,A,Feed distribution,1,-0.0429781196131
+Forest,1,7,B,Feed distribution,1,0.0637105892289
+Forest,1,8,A,Feed distribution,1,0.19194232645
+Forest,1,8,B,Feed distribution,1,-0.0321157337038
+Forest,1,9,A,Feed distribution,2,0.02222326598
+Forest,1,9,B,Feed distribution,1,0.255559605946
+Forest,1,10,A,Feed distribution,1,0.0172900183299
+Forest,1,10,B,Feed distribution,1,0.0351979584334
+Forest,1,11,A,Feed distribution,1,0.00920293612865
+Forest,1,11,B,Feed distribution,1,0.00437959552414
+Forest,1,12,A,Feed distribution,1,0.00661161341936
+Forest,1,12,B,Feed distribution,1,-0.0364015840343
+Forest,1,13,A,Feed distribution,1,-0.0172919633283
+Forest,1,13,B,Feed distribution,1,-0.0138094651274
+Forest,1,14,A,Feed distribution,1,0.0148843990994
+Forest,1,14,B,Feed distribution,1,0.123296001536
+Forest,1,15,A,Feed distribution,1,0.0923232132677
+Forest,1,15,B,Feed distribution,1,0.0197570264328
+Forest,1,16,A,Feed distribution,1,-0.0349344834306
+Forest,1,16,B,Feed distribution,1,-0.00107367039037
+Forest,1,17,A,Feed distribution,1,0.00501785926387
+Forest,1,17,B,Feed distribution,1,-0.0151699603164
+Forest,1,18,A,Feed distribution,1,-0.00860034291911
+Forest,1,18,B,Feed distribution,2,0.131040036471
+Forest,1,19,A,Feed distribution,1,-0.0159890552349
+Forest,1,19,B,Feed distribution,1,0.125568550116
+Forest,1,20,A,Feed distribution,1,0.173355093588
+Forest,1,20,B,Feed distribution,2,0.0384474126057
+Forest,1,21,A,Feed distribution,2,0.0889127569246
+Forest,1,21,B,Feed distribution,1,0.0239164577797
+Forest,1,22,A,Feed distribution,1,-0.012418160987
+Forest,1,22,B,Feed distribution,1,0.0172337435715
+Forest,1,23,A,Feed distribution,1,0.0084728844725
+Forest,1,23,B,Feed distribution,2,0.0407773053803
+Forest,1,24,A,Feed distribution,1,0.0344476949337
+Forest,1,24,B,Feed distribution,1,0.0616279659513
+Forest,1,25,A,Feed distribution,2,0.0548214836152
+Forest,1,25,B,Feed distribution,3,0.00694117774184
+Forest,1,26,A,Feed distribution,1,-0.0385790318796
+Forest,1,26,B,Feed distribution,1,0.112428574478
+Forest,1,27,A,Feed distribution,1,0.0667682779735
+Forest,1,27,B,Feed distribution,1,-0.0470601567529
+Forest,1,28,A,Feed distribution,1,0.0660221950717
+Forest,1,28,B,Feed distribution,2,0.0599159981477
+Forest,1,29,A,Feed distribution,2,0.518700393323
+Forest,1,29,B,Feed distribution,2,0.0122104740371
+Forest,1,30,A,Feed distribution,1,0.161243663053
+Forest,1,30,B,Feed distribution,1,0.0834233116015
+Forest,1,31,A,Feed distribution,2,0.00465618254012
+Forest,1,31,B,Feed distribution,1,0.110134773004
+Forest,1,32,A,Feed distribution,2,0.0900160117269
+Forest,1,32,B,Feed distribution,3,0.081180424767
+Forest,1,33,A,Feed distribution,2,0.120320479676
+Forest,1,33,B,Feed distribution,1,0.00219228494551
+Forest,1,34,A,Feed distribution,3,0.00666914648418
+Forest,1,34,B,Feed distribution,2,0.443966545104
+Forest,1,35,A,Feed distribution,2,0.0924183885322
+Forest,1,35,B,Feed distribution,2,0.0962088174949
+Forest,1,36,A,Feed distribution,2,0.00655621219801
+Forest,1,36,B,Feed distribution,2,0.0694166276304
+Forest,1,37,A,Feed distribution,3,0.293355628466
+Forest,1,37,B,Feed distribution,3,0.0712223204524
+Forest,1,38,A,Feed distribution,3,0.0488556929747
+Forest,1,38,B,Feed distribution,3,0.124800740598
+Forest,1,39,A,Feed distribution,5,0.0887375463469
+Forest,1,39,B,Feed distribution,4,0.0703661277314
+Forest,1,40,A,Feed distribution,4,0.296942551133
+Forest,1,40,B,Feed distribution,5,0.155806088661
+Forest,1,41,A,Feed distribution,8,0.0595189063577
+Forest,1,41,B,Feed distribution,3,0.0366712432969
+Forest,1,42,A,Feed distribution,4,0.134750437022
+Forest,1,42,B,Feed distribution,4,0.0979916582293
+Forest,1,43,A,Heat,1,0.021827151689
+Forest,1,43,B,Heat,1,0.018929621001
+Forest,1,44,A,Heat,1,0.0128414233901
+Forest,1,44,B,Heat,1,0.0179781558577
+Forest,1,45,A,Heat,1,0.122287604075
+Forest,1,45,B,Heat,1,0.0239599769852
+Forest,1,46,A,Heat,1,0.043887901222
+Forest,1,46,B,Heat,1,-0.00421427234246
+Forest,1,47,A,Heat,1,-0.0318094623577
+Forest,1,47,B,Heat,1,0.0246169564813
+Forest,1,48,A,Heat,1,0.0698214801335
+Forest,1,48,B,Heat,1,0.0190676674736
+Forest,1,49,A,Heat,1,-0.0229382791355
+Forest,1,49,B,Heat,1,-0.0174083192395
+Forest,1,50,A,Heat,1,0.0253613789295
+Forest,1,50,B,Heat,1,0.0275522967905
+Forest,1,51,A,Heat,1,-0.0167796698482
+Forest,1,51,B,Heat,3,-0.00922768317225
+Forest,1,52,A,Heat,1,-0.00511810091081
+Forest,1,52,B,Heat,1,0.0351937900667
+Forest,1,53,A,Heat,1,0.0428742754126
+Forest,1,53,B,Heat,1,0.00449152806394
+Forest,1,54,A,Heat,1,-0.0100562237897
+Forest,1,54,B,Heat,1,0.0311648351475
+Forest,1,55,A,Heat,1,0.00248540905872
+Forest,1,55,B,Heat,1,-0.00930366947347
+Forest,1,56,A,Heat,1,-0.0140096511333
+Forest,1,56,B,Heat,1,0.107853736024
+Forest,1,57,A,Heat,2,0.037799143605
+Forest,1,57,B,Heat,1,0.14959889989
+Forest,1,58,A,Heat,1,0.0401837717678
+Forest,1,58,B,Heat,1,0.0447853213813
+Forest,1,59,A,Heat,1,-0.0232906391131
+Forest,1,59,B,Heat,1,0.492313454779
+Forest,1,60,A,Heat,1,0.0243396940404
+Forest,1,60,B,Heat,1,0.0421807706775
+Forest,1,61,A,Heat,1,0.0621570372283
+Forest,1,61,B,Heat,1,-0.0121980747994
+Forest,1,62,A,Heat,5,0.015569011596
+Forest,1,62,B,Heat,1,-0.00414347911492
+Forest,1,63,A,Heat,1,-0.0408919789405
+Forest,1,63,B,Heat,2,-0.0104099767646
+Forest,1,64,A,Heat,1,0.0858369469622
+Forest,1,64,B,Heat,1,0.0748899027061
+Forest,1,65,A,Heat,2,0.12223847553
+Forest,1,65,B,Heat,1,0.0378273014972
+Forest,1,66,A,Heat,1,0.0493219534043
+Forest,1,66,B,Heat,1,0.0312070429124
+Forest,1,67,A,Heat,1,0.0744187013002
+Forest,1,67,B,Heat,2,0.0265621644719
+Forest,1,68,A,Heat,2,0.0312642290606
+Forest,1,68,B,Heat,1,0.103989890488
+Forest,1,69,A,Heat,2,0.0570654172842
+Forest,1,69,B,Heat,1,0.0311757317707
+Forest,1,70,A,Heat,1,0.0275216998832
+Forest,1,70,B,Heat,2,0.14689164435
+Forest,1,71,A,Heat,2,0.0123014412107
+Forest,1,71,B,Heat,3,0.0309033337693
+Forest,1,72,A,Heat,1,-0.0100989783174
+Forest,1,72,B,Heat,3,0.0283379369686
+Forest,1,73,A,Heat,2,0.010931482369
+Forest,1,73,B,Heat,1,-0.00577616049037
+Forest,1,74,A,Heat,1,0.0211927616751
+Forest,1,74,B,Heat,2,0.00404093795077
+Forest,1,75,A,Heat,2,0.0554747209341
+Forest,1,75,B,Heat,2,0.147760032801
+Forest,1,76,A,Heat,2,0.0415153581289
+Forest,1,76,B,Heat,2,0.133563663062
+Forest,1,77,A,Heat,2,0.0654202153703
+Forest,1,77,B,Heat,4,0.0522278061421
+Forest,1,78,A,Heat,2,0.0270438582318
+Forest,1,78,B,Heat,2,0.0380444868509
+Forest,1,79,A,Heat,1,0.063338794261
+Forest,1,79,B,Heat,1,0.118108719769
+Forest,1,80,A,Heat,3,0.0109434593597
+Forest,1,80,B,Heat,2,0.100135829993
+Forest,1,81,A,Heat,2,0.0555979823572
+Forest,1,81,B,Heat,3,0.0588813411785
+Forest,1,82,A,Heat,2,0.178312568166
+Forest,1,82,B,Heat,3,0.0596193879754
+Forest,1,83,A,Heat,3,0.0106919067675
+Forest,1,83,B,Heat,3,0.039196173479
+Forest,1,84,A,Heat,3,0.0309381088235
+Forest,1,84,B,Heat,2,-0.0167354823819
+Forest,1,85,A,Heat,3,0.0660596051702
+Forest,1,85,B,Heat,3,0.042144675281
+Forest,1,86,A,Heat,4,0.0521808803974
+Forest,1,86,B,Heat,3,0.0788161655284
+Forest,1,87,A,Heat,4,0.0135986362712
+Forest,1,87,B,Heat,3,0.0271969366748
+Forest,1,88,A,Heat,4,0.0339676281272
+Forest,1,88,B,Heat,3,0.0514179241836
+Forest,1,89,A,Heat,3,0.0593211007566
+Forest,1,89,B,Heat,3,-0.00898546112918
+Forest,1,90,A,Heat,5,0.0318791982204
+Forest,1,90,B,Heat,6,0.0492109438859
+Forest,1,91,A,Heat,4,0.0358931461683
+Forest,1,91,B,Heat,3,0.1401636137
+Forest,1,92,A,Heat,4,0.0711679345275
+Forest,1,92,B,Heat,4,0.00977296513054
+Forest,1,93,A,Heat,4,0.0297028211219
+Forest,1,93,B,Heat,3,0.0264934470061
+Forest,1,94,A,Heat,6,0.0634947465938
+Forest,1,94,B,Heat,5,0.00399978172144
+Forest,1,95,A,Heat,5,0.0793136491058
+Forest,1,95,B,Heat,5,0.0129943881073
+Forest,1,96,A,Heat,6,0.0454742487693
+Forest,1,96,B,Heat,8,0.0440444671706
+Forest,1,97,A,Injury or death,1,0.0332030125582
+Forest,1,97,B,Injury or death,1,0.000137878098343
+Forest,1,98,A,Injury or death,1,0.000332449796419
+Forest,1,98,B,Injury or death,1,-0.113555967569
+Forest,1,99,A,Injury or death,1,0.000626160968369
+Forest,1,99,B,Injury or death,1,0.168535595597
+Forest,1,100,A,Injury or death,1,0.0034359770865
+Forest,1,100,B,Injury or death,1,0.00563599363477
+Forest,1,101,A,Injury or death,1,0.0151770790783
+Forest,1,101,B,Injury or death,1,0.00690618568353
+Forest,1,102,A,Injury or death,1,0.00102110672033
+Forest,1,102,B,Injury or death,1,-0.0273016656461
+Forest,1,103,A,Injury or death,1,0.0702070592889
+Forest,1,103,B,Injury or death,1,-0.00661009873726
+Forest,1,104,A,Injury or death,1,0.00439868612912
+Forest,1,104,B,Injury or death,2,-0.000355503129391
+Forest,1,105,A,Injury or death,1,0.00447739211017
+Forest,1,105,B,Injury or death,1,-0.000547868161019
+Forest,1,106,A,Injury or death,1,0.00308859616649
+Forest,1,106,B,Injury or death,1,-0.000384377978216
+Forest,1,107,A,Injury or death,3,0.01763815711
+Forest,1,107,B,Injury or death,2,0.0991215794037
+Forest,1,108,A,Injury or death,1,0.0504668086142
+Forest,1,108,B,Injury or death,1,0.125079263579
+Forest,1,109,A,Injury or death,1,0.000152646573156
+Forest,1,109,B,Injury or death,1,0.0147654815004
+Forest,1,110,A,Injury or death,2,0.000152983128544
+Forest,1,110,B,Injury or death,2,-0.0198421809144
+Forest,1,111,A,Mother-kid reunion,1,-0.0193602394993
+Forest,1,111,B,Mother-kid reunion,1,-0.00130389835947
+Forest,1,112,A,Mother-kid reunion,1,-0.0207359233612
+Forest,1,112,B,Mother-kid reunion,1,-0.046393485765
+Forest,1,113,A,Mother-kid reunion,1,0.0254520007535
+Forest,1,113,B,Mother-kid reunion,1,-0.00624411902624
+Forest,1,114,A,Mother-kid reunion,1,-0.0407942110356
+Forest,1,114,B,Mother-kid reunion,1,0.00685822227498
+Forest,1,115,A,Mother-kid reunion,1,0.0535799234612
+Forest,1,115,B,Mother-kid reunion,1,0.0674933346222
+Forest,1,116,A,Mother-kid reunion,1,-0.0382109848978
+Forest,1,116,B,Mother-kid reunion,1,0.0278092569573
+Forest,1,117,A,Mother-kid reunion,1,0.0290506401784
+Forest,1,117,B,Mother-kid reunion,1,0.0110768771141
+Forest,1,118,A,Mother-kid reunion,1,0.0861166280396
+Forest,1,118,B,Mother-kid reunion,1,-0.01069209607
+Forest,1,119,A,Mother-kid reunion,1,0.140058709543
+Forest,1,119,B,Mother-kid reunion,2,0.0542654471924
+Forest,1,120,A,Mother-kid reunion,1,0.11273537801
+Forest,1,120,B,Mother-kid reunion,1,-0.00697333336508
+Forest,1,121,A,Mother-kid reunion,1,0.0880410484084
+Forest,1,121,B,Mother-kid reunion,1,0.352500180937
+Forest,1,122,A,Mother-kid reunion,2,0.022527162094
+Forest,1,122,B,Mother-kid reunion,1,0.0998325308057
+Forest,1,123,A,Mother-kid reunion,1,0.00525132192564
+Forest,1,123,B,Mother-kid reunion,1,-0.00840414670747
+Forest,1,124,A,Mother-kid reunion,3,0.0546559648035
+Forest,1,124,B,Mother-kid reunion,1,-0.047143334986
+Forest,1,125,A,Mother-kid reunion,2,0.0291777587073
+Forest,1,125,B,Mother-kid reunion,3,-0.0196457259224
+Forest,1,126,A,Mother-kid reunion,1,-0.00856156566217
+Forest,1,126,B,Mother-kid reunion,2,-0.0369563780733
+Forest,1,127,A,Mother-kid reunion,1,0.0234070821976
+Forest,1,127,B,Mother-kid reunion,1,0.00830192945258
+Forest,1,128,A,Mother-kid reunion,3,0.105673524582
+Forest,1,128,B,Mother-kid reunion,2,0.0977308511998
+Forest,1,129,A,Mother-kid reunion,2,0.207505548063
+Forest,1,129,B,Mother-kid reunion,2,-0.0379070960584
+Forest,1,130,A,Mother-kid reunion,3,0.0361299445927
+Forest,1,130,B,Mother-kid reunion,2,0.100716160413
+Forest,1,131,A,Mother-kid reunion,4,0.168388719768
+Forest,1,131,B,Mother-kid reunion,2,0.215175778221
+Forest,1,132,A,Mother-kid reunion,2,-0.0876802430022
+Forest,1,132,B,Mother-kid reunion,3,0.0540206313062
+Forest,1,133,A,Mother-kid reunion,4,0.117404430259
+Forest,1,133,B,Mother-kid reunion,3,0.0818385312029
+Forest,1,134,A,Mother-kid reunion,4,0.0486718634832
+Forest,1,134,B,Mother-kid reunion,4,0.0820791097507
+Forest,1,135,A,Mother-kid reunion,5,0.200280911086
+Forest,1,135,B,Mother-kid reunion,7,0.0768811964998
+Forest,1,136,A,Mother-kid separation,1,0.0287605303005
+Forest,1,136,B,Mother-kid separation,1,-0.000468209361451
+Forest,1,137,A,Mother-kid separation,1,0.0427782260475
+Forest,1,137,B,Mother-kid separation,1,0.0345842376835
+Forest,1,138,A,Mother-kid separation,1,-0.00540215888429
+Forest,1,138,B,Mother-kid separation,1,-0.0699522845023
+Forest,1,139,A,Mother-kid separation,1,0.174839441949
+Forest,1,139,B,Mother-kid separation,1,0.0445651974115
+Forest,1,140,A,Mother-kid separation,1,-0.025411571184
+Forest,1,140,B,Mother-kid separation,1,0.055797627518
+Forest,1,141,A,Mother-kid separation,1,-0.0143000101324
+Forest,1,141,B,Mother-kid separation,1,0.0708603741743
+Forest,1,142,A,Mother-kid separation,1,0.028982883774
+Forest,1,142,B,Mother-kid separation,1,0.135888127791
+Forest,1,143,A,Mother-kid separation,1,0.0971856260141
+Forest,1,143,B,Mother-kid separation,1,0.0585484722355
+Forest,1,144,A,Mother-kid separation,1,0.201270873518
+Forest,1,144,B,Mother-kid separation,2,0.149727486633
+Forest,1,145,A,Mother-kid separation,1,0.144224958245
+Forest,1,145,B,Mother-kid separation,1,0.399439726311
+Forest,1,146,A,Mother-kid separation,1,0.0711702310637
+Forest,1,146,B,Mother-kid separation,2,0.0081556428729
+Forest,1,147,A,Mother-kid separation,1,0.0915151783625
+Forest,1,147,B,Mother-kid separation,1,0.150825243228
+Forest,1,148,A,Mother-kid separation,1,0.166742837264
+Forest,1,148,B,Mother-kid separation,2,0.236699236436
+Forest,1,149,A,Mother-kid separation,2,0.15309805172
+Forest,1,149,B,Mother-kid separation,1,0.151950111184
+Forest,1,150,A,Mother-kid separation,2,-0.0347531278004
+Forest,1,150,B,Mother-kid separation,1,0.17493175698
+Forest,1,151,A,Mother-kid separation,3,0.148102444889
+Forest,1,151,B,Mother-kid separation,2,0.0854627638718
+Forest,1,152,A,Parturition,1,-0.00411851299522
+Forest,1,152,B,Parturition,1,0.0493147098554
+Forest,1,153,A,Parturition,1,0.0432388979704
+Forest,1,153,B,Parturition,1,0.0286647964543
+Forest,1,154,A,Parturition,1,0.00355710020438
+Forest,1,154,B,Parturition,1,-0.0330525001759
+Forest,1,155,A,Parturition,1,-0.0691770932513
+Forest,1,155,B,Parturition,1,-0.0147926863579
+Forest,1,156,A,Parturition,1,0.114272792834
+Forest,1,156,B,Parturition,1,0.276022834073
+Forest,1,157,A,Parturition,1,0.050787410327
+Forest,1,157,B,Parturition,1,0.091755562462
+Forest,1,158,A,Parturition,1,0.297767047201
+Forest,1,158,B,Parturition,1,-0.000303551111045
+Forest,1,159,A,Parturition,1,0.0241758457162
+Forest,1,159,B,Parturition,1,0.00133628802243
+Forest,1,160,A,Parturition,1,-0.0228741218538
+Forest,1,160,B,Parturition,1,0.0183070083684
+Forest,1,161,A,Parturition,1,-0.00132832593621
+Forest,1,161,B,Parturition,1,0.0431301087096
+Forest,1,162,A,Parturition,1,0.021441385686
+Forest,1,162,B,Parturition,1,-0.0150036224555
+Forest,1,163,A,Parturition,1,0.0383167234091
+Forest,1,163,B,Parturition,1,0.0474694725697
+Forest,1,164,A,Parturition,1,0.0814977100338
+Forest,1,164,B,Parturition,1,0.0758499518312
+Forest,1,165,A,Parturition,1,0.133186722544
+Forest,1,165,B,Parturition,1,0.00117231256261
+Forest,1,166,A,Parturition,1,0.278971083327
+Forest,1,166,B,Parturition,1,0.0131129581195
+Forest,1,167,A,Parturition,1,0.0248686508501
+Forest,1,167,B,Parturition,2,0.0516987162705
+Forest,1,168,A,Parturition,1,0.0252175162771
+Forest,1,168,B,Parturition,1,-0.0484293066167
+Forest,1,169,A,Parturition,1,-0.00668380060453
+Forest,1,169,B,Parturition,1,0.15464127603
+Forest,1,170,A,Parturition,2,0.0503254570822
+Forest,1,170,B,Parturition,1,0.0713470733605
+Forest,1,171,A,Parturition,2,-0.0437700090405
+Forest,1,171,B,Parturition,1,0.342663925078
+Forest,1,172,A,Parturition,1,0.0559189969062
+Forest,1,172,B,Parturition,1,0.183464355872
+Forest,1,173,A,Parturition,1,0.0660240998942
+Forest,1,173,B,Parturition,1,0.0488982860156
+Forest,1,174,A,Parturition,1,0.135255111649
+Forest,1,174,B,Parturition,1,0.212008409167
+Forest,1,175,A,Parturition,1,-0.0287973635791
+Forest,1,175,B,Parturition,2,0.070428060276
+Forest,1,176,A,Parturition,1,0.0927812945064
+Forest,1,176,B,Parturition,1,0.391090249774
+Forest,1,177,A,Parturition,2,0.0462526747249
+Forest,1,177,B,Parturition,1,0.161392519644
+Forest,1,178,A,Parturition,1,0.0659780247087
+Forest,1,178,B,Parturition,1,0.0582103750435
+Forest,1,179,A,Parturition,1,0.0497796549466
+Forest,1,179,B,Parturition,2,0.472366738358
+Forest,1,180,A,Parturition,2,0.0949109375005
+Forest,1,180,B,Parturition,2,0.0611519363274
+Forest,1,181,A,Parturition,2,-0.000664228477866
+Forest,1,181,B,Parturition,2,0.229339654303
+Forest,1,182,A,Parturition,2,0.0323452257638
+Forest,1,182,B,Parturition,1,0.0679478196064
+Forest,1,183,A,Parturition,3,0.128272697044
+Forest,1,183,B,Parturition,2,0.442448549395
+Forest,1,184,A,Parturition,4,0.0357118818466
+Forest,1,184,B,Parturition,2,0.191884171998
+Forest,1,185,A,Parturition,4,0.0430151651999
+Forest,1,185,B,Parturition,2,-0.0014751716366
+Forest,1,186,A,Presence of unknown visitors,1,0.019090659909
+Forest,1,186,B,Presence of unknown visitors,1,0.00333897196989
+Forest,1,187,A,Presence of unknown visitors,1,-0.00544980017593
+Forest,1,187,B,Presence of unknown visitors,1,0.0265599745852
+Forest,1,188,A,Presence of unknown visitors,1,0.0840567642919
+Forest,1,188,B,Presence of unknown visitors,1,-0.0270833791967
+Forest,1,189,A,Presence of unknown visitors,1,0.285441346051
+Forest,1,189,B,Presence of unknown visitors,6,0.0895962628484
+Forest,1,190,A,Presence of unknown visitors,1,-0.0171493170916
+Forest,1,190,B,Presence of unknown visitors,1,0.00511776908317
+Forest,1,191,A,Presence of unknown visitors,1,-5.5018600558e-05
+Forest,1,191,B,Presence of unknown visitors,1,0.031690269611
+Forest,1,192,A,Presence of unknown visitors,1,-0.0195124052112
+Forest,1,192,B,Presence of unknown visitors,1,-0.00549589412333
+Forest,1,193,A,Presence of unknown visitors,1,-0.0790229836064
+Forest,1,193,B,Presence of unknown visitors,1,0.0581786360299
+Forest,1,194,A,Presence of unknown visitors,1,0.139699543076
+Forest,1,194,B,Presence of unknown visitors,2,0.0288328478203
+Forest,1,195,A,Presence of unknown visitors,1,0.00681549101764
+Forest,1,195,B,Presence of unknown visitors,1,0.0103634014328
+Forest,1,196,A,Presence of unknown visitors,2,0.00822568083829
+Forest,1,196,B,Presence of unknown visitors,1,0.0126605356277
+Forest,1,197,A,Presence of unknown visitors,1,-0.0916803203976
+Forest,1,197,B,Presence of unknown visitors,1,0.0851801666478
+Forest,1,198,A,Presence of unknown visitors,2,0.123794401765
+Forest,1,198,B,Presence of unknown visitors,1,-0.00522566150009
+Forest,1,199,A,Presence of unknown visitors,1,0.101976142239
+Forest,1,199,B,Presence of unknown visitors,1,0.248138445983
+Forest,1,200,A,Presence of unknown visitors,1,0.0983454317513
+Forest,1,200,B,Presence of unknown visitors,1,0.161605370039
+Forest,1,201,A,Presence of unknown visitors,2,0.118857697252
+Forest,1,201,B,Presence of unknown visitors,2,0.104631840991
+Forest,1,202,A,Presence of unknown visitors,2,0.00560814203337
+Forest,1,202,B,Presence of unknown visitors,1,0.120662770121
+Forest,1,203,A,Presence of unknown visitors,2,0.161836711413
+Forest,1,203,B,Presence of unknown visitors,2,0.157769784097
+Forest,1,204,A,Presence of unknown visitors,2,0.0400043439851
+Forest,1,204,B,Presence of unknown visitors,3,0.0400621419008
+Forest,1,205,A,Presence of unknown visitors,2,0.0043346661292
+Forest,1,205,B,Presence of unknown visitors,3,0.0151676027432
+Forest,1,206,A,Presence of unknown visitors,3,0.119615193771
+Forest,1,206,B,Presence of unknown visitors,3,-0.0237577678586
+Forest,1,207,A,Presence of unknown visitors,5,0.186948993288
+Forest,1,207,B,Presence of unknown visitors,6,0.183983939278
+Forest,1,208,A,Presence of unknown visitors,13,0.194842536609
+Forest,1,208,B,Presence of unknown visitors,9,0.24151761383
+Forest,1,209,A,Social isolation,1,-0.0596185668814
+Forest,1,209,B,Social isolation,1,-0.00957240508659
+Forest,1,210,A,Social isolation,1,0.0691501304963
+Forest,1,210,B,Social isolation,1,-0.0495337776419
+Forest,1,211,A,Social isolation,1,0.0440614881896
+Forest,1,211,B,Social isolation,1,0.106022180423
+Forest,1,212,A,Social isolation,1,0.239312084045
+Forest,1,212,B,Social isolation,1,-0.031028744112
+Forest,1,213,A,Social isolation,1,0.429296257553
+Forest,1,213,B,Social isolation,2,-0.05910965266
+Forest,1,214,A,Social isolation,1,0.281249875669
+Forest,1,214,B,Social isolation,2,0.260794444687
+Forest,1,215,A,Social isolation,4,0.311236187478
+Forest,1,215,B,Social isolation,2,0.503245155122
+Logistic,2,0,A,Feed distribution,1,0.0321025195183
+Logistic,2,0,B,Feed distribution,2,-0.016646701251
+Logistic,2,1,A,Feed distribution,1,-0.0189004712332
+Logistic,2,1,B,Feed distribution,1,-0.0516703117059
+Logistic,2,2,A,Feed distribution,1,0.0148728862087
+Logistic,2,2,B,Feed distribution,1,-0.0165390769423
+Logistic,2,3,A,Feed distribution,1,-0.0120883978144
+Logistic,2,3,B,Feed distribution,1,-0.0268135793418
+Logistic,2,4,A,Feed distribution,1,-0.0143589044463
+Logistic,2,4,B,Feed distribution,1,-0.0113983997112
+Logistic,2,5,A,Feed distribution,1,0.0222507270823
+Logistic,2,5,B,Feed distribution,1,0.00981741558401
+Logistic,2,6,A,Feed distribution,1,-0.00353142971826
+Logistic,2,6,B,Feed distribution,1,-0.0170947236482
+Logistic,2,7,A,Feed distribution,1,0.00632464038629
+Logistic,2,7,B,Feed distribution,1,0.00442811563597
+Logistic,2,8,A,Feed distribution,1,0.0708609691003
+Logistic,2,8,B,Feed distribution,1,0.00784919152925
+Logistic,2,9,A,Feed distribution,2,0.000776977487405
+Logistic,2,9,B,Feed distribution,1,0.0283568646616
+Logistic,2,10,A,Feed distribution,1,0.0098232099469
+Logistic,2,10,B,Feed distribution,1,0.0462363741528
+Logistic,2,11,A,Feed distribution,1,0.0109483459082
+Logistic,2,11,B,Feed distribution,1,0.00714944327271
+Logistic,2,12,A,Feed distribution,1,-0.00365983400012
+Logistic,2,12,B,Feed distribution,1,0.0496304974585
+Logistic,2,13,A,Feed distribution,1,-0.00914703917063
+Logistic,2,13,B,Feed distribution,1,0.0120465415995
+Logistic,2,14,A,Feed distribution,1,-0.0244558440586
+Logistic,2,14,B,Feed distribution,1,0.0449493434715
+Logistic,2,15,A,Feed distribution,1,0.105077591828
+Logistic,2,15,B,Feed distribution,1,-0.0241776255488
+Logistic,2,16,A,Feed distribution,1,0.0295878945945
+Logistic,2,16,B,Feed distribution,1,0.0106056022575
+Logistic,2,17,A,Feed distribution,1,0.0238650419849
+Logistic,2,17,B,Feed distribution,1,-0.0253491274824
+Logistic,2,18,A,Feed distribution,1,0.000881121159362
+Logistic,2,18,B,Feed distribution,2,0.0143900542929
+Logistic,2,19,A,Feed distribution,1,-0.00344369644294
+Logistic,2,19,B,Feed distribution,1,0.0127609630856
+Logistic,2,20,A,Feed distribution,1,0.0272587044849
+Logistic,2,20,B,Feed distribution,2,0.015440729276
+Logistic,2,21,A,Feed distribution,2,0.00212493973405
+Logistic,2,21,B,Feed distribution,1,0.0178932772473
+Logistic,2,22,A,Feed distribution,1,-0.0121949125717
+Logistic,2,22,B,Feed distribution,1,0.0119790359883
+Logistic,2,23,A,Feed distribution,1,0.0167646735953
+Logistic,2,23,B,Feed distribution,2,0.0116146534446
+Logistic,2,24,A,Feed distribution,1,-0.00882969637891
+Logistic,2,24,B,Feed distribution,1,0.0516229073138
+Logistic,2,25,A,Feed distribution,2,0.0414972219484
+Logistic,2,25,B,Feed distribution,3,0.00298665873416
+Logistic,2,26,A,Feed distribution,1,0.0294935304002
+Logistic,2,26,B,Feed distribution,1,0.0301862387269
+Logistic,2,27,A,Feed distribution,1,0.0234920068546
+Logistic,2,27,B,Feed distribution,1,0.0608587774063
+Logistic,2,28,A,Feed distribution,1,0.0967448190616
+Logistic,2,28,B,Feed distribution,2,-0.00935032900944
+Logistic,2,29,A,Feed distribution,2,0.0531137747883
+Logistic,2,29,B,Feed distribution,2,0.0140581801482
+Logistic,2,30,A,Feed distribution,1,0.0347919857089
+Logistic,2,30,B,Feed distribution,1,0.0490411944322
+Logistic,2,31,A,Feed distribution,2,0.0305343573771
+Logistic,2,31,B,Feed distribution,1,0.0882496351573
+Logistic,2,32,A,Feed distribution,2,0.104318237853
+Logistic,2,32,B,Feed distribution,3,0.0323051250726
+Logistic,2,33,A,Feed distribution,2,0.0563196813651
+Logistic,2,33,B,Feed distribution,1,-0.00630522955133
+Logistic,2,34,A,Feed distribution,3,0.0614919485924
+Logistic,2,34,B,Feed distribution,2,0.0623973631236
+Logistic,2,35,A,Feed distribution,2,0.0347011257899
+Logistic,2,35,B,Feed distribution,2,0.0141903990147
+Logistic,2,36,A,Feed distribution,2,0.0103514225587
+Logistic,2,36,B,Feed distribution,2,0.0275280220954
+Logistic,2,37,A,Feed distribution,3,0.146679458809
+Logistic,2,37,B,Feed distribution,3,-0.00346089777717
+Logistic,2,38,A,Feed distribution,3,0.021575010238
+Logistic,2,38,B,Feed distribution,3,0.0207440955175
+Logistic,2,39,A,Feed distribution,5,0.0592205863578
+Logistic,2,39,B,Feed distribution,4,0.0146879343547
+Logistic,2,40,A,Feed distribution,4,0.174317827227
+Logistic,2,40,B,Feed distribution,5,0.0609191334548
+Logistic,2,41,A,Feed distribution,8,0.0399436523338
+Logistic,2,41,B,Feed distribution,3,0.0200329548953
+Logistic,2,42,A,Feed distribution,4,0.111110763058
+Logistic,2,42,B,Feed distribution,4,0.0328661989504
+Logistic,2,43,A,Heat,1,-0.0092352650126
+Logistic,2,43,B,Heat,1,-0.00939657153966
+Logistic,2,44,A,Heat,1,0.021069430593
+Logistic,2,44,B,Heat,1,0.0945314272032
+Logistic,2,45,A,Heat,1,0.0116500176885
+Logistic,2,45,B,Heat,1,0.0163742945942
+Logistic,2,46,A,Heat,1,0.00989188468032
+Logistic,2,46,B,Heat,1,-0.0178573624791
+Logistic,2,47,A,Heat,1,0.00404771483782
+Logistic,2,47,B,Heat,1,-0.00794010520524
+Logistic,2,48,A,Heat,1,-0.0309627696441
+Logistic,2,48,B,Heat,1,-0.00639317683283
+Logistic,2,49,A,Heat,1,0.0155512860416
+Logistic,2,49,B,Heat,1,0.00858915796203
+Logistic,2,50,A,Heat,1,0.00924049311993
+Logistic,2,50,B,Heat,1,-0.00883784758831
+Logistic,2,51,A,Heat,1,0.0314969069481
+Logistic,2,51,B,Heat,3,-0.010970655859
+Logistic,2,52,A,Heat,1,0.0342328234579
+Logistic,2,52,B,Heat,1,0.0239016147863
+Logistic,2,53,A,Heat,1,0.027818675976
+Logistic,2,53,B,Heat,1,0.0134439228738
+Logistic,2,54,A,Heat,1,0.033284299231
+Logistic,2,54,B,Heat,1,0.0278046136483
+Logistic,2,55,A,Heat,1,-0.0106657454598
+Logistic,2,55,B,Heat,1,0.0532294297644
+Logistic,2,56,A,Heat,1,-0.0131384178802
+Logistic,2,56,B,Heat,1,-0.035632537059
+Logistic,2,57,A,Heat,2,0.0624954356549
+Logistic,2,57,B,Heat,1,-0.00528597724649
+Logistic,2,58,A,Heat,1,0.0225286593448
+Logistic,2,58,B,Heat,1,0.00636540049784
+Logistic,2,59,A,Heat,1,-0.0102729152446
+Logistic,2,59,B,Heat,1,0.0148245079027
+Logistic,2,60,A,Heat,1,-0.035093576976
+Logistic,2,60,B,Heat,1,0.0130224779436
+Logistic,2,61,A,Heat,1,0.00260860830965
+Logistic,2,61,B,Heat,1,0.0316977619666
+Logistic,2,62,A,Heat,5,0.0143850488309
+Logistic,2,62,B,Heat,1,0.023045617074
+Logistic,2,63,A,Heat,1,0.00106454137025
+Logistic,2,63,B,Heat,2,-0.0274599214355
+Logistic,2,64,A,Heat,1,-0.0357504422244
+Logistic,2,64,B,Heat,1,0.0377063246292
+Logistic,2,65,A,Heat,2,0.0245212980825
+Logistic,2,65,B,Heat,1,0.0626995466559
+Logistic,2,66,A,Heat,1,0.024264886674
+Logistic,2,66,B,Heat,1,-0.019338687678
+Logistic,2,67,A,Heat,1,0.00536113071499
+Logistic,2,67,B,Heat,2,0.0295328556677
+Logistic,2,68,A,Heat,2,-0.00612489767819
+Logistic,2,68,B,Heat,1,0.0290086663062
+Logistic,2,69,A,Heat,2,0.0239727525814
+Logistic,2,69,B,Heat,1,-0.00359578615093
+Logistic,2,70,A,Heat,1,0.00498119720396
+Logistic,2,70,B,Heat,2,0.0149625427208
+Logistic,2,71,A,Heat,2,0.0239349780904
+Logistic,2,71,B,Heat,3,0.0697121374398
+Logistic,2,72,A,Heat,1,-0.0241193701423
+Logistic,2,72,B,Heat,3,0.0254073993235
+Logistic,2,73,A,Heat,2,0.0388274378263
+Logistic,2,73,B,Heat,1,-0.0642431612378
+Logistic,2,74,A,Heat,1,0.0104811210532
+Logistic,2,74,B,Heat,2,0.072190848791
+Logistic,2,75,A,Heat,2,0.0303900998396
+Logistic,2,75,B,Heat,2,-0.0275299832553
+Logistic,2,76,A,Heat,2,0.0299442843732
+Logistic,2,76,B,Heat,2,0.0500787800775
+Logistic,2,77,A,Heat,2,0.0113608313166
+Logistic,2,77,B,Heat,4,0.0389674994344
+Logistic,2,78,A,Heat,2,0.00658147149435
+Logistic,2,78,B,Heat,2,0.0631339406209
+Logistic,2,79,A,Heat,1,0.0134047217818
+Logistic,2,79,B,Heat,1,0.0211864652168
+Logistic,2,80,A,Heat,3,0.0257091179324
+Logistic,2,80,B,Heat,2,0.0239173018167
+Logistic,2,81,A,Heat,2,0.00979352352033
+Logistic,2,81,B,Heat,3,0.00383489263027
+Logistic,2,82,A,Heat,2,0.0275067635404
+Logistic,2,82,B,Heat,3,0.04119750136
+Logistic,2,83,A,Heat,3,0.0184051966561
+Logistic,2,83,B,Heat,3,-0.00260360330638
+Logistic,2,84,A,Heat,3,0.0655748715846
+Logistic,2,84,B,Heat,2,0.00288563945539
+Logistic,2,85,A,Heat,3,0.0650679342109
+Logistic,2,85,B,Heat,3,-0.0357319113215
+Logistic,2,86,A,Heat,4,0.0387025328358
+Logistic,2,86,B,Heat,3,0.014939778237
+Logistic,2,87,A,Heat,4,0.00449542135742
+Logistic,2,87,B,Heat,3,0.0642229153594
+Logistic,2,88,A,Heat,4,0.0400243631785
+Logistic,2,88,B,Heat,3,0.0238397904695
+Logistic,2,89,A,Heat,3,0.0376183367079
+Logistic,2,89,B,Heat,3,0.00657139668248
+Logistic,2,90,A,Heat,5,0.025100945455
+Logistic,2,90,B,Heat,6,0.0955018425802
+Logistic,2,91,A,Heat,4,0.015045514656
+Logistic,2,91,B,Heat,3,0.0822926726932
+Logistic,2,92,A,Heat,4,0.0336371411954
+Logistic,2,92,B,Heat,4,0.0433390777883
+Logistic,2,93,A,Heat,4,-0.0404171939238
+Logistic,2,93,B,Heat,3,0.0535405646514
+Logistic,2,94,A,Heat,6,0.058207670762
+Logistic,2,94,B,Heat,5,0.0277457244696
+Logistic,2,95,A,Heat,5,0.0293270536742
+Logistic,2,95,B,Heat,5,-0.0451399348357
+Logistic,2,96,A,Heat,6,0.0372585972761
+Logistic,2,96,B,Heat,8,-0.0218404504801
+Logistic,2,97,A,Injury or death,1,0.00126481013737
+Logistic,2,97,B,Injury or death,1,0.000192496014801
+Logistic,2,98,A,Injury or death,1,-0.00023024750869
+Logistic,2,98,B,Injury or death,1,0.00569997600369
+Logistic,2,99,A,Injury or death,1,0.000107930282679
+Logistic,2,99,B,Injury or death,1,0.00250561293131
+Logistic,2,100,A,Injury or death,1,-0.0102438699855
+Logistic,2,100,B,Injury or death,1,-0.000424455898647
+Logistic,2,101,A,Injury or death,1,0.00250901974545
+Logistic,2,101,B,Injury or death,1,-0.000189750165988
+Logistic,2,102,A,Injury or death,1,0.0040901727224
+Logistic,2,102,B,Injury or death,1,-0.00153452815628
+Logistic,2,103,A,Injury or death,1,0.00511047173199
+Logistic,2,103,B,Injury or death,1,0.00222554094926
+Logistic,2,104,A,Injury or death,1,0.00193512285598
+Logistic,2,104,B,Injury or death,2,-0.000863751639414
+Logistic,2,105,A,Injury or death,1,0.00729919033976
+Logistic,2,105,B,Injury or death,1,-0.010131281412
+Logistic,2,106,A,Injury or death,1,0.10682403997
+Logistic,2,106,B,Injury or death,1,-0.0003980263974
+Logistic,2,107,A,Injury or death,3,-0.000192309506798
+Logistic,2,107,B,Injury or death,2,0.124102439686
+Logistic,2,108,A,Injury or death,1,0.00299239762902
+Logistic,2,108,B,Injury or death,1,0.00031793199025
+Logistic,2,109,A,Injury or death,1,0.000298917344346
+Logistic,2,109,B,Injury or death,1,1.16374498764e-06
+Logistic,2,110,A,Injury or death,2,-2.77652265127e-06
+Logistic,2,110,B,Injury or death,2,0.0028569865163
+Logistic,2,111,A,Mother-kid reunion,1,-0.00752749956801
+Logistic,2,111,B,Mother-kid reunion,1,0.0233404503348
+Logistic,2,112,A,Mother-kid reunion,1,-0.0225411500577
+Logistic,2,112,B,Mother-kid reunion,1,0.0395756830959
+Logistic,2,113,A,Mother-kid reunion,1,0.0189482862396
+Logistic,2,113,B,Mother-kid reunion,1,0.0086845440357
+Logistic,2,114,A,Mother-kid reunion,1,-0.00803615751727
+Logistic,2,114,B,Mother-kid reunion,1,-0.0103134928877
+Logistic,2,115,A,Mother-kid reunion,1,0.0484224936948
+Logistic,2,115,B,Mother-kid reunion,1,-0.0285290476173
+Logistic,2,116,A,Mother-kid reunion,1,-0.000567364111191
+Logistic,2,116,B,Mother-kid reunion,1,-0.000863456243443
+Logistic,2,117,A,Mother-kid reunion,1,0.0136620124015
+Logistic,2,117,B,Mother-kid reunion,1,0.00490766254081
+Logistic,2,118,A,Mother-kid reunion,1,-0.0142823900537
+Logistic,2,118,B,Mother-kid reunion,1,0.0168132301183
+Logistic,2,119,A,Mother-kid reunion,1,0.0299858873273
+Logistic,2,119,B,Mother-kid reunion,2,0.0111709220592
+Logistic,2,120,A,Mother-kid reunion,1,0.0285433926465
+Logistic,2,120,B,Mother-kid reunion,1,0.0023747166584
+Logistic,2,121,A,Mother-kid reunion,1,0.0162624085438
+Logistic,2,121,B,Mother-kid reunion,1,0.00674846785511
+Logistic,2,122,A,Mother-kid reunion,2,0.0199927382098
+Logistic,2,122,B,Mother-kid reunion,1,0.0612743298229
+Logistic,2,123,A,Mother-kid reunion,1,0.0123277101285
+Logistic,2,123,B,Mother-kid reunion,1,0.0114850593461
+Logistic,2,124,A,Mother-kid reunion,3,-0.00436765150479
+Logistic,2,124,B,Mother-kid reunion,1,-0.00734268320007
+Logistic,2,125,A,Mother-kid reunion,2,0.00477588186894
+Logistic,2,125,B,Mother-kid reunion,3,-0.0384131562731
+Logistic,2,126,A,Mother-kid reunion,1,0.00596131876427
+Logistic,2,126,B,Mother-kid reunion,2,0.00149048719857
+Logistic,2,127,A,Mother-kid reunion,1,0.0399893932686
+Logistic,2,127,B,Mother-kid reunion,1,0.0165135166928
+Logistic,2,128,A,Mother-kid reunion,3,0.0261848419782
+Logistic,2,128,B,Mother-kid reunion,2,0.0502246708787
+Logistic,2,129,A,Mother-kid reunion,2,0.0356966038248
+Logistic,2,129,B,Mother-kid reunion,2,0.00654896758226
+Logistic,2,130,A,Mother-kid reunion,3,0.031692121365
+Logistic,2,130,B,Mother-kid reunion,2,0.0561072082508
+Logistic,2,131,A,Mother-kid reunion,4,0.0406726789536
+Logistic,2,131,B,Mother-kid reunion,2,0.0364034359945
+Logistic,2,132,A,Mother-kid reunion,2,-0.00442714352695
+Logistic,2,132,B,Mother-kid reunion,3,0.00363241829072
+Logistic,2,133,A,Mother-kid reunion,4,0.0161842875087
+Logistic,2,133,B,Mother-kid reunion,3,0.018989993046
+Logistic,2,134,A,Mother-kid reunion,4,0.0456310480301
+Logistic,2,134,B,Mother-kid reunion,4,-0.00423174384317
+Logistic,2,135,A,Mother-kid reunion,5,0.037003860152
+Logistic,2,135,B,Mother-kid reunion,7,0.00651222342102
+Logistic,2,136,A,Mother-kid separation,1,-0.0344454173259
+Logistic,2,136,B,Mother-kid separation,1,-0.0011576811219
+Logistic,2,137,A,Mother-kid separation,1,-0.0510702547998
+Logistic,2,137,B,Mother-kid separation,1,0.112931934701
+Logistic,2,138,A,Mother-kid separation,1,-0.0140964116467
+Logistic,2,138,B,Mother-kid separation,1,0.0642541466759
+Logistic,2,139,A,Mother-kid separation,1,0.0272753945495
+Logistic,2,139,B,Mother-kid separation,1,0.0205073492516
+Logistic,2,140,A,Mother-kid separation,1,0.0425762322158
+Logistic,2,140,B,Mother-kid separation,1,0.00673961483609
+Logistic,2,141,A,Mother-kid separation,1,0.114767060036
+Logistic,2,141,B,Mother-kid separation,1,0.0140547602904
+Logistic,2,142,A,Mother-kid separation,1,0.0471075483692
+Logistic,2,142,B,Mother-kid separation,1,0.0571513736009
+Logistic,2,143,A,Mother-kid separation,1,0.00472019064824
+Logistic,2,143,B,Mother-kid separation,1,0.069784994543
+Logistic,2,144,A,Mother-kid separation,1,0.304837173456
+Logistic,2,144,B,Mother-kid separation,2,0.0418440765814
+Logistic,2,145,A,Mother-kid separation,1,0.0542865776908
+Logistic,2,145,B,Mother-kid separation,1,0.0801841142477
+Logistic,2,146,A,Mother-kid separation,1,0.00462267497032
+Logistic,2,146,B,Mother-kid separation,2,0.107879330147
+Logistic,2,147,A,Mother-kid separation,1,0.0474727997644
+Logistic,2,147,B,Mother-kid separation,1,0.0963256357322
+Logistic,2,148,A,Mother-kid separation,1,0.115228553595
+Logistic,2,148,B,Mother-kid separation,2,0.101902786536
+Logistic,2,149,A,Mother-kid separation,2,0.099780765342
+Logistic,2,149,B,Mother-kid separation,1,0.126916450566
+Logistic,2,150,A,Mother-kid separation,2,0.0927834199801
+Logistic,2,150,B,Mother-kid separation,1,0.0501440899028
+Logistic,2,151,A,Mother-kid separation,3,0.0794088972306
+Logistic,2,151,B,Mother-kid separation,2,0.170228369349
+Logistic,2,152,A,Parturition,1,0.0374416653886
+Logistic,2,152,B,Parturition,1,0.0201046099103
+Logistic,2,153,A,Parturition,1,0.0346399638901
+Logistic,2,153,B,Parturition,1,-0.00875848880455
+Logistic,2,154,A,Parturition,1,0.00890131710291
+Logistic,2,154,B,Parturition,1,0.0588520795426
+Logistic,2,155,A,Parturition,1,-0.0137725677621
+Logistic,2,155,B,Parturition,1,0.0225940025956
+Logistic,2,156,A,Parturition,1,0.0343790112085
+Logistic,2,156,B,Parturition,1,-0.00288399481217
+Logistic,2,157,A,Parturition,1,0.0189017723172
+Logistic,2,157,B,Parturition,1,-0.00461288015341
+Logistic,2,158,A,Parturition,1,0.00875068628239
+Logistic,2,158,B,Parturition,1,-0.00605745062146
+Logistic,2,159,A,Parturition,1,-0.0274602643676
+Logistic,2,159,B,Parturition,1,-0.000106930463903
+Logistic,2,160,A,Parturition,1,-0.00937258346978
+Logistic,2,160,B,Parturition,1,0.0248473214664
+Logistic,2,161,A,Parturition,1,-0.044226805522
+Logistic,2,161,B,Parturition,1,-0.0126791873063
+Logistic,2,162,A,Parturition,1,-0.0556006500891
+Logistic,2,162,B,Parturition,1,0.0261550235574
+Logistic,2,163,A,Parturition,1,0.0221247998257
+Logistic,2,163,B,Parturition,1,0.0917722147432
+Logistic,2,164,A,Parturition,1,-0.00911941810507
+Logistic,2,164,B,Parturition,1,0.0455052036079
+Logistic,2,165,A,Parturition,1,-0.0146972089932
+Logistic,2,165,B,Parturition,1,0.0130418756826
+Logistic,2,166,A,Parturition,1,0.104315092264
+Logistic,2,166,B,Parturition,1,0.188506647096
+Logistic,2,167,A,Parturition,1,0.0306532982517
+Logistic,2,167,B,Parturition,2,-0.00575296001232
+Logistic,2,168,A,Parturition,1,-0.0324718182084
+Logistic,2,168,B,Parturition,1,-0.027841830533
+Logistic,2,169,A,Parturition,1,-0.0128466852962
+Logistic,2,169,B,Parturition,1,0.027237340769
+Logistic,2,170,A,Parturition,2,0.0502396297894
+Logistic,2,170,B,Parturition,1,0.0906527885914
+Logistic,2,171,A,Parturition,2,-0.00359191616896
+Logistic,2,171,B,Parturition,1,0.0548027424579
+Logistic,2,172,A,Parturition,1,0.350766116287
+Logistic,2,172,B,Parturition,1,0.0623738411973
+Logistic,2,173,A,Parturition,1,0.0217016370386
+Logistic,2,173,B,Parturition,1,-0.0839988028308
+Logistic,2,174,A,Parturition,1,0.0460688931184
+Logistic,2,174,B,Parturition,1,0.0186388595836
+Logistic,2,175,A,Parturition,1,0.189748562507
+Logistic,2,175,B,Parturition,2,0.0312488506677
+Logistic,2,176,A,Parturition,1,0.0691474381031
+Logistic,2,176,B,Parturition,1,0.12273743565
+Logistic,2,177,A,Parturition,2,0.0182621733278
+Logistic,2,177,B,Parturition,1,0.0799284366308
+Logistic,2,178,A,Parturition,1,-0.000600369244683
+Logistic,2,178,B,Parturition,1,0.0207460200555
+Logistic,2,179,A,Parturition,1,0.0760677554488
+Logistic,2,179,B,Parturition,2,0.0475867552398
+Logistic,2,180,A,Parturition,2,0.192466353859
+Logistic,2,180,B,Parturition,2,0.13966055631
+Logistic,2,181,A,Parturition,2,0.0076983963607
+Logistic,2,181,B,Parturition,2,0.124428084835
+Logistic,2,182,A,Parturition,2,0.100638550821
+Logistic,2,182,B,Parturition,1,-0.187020220031
+Logistic,2,183,A,Parturition,3,0.255146483363
+Logistic,2,183,B,Parturition,2,0.213594032402
+Logistic,2,184,A,Parturition,4,0.0582979832086
+Logistic,2,184,B,Parturition,2,0.26205412046
+Logistic,2,185,A,Parturition,4,0.115866811191
+Logistic,2,185,B,Parturition,2,-0.0237025073106
+Logistic,2,186,A,Presence of unknown visitors,1,0.00715834299856
+Logistic,2,186,B,Presence of unknown visitors,1,-0.0835235486441
+Logistic,2,187,A,Presence of unknown visitors,1,-0.00378702073377
+Logistic,2,187,B,Presence of unknown visitors,1,0.00661459984943
+Logistic,2,188,A,Presence of unknown visitors,1,0.0322125864739
+Logistic,2,188,B,Presence of unknown visitors,1,0.00577698218514
+Logistic,2,189,A,Presence of unknown visitors,1,0.000574990806595
+Logistic,2,189,B,Presence of unknown visitors,6,0.0100177712984
+Logistic,2,190,A,Presence of unknown visitors,1,0.0319662445324
+Logistic,2,190,B,Presence of unknown visitors,1,0.0195016697107
+Logistic,2,191,A,Presence of unknown visitors,1,0.181683847212
+Logistic,2,191,B,Presence of unknown visitors,1,0.00203089422622
+Logistic,2,192,A,Presence of unknown visitors,1,0.0551449196023
+Logistic,2,192,B,Presence of unknown visitors,1,0.0190044711626
+Logistic,2,193,A,Presence of unknown visitors,1,-0.027666262397
+Logistic,2,193,B,Presence of unknown visitors,1,0.0999757864192
+Logistic,2,194,A,Presence of unknown visitors,1,0.064338065096
+Logistic,2,194,B,Presence of unknown visitors,2,0.0117238989756
+Logistic,2,195,A,Presence of unknown visitors,1,0.0100620956193
+Logistic,2,195,B,Presence of unknown visitors,1,-0.0252512612679
+Logistic,2,196,A,Presence of unknown visitors,2,0.0114994951462
+Logistic,2,196,B,Presence of unknown visitors,1,0.111139081882
+Logistic,2,197,A,Presence of unknown visitors,1,-0.031099947289
+Logistic,2,197,B,Presence of unknown visitors,1,0.0306818830946
+Logistic,2,198,A,Presence of unknown visitors,2,0.0584220097379
+Logistic,2,198,B,Presence of unknown visitors,1,-0.00627409229754
+Logistic,2,199,A,Presence of unknown visitors,1,0.057029461422
+Logistic,2,199,B,Presence of unknown visitors,1,0.0470123476715
+Logistic,2,200,A,Presence of unknown visitors,1,0.000220235225442
+Logistic,2,200,B,Presence of unknown visitors,1,0.0649472254176
+Logistic,2,201,A,Presence of unknown visitors,2,0.0396956254414
+Logistic,2,201,B,Presence of unknown visitors,2,0.178382650685
+Logistic,2,202,A,Presence of unknown visitors,2,0.0346992034228
+Logistic,2,202,B,Presence of unknown visitors,1,0.0157302719488
+Logistic,2,203,A,Presence of unknown visitors,2,0.0979106943167
+Logistic,2,203,B,Presence of unknown visitors,2,0.130367539389
+Logistic,2,204,A,Presence of unknown visitors,2,0.0363207612961
+Logistic,2,204,B,Presence of unknown visitors,3,0.00141556485874
+Logistic,2,205,A,Presence of unknown visitors,2,0.107583345604
+Logistic,2,205,B,Presence of unknown visitors,3,0.129457939642
+Logistic,2,206,A,Presence of unknown visitors,3,0.135105680174
+Logistic,2,206,B,Presence of unknown visitors,3,0.0593267837445
+Logistic,2,207,A,Presence of unknown visitors,5,0.140496534864
+Logistic,2,207,B,Presence of unknown visitors,6,-0.0547418519275
+Logistic,2,208,A,Presence of unknown visitors,13,0.106944510959
+Logistic,2,208,B,Presence of unknown visitors,9,0.124210334289
+Logistic,2,209,A,Social isolation,1,-0.027375981099
+Logistic,2,209,B,Social isolation,1,0.0653011112437
+Logistic,2,210,A,Social isolation,1,-0.0141164924241
+Logistic,2,210,B,Social isolation,1,-0.0151794667687
+Logistic,2,211,A,Social isolation,1,0.01368204638
+Logistic,2,211,B,Social isolation,1,0.00824423673037
+Logistic,2,212,A,Social isolation,1,0.0547134266435
+Logistic,2,212,B,Social isolation,1,0.0501053893035
+Logistic,2,213,A,Social isolation,1,0.187725069374
+Logistic,2,213,B,Social isolation,2,-0.0158035819483
+Logistic,2,214,A,Social isolation,1,0.0138868088631
+Logistic,2,214,B,Social isolation,2,0.24784214469
+Logistic,2,215,A,Social isolation,4,0.467045164513
+Logistic,2,215,B,Social isolation,2,0.669634943524
+Forest,2,0,A,Feed distribution,1,0.0418362674892
+Forest,2,0,B,Feed distribution,2,-0.0337424001969
+Forest,2,1,A,Feed distribution,1,-0.000497072642795
+Forest,2,1,B,Feed distribution,1,0.0306365298148
+Forest,2,2,A,Feed distribution,1,-0.00234802130598
+Forest,2,2,B,Feed distribution,1,0.00716434200676
+Forest,2,3,A,Feed distribution,1,-0.0180993825603
+Forest,2,3,B,Feed distribution,1,-0.000241108368496
+Forest,2,4,A,Feed distribution,1,0.0573525610137
+Forest,2,4,B,Feed distribution,1,-0.094116400915
+Forest,2,5,A,Feed distribution,1,-0.0529801287039
+Forest,2,5,B,Feed distribution,1,0.0927412659868
+Forest,2,6,A,Feed distribution,1,0.0102640053889
+Forest,2,6,B,Feed distribution,1,0.166917678375
+Forest,2,7,A,Feed distribution,1,-0.0280145925745
+Forest,2,7,B,Feed distribution,1,0.0274241206305
+Forest,2,8,A,Feed distribution,1,0.148133020736
+Forest,2,8,B,Feed distribution,1,0.0303676819289
+Forest,2,9,A,Feed distribution,2,-0.0319544342802
+Forest,2,9,B,Feed distribution,1,0.250516241919
+Forest,2,10,A,Feed distribution,1,0.0414902445744
+Forest,2,10,B,Feed distribution,1,0.027028639087
+Forest,2,11,A,Feed distribution,1,0.0791201098881
+Forest,2,11,B,Feed distribution,1,0.025353193671
+Forest,2,12,A,Feed distribution,1,-0.000158983377215
+Forest,2,12,B,Feed distribution,1,0.0369623012763
+Forest,2,13,A,Feed distribution,1,0.00254955415991
+Forest,2,13,B,Feed distribution,1,-0.000280198443435
+Forest,2,14,A,Feed distribution,1,0.00870375425947
+Forest,2,14,B,Feed distribution,1,0.0735375019878
+Forest,2,15,A,Feed distribution,1,0.115385095661
+Forest,2,15,B,Feed distribution,1,-0.03658828598
+Forest,2,16,A,Feed distribution,1,0.00183987026037
+Forest,2,16,B,Feed distribution,1,0.0665344322443
+Forest,2,17,A,Feed distribution,1,0.0319980794569
+Forest,2,17,B,Feed distribution,1,-0.026297661007
+Forest,2,18,A,Feed distribution,1,0.020328300162
+Forest,2,18,B,Feed distribution,2,0.0763748582972
+Forest,2,19,A,Feed distribution,1,0.0279640560934
+Forest,2,19,B,Feed distribution,1,0.125352436601
+Forest,2,20,A,Feed distribution,1,0.13578898635
+Forest,2,20,B,Feed distribution,2,0.00559747763085
+Forest,2,21,A,Feed distribution,2,0.0928786790365
+Forest,2,21,B,Feed distribution,1,0.0345059226553
+Forest,2,22,A,Feed distribution,1,0.0136102644977
+Forest,2,22,B,Feed distribution,1,-0.016117706462
+Forest,2,23,A,Feed distribution,1,-5.24597815184e-05
+Forest,2,23,B,Feed distribution,2,0.0215942456992
+Forest,2,24,A,Feed distribution,1,-0.0384942042827
+Forest,2,24,B,Feed distribution,1,0.0255743585428
+Forest,2,25,A,Feed distribution,2,0.0736470174916
+Forest,2,25,B,Feed distribution,3,0.0139704695554
+Forest,2,26,A,Feed distribution,1,0.0288364752166
+Forest,2,26,B,Feed distribution,1,-0.00789704875782
+Forest,2,27,A,Feed distribution,1,0.0986399875622
+Forest,2,27,B,Feed distribution,1,0.0515704443722
+Forest,2,28,A,Feed distribution,1,0.0706840199662
+Forest,2,28,B,Feed distribution,2,0.0831173166917
+Forest,2,29,A,Feed distribution,2,0.484575527326
+Forest,2,29,B,Feed distribution,2,0.0263352161716
+Forest,2,30,A,Feed distribution,1,0.147788603483
+Forest,2,30,B,Feed distribution,1,0.0415850830441
+Forest,2,31,A,Feed distribution,2,0.0429613086456
+Forest,2,31,B,Feed distribution,1,0.0643434413263
+Forest,2,32,A,Feed distribution,2,0.111308070539
+Forest,2,32,B,Feed distribution,3,0.14620669849
+Forest,2,33,A,Feed distribution,2,0.0776946205379
+Forest,2,33,B,Feed distribution,1,0.0322145618792
+Forest,2,34,A,Feed distribution,3,0.034436735897
+Forest,2,34,B,Feed distribution,2,0.424898926055
+Forest,2,35,A,Feed distribution,2,0.105762146128
+Forest,2,35,B,Feed distribution,2,0.106946826965
+Forest,2,36,A,Feed distribution,2,-0.038034470733
+Forest,2,36,B,Feed distribution,2,0.0911244878943
+Forest,2,37,A,Feed distribution,3,0.297128606217
+Forest,2,37,B,Feed distribution,3,0.0238252993162
+Forest,2,38,A,Feed distribution,3,0.0465659502014
+Forest,2,38,B,Feed distribution,3,0.13902991664
+Forest,2,39,A,Feed distribution,5,0.0872928891651
+Forest,2,39,B,Feed distribution,4,0.0523766171758
+Forest,2,40,A,Feed distribution,4,0.311919268402
+Forest,2,40,B,Feed distribution,5,0.138831372595
+Forest,2,41,A,Feed distribution,8,0.0567894154728
+Forest,2,41,B,Feed distribution,3,0.00283062109251
+Forest,2,42,A,Feed distribution,4,0.116428040459
+Forest,2,42,B,Feed distribution,4,0.0814212475967
+Forest,2,43,A,Heat,1,-0.0068378065365
+Forest,2,43,B,Heat,1,-0.0082287719459
+Forest,2,44,A,Heat,1,-0.00539879385455
+Forest,2,44,B,Heat,1,0.018126371589
+Forest,2,45,A,Heat,1,0.0596380370274
+Forest,2,45,B,Heat,1,-0.00237867886916
+Forest,2,46,A,Heat,1,0.0504841766199
+Forest,2,46,B,Heat,1,-0.00316550450549
+Forest,2,47,A,Heat,1,-0.00524943253885
+Forest,2,47,B,Heat,1,0.000743026268234
+Forest,2,48,A,Heat,1,0.0323370223785
+Forest,2,48,B,Heat,1,0.00605028953063
+Forest,2,49,A,Heat,1,0.00785391053759
+Forest,2,49,B,Heat,1,-0.0121471323106
+Forest,2,50,A,Heat,1,-0.00627938139505
+Forest,2,50,B,Heat,1,0.0327732974382
+Forest,2,51,A,Heat,1,0.0481378499868
+Forest,2,51,B,Heat,3,-0.0457627629137
+Forest,2,52,A,Heat,1,0.0230546690647
+Forest,2,52,B,Heat,1,0.0249188418507
+Forest,2,53,A,Heat,1,-0.00639140093308
+Forest,2,53,B,Heat,1,0.0509110249707
+Forest,2,54,A,Heat,1,-0.0399603166655
+Forest,2,54,B,Heat,1,0.0438620981364
+Forest,2,55,A,Heat,1,0.0299378260717
+Forest,2,55,B,Heat,1,0.0250080214102
+Forest,2,56,A,Heat,1,-0.0156871056167
+Forest,2,56,B,Heat,1,-0.0313325819274
+Forest,2,57,A,Heat,2,0.0841450249155
+Forest,2,57,B,Heat,1,0.00291934257038
+Forest,2,58,A,Heat,1,0.00595853222148
+Forest,2,58,B,Heat,1,0.084672790874
+Forest,2,59,A,Heat,1,-0.0250667308395
+Forest,2,59,B,Heat,1,0.492398674825
+Forest,2,60,A,Heat,1,-0.0111309516494
+Forest,2,60,B,Heat,1,0.0570635665382
+Forest,2,61,A,Heat,1,0.0900639577415
+Forest,2,61,B,Heat,1,-0.00417300643756
+Forest,2,62,A,Heat,5,0.020846541242
+Forest,2,62,B,Heat,1,-0.0163485057905
+Forest,2,63,A,Heat,1,-0.0528294088265
+Forest,2,63,B,Heat,2,-0.0221790281309
+Forest,2,64,A,Heat,1,-0.00346121475872
+Forest,2,64,B,Heat,1,0.0781272195504
+Forest,2,65,A,Heat,2,0.123998805336
+Forest,2,65,B,Heat,1,0.0384730231768
+Forest,2,66,A,Heat,1,0.0389357025082
+Forest,2,66,B,Heat,1,-0.0237612255999
+Forest,2,67,A,Heat,1,0.0956211558275
+Forest,2,67,B,Heat,2,0.0423109044029
+Forest,2,68,A,Heat,2,-0.0043484592185
+Forest,2,68,B,Heat,1,0.0975996945337
+Forest,2,69,A,Heat,2,0.0541069867861
+Forest,2,69,B,Heat,1,0.00628220989991
+Forest,2,70,A,Heat,1,0.0374767753778
+Forest,2,70,B,Heat,2,0.156602018637
+Forest,2,71,A,Heat,2,0.0213716490475
+Forest,2,71,B,Heat,3,0.0323219834685
+Forest,2,72,A,Heat,1,-0.000365654060105
+Forest,2,72,B,Heat,3,0.0264466921183
+Forest,2,73,A,Heat,2,0.0376780487591
+Forest,2,73,B,Heat,1,-0.0136404137548
+Forest,2,74,A,Heat,1,-0.000731529474851
+Forest,2,74,B,Heat,2,0.0149808511497
+Forest,2,75,A,Heat,2,0.0154287340564
+Forest,2,75,B,Heat,2,0.115491613967
+Forest,2,76,A,Heat,2,0.036190035224
+Forest,2,76,B,Heat,2,0.186323162671
+Forest,2,77,A,Heat,2,0.0645170244653
+Forest,2,77,B,Heat,4,0.0317599271498
+Forest,2,78,A,Heat,2,0.0014740708644
+Forest,2,78,B,Heat,2,0.0406185311129
+Forest,2,79,A,Heat,1,0.0343996851526
+Forest,2,79,B,Heat,1,0.082457723969
+Forest,2,80,A,Heat,3,0.0219582122313
+Forest,2,80,B,Heat,2,0.148254511836
+Forest,2,81,A,Heat,2,0.00940979327103
+Forest,2,81,B,Heat,3,0.0344065527858
+Forest,2,82,A,Heat,2,0.156798422864
+Forest,2,82,B,Heat,3,0.0595652780972
+Forest,2,83,A,Heat,3,-0.0022459371299
+Forest,2,83,B,Heat,3,0.00867748725653
+Forest,2,84,A,Heat,3,0.0209862407643
+Forest,2,84,B,Heat,2,0.00982610187247
+Forest,2,85,A,Heat,3,0.0406766921079
+Forest,2,85,B,Heat,3,0.00669810885841
+Forest,2,86,A,Heat,4,0.0433008052839
+Forest,2,86,B,Heat,3,0.0426962827362
+Forest,2,87,A,Heat,4,0.00335271151445
+Forest,2,87,B,Heat,3,0.0384062507656
+Forest,2,88,A,Heat,4,0.0426701171004
+Forest,2,88,B,Heat,3,0.0614780562455
+Forest,2,89,A,Heat,3,0.0720430002466
+Forest,2,89,B,Heat,3,0.0112308811221
+Forest,2,90,A,Heat,5,0.0519536709145
+Forest,2,90,B,Heat,6,0.0658802174406
+Forest,2,91,A,Heat,4,-0.00177851830742
+Forest,2,91,B,Heat,3,0.164387061563
+Forest,2,92,A,Heat,4,0.0960994557543
+Forest,2,92,B,Heat,4,0.0276406753929
+Forest,2,93,A,Heat,4,-0.00794650043217
+Forest,2,93,B,Heat,3,0.0588976154022
+Forest,2,94,A,Heat,6,0.0563935011929
+Forest,2,94,B,Heat,5,0.0148870357906
+Forest,2,95,A,Heat,5,0.081003781406
+Forest,2,95,B,Heat,5,0.0122111246404
+Forest,2,96,A,Heat,6,0.0449163021173
+Forest,2,96,B,Heat,8,0.0412727478326
+Forest,2,97,A,Injury or death,1,-0.0280704257429
+Forest,2,97,B,Injury or death,1,-0.000106484053546
+Forest,2,98,A,Injury or death,1,0.000435088995159
+Forest,2,98,B,Injury or death,1,-0.105381275107
+Forest,2,99,A,Injury or death,1,0.00124817268777
+Forest,2,99,B,Injury or death,1,0.168595346389
+Forest,2,100,A,Injury or death,1,-0.00725423298252
+Forest,2,100,B,Injury or death,1,0.00133763630646
+Forest,2,101,A,Injury or death,1,0.00934965100072
+Forest,2,101,B,Injury or death,1,-0.00145288941581
+Forest,2,102,A,Injury or death,1,0.000227064516787
+Forest,2,102,B,Injury or death,1,-0.022032514687
+Forest,2,103,A,Injury or death,1,0.0199068881205
+Forest,2,103,B,Injury or death,1,0.019302136113
+Forest,2,104,A,Injury or death,1,0.00576732035484
+Forest,2,104,B,Injury or death,2,-0.00194851076807
+Forest,2,105,A,Injury or death,1,0.00308679721974
+Forest,2,105,B,Injury or death,1,-0.00152483875665
+Forest,2,106,A,Injury or death,1,0.0122741548431
+Forest,2,106,B,Injury or death,1,0.000149338492033
+Forest,2,107,A,Injury or death,3,0.0431348338883
+Forest,2,107,B,Injury or death,2,0.109919877815
+Forest,2,108,A,Injury or death,1,0.0577392684361
+Forest,2,108,B,Injury or death,1,0.102326405251
+Forest,2,109,A,Injury or death,1,0.000196256886979
+Forest,2,109,B,Injury or death,1,0.0137336664773
+Forest,2,110,A,Injury or death,2,0.00041455003732
+Forest,2,110,B,Injury or death,2,-0.0201610595498
+Forest,2,111,A,Mother-kid reunion,1,-0.0350139817031
+Forest,2,111,B,Mother-kid reunion,1,0.00671071125014
+Forest,2,112,A,Mother-kid reunion,1,-0.0547471152921
+Forest,2,112,B,Mother-kid reunion,1,0.0258966039246
+Forest,2,113,A,Mother-kid reunion,1,0.0382592137583
+Forest,2,113,B,Mother-kid reunion,1,-0.031687075993
+Forest,2,114,A,Mother-kid reunion,1,-0.00605724205354
+Forest,2,114,B,Mother-kid reunion,1,0.0119746787125
+Forest,2,115,A,Mother-kid reunion,1,0.0762871305229
+Forest,2,115,B,Mother-kid reunion,1,-0.0276362249442
+Forest,2,116,A,Mother-kid reunion,1,-0.0126828770396
+Forest,2,116,B,Mother-kid reunion,1,-0.0566973391736
+Forest,2,117,A,Mother-kid reunion,1,0.0732419066902
+Forest,2,117,B,Mother-kid reunion,1,0.0167668176816
+Forest,2,118,A,Mother-kid reunion,1,-0.0240882812899
+Forest,2,118,B,Mother-kid reunion,1,-0.0155127620527
+Forest,2,119,A,Mother-kid reunion,1,0.037287735618
+Forest,2,119,B,Mother-kid reunion,2,0.0728628926426
+Forest,2,120,A,Mother-kid reunion,1,0.128046844973
+Forest,2,120,B,Mother-kid reunion,1,-0.0251135882211
+Forest,2,121,A,Mother-kid reunion,1,0.0987947964909
+Forest,2,121,B,Mother-kid reunion,1,0.304009298055
+Forest,2,122,A,Mother-kid reunion,2,0.0392840933639
+Forest,2,122,B,Mother-kid reunion,1,0.122618853453
+Forest,2,123,A,Mother-kid reunion,1,0.0414248324693
+Forest,2,123,B,Mother-kid reunion,1,-0.00609091781875
+Forest,2,124,A,Mother-kid reunion,3,0.0369778549601
+Forest,2,124,B,Mother-kid reunion,1,-0.00364426996182
+Forest,2,125,A,Mother-kid reunion,2,-0.00144775661613
+Forest,2,125,B,Mother-kid reunion,3,-0.00658814817232
+Forest,2,126,A,Mother-kid reunion,1,-0.00785366549446
+Forest,2,126,B,Mother-kid reunion,2,-0.0197326896738
+Forest,2,127,A,Mother-kid reunion,1,0.0877330121404
+Forest,2,127,B,Mother-kid reunion,1,-0.00641179878702
+Forest,2,128,A,Mother-kid reunion,3,0.107857373954
+Forest,2,128,B,Mother-kid reunion,2,0.141317420858
+Forest,2,129,A,Mother-kid reunion,2,0.225726886423
+Forest,2,129,B,Mother-kid reunion,2,0.0453308423865
+Forest,2,130,A,Mother-kid reunion,3,0.0889309003243
+Forest,2,130,B,Mother-kid reunion,2,0.101434285124
+Forest,2,131,A,Mother-kid reunion,4,0.14163830532
+Forest,2,131,B,Mother-kid reunion,2,0.225102044565
+Forest,2,132,A,Mother-kid reunion,2,-0.0570317735066
+Forest,2,132,B,Mother-kid reunion,3,0.0625854628235
+Forest,2,133,A,Mother-kid reunion,4,0.107387874699
+Forest,2,133,B,Mother-kid reunion,3,0.0680215691008
+Forest,2,134,A,Mother-kid reunion,4,0.046544573798
+Forest,2,134,B,Mother-kid reunion,4,0.069435942341
+Forest,2,135,A,Mother-kid reunion,5,0.182645248904
+Forest,2,135,B,Mother-kid reunion,7,0.0729016679521
+Forest,2,136,A,Mother-kid separation,1,-0.0141108183684
+Forest,2,136,B,Mother-kid separation,1,-0.00280372616647
+Forest,2,137,A,Mother-kid separation,1,0.0464704340515
+Forest,2,137,B,Mother-kid separation,1,0.0505658488557
+Forest,2,138,A,Mother-kid separation,1,0.00663977115181
+Forest,2,138,B,Mother-kid separation,1,0.0567167094009
+Forest,2,139,A,Mother-kid separation,1,0.190505373146
+Forest,2,139,B,Mother-kid separation,1,0.0147279470562
+Forest,2,140,A,Mother-kid separation,1,-0.0346851123599
+Forest,2,140,B,Mother-kid separation,1,-0.0103325676506
+Forest,2,141,A,Mother-kid separation,1,0.0294371430909
+Forest,2,141,B,Mother-kid separation,1,0.0850813414691
+Forest,2,142,A,Mother-kid separation,1,0.0655536558582
+Forest,2,142,B,Mother-kid separation,1,0.139510730512
+Forest,2,143,A,Mother-kid separation,1,0.104571505018
+Forest,2,143,B,Mother-kid separation,1,0.070434953798
+Forest,2,144,A,Mother-kid separation,1,0.222318630129
+Forest,2,144,B,Mother-kid separation,2,0.0923587829013
+Forest,2,145,A,Mother-kid separation,1,0.125346398432
+Forest,2,145,B,Mother-kid separation,1,0.385407147689
+Forest,2,146,A,Mother-kid separation,1,0.0674712298885
+Forest,2,146,B,Mother-kid separation,2,0.128523939647
+Forest,2,147,A,Mother-kid separation,1,0.0817390393378
+Forest,2,147,B,Mother-kid separation,1,0.172338950031
+Forest,2,148,A,Mother-kid separation,1,0.188085953776
+Forest,2,148,B,Mother-kid separation,2,0.229695413021
+Forest,2,149,A,Mother-kid separation,2,0.0930371059671
+Forest,2,149,B,Mother-kid separation,1,0.139217499639
+Forest,2,150,A,Mother-kid separation,2,0.0223270161023
+Forest,2,150,B,Mother-kid separation,1,0.131131741564
+Forest,2,151,A,Mother-kid separation,3,0.20498400618
+Forest,2,151,B,Mother-kid separation,2,0.149449404662
+Forest,2,152,A,Parturition,1,0.079880971645
+Forest,2,152,B,Parturition,1,0.0618089927799
+Forest,2,153,A,Parturition,1,0.0400740030409
+Forest,2,153,B,Parturition,1,0.0234975569389
+Forest,2,154,A,Parturition,1,0.0171559283509
+Forest,2,154,B,Parturition,1,-0.0257380750193
+Forest,2,155,A,Parturition,1,-0.0176932568901
+Forest,2,155,B,Parturition,1,0.0163792103471
+Forest,2,156,A,Parturition,1,0.0302125998593
+Forest,2,156,B,Parturition,1,0.276801734813
+Forest,2,157,A,Parturition,1,0.00500990249544
+Forest,2,157,B,Parturition,1,0.0345023031051
+Forest,2,158,A,Parturition,1,0.162186552343
+Forest,2,158,B,Parturition,1,-0.0458973880885
+Forest,2,159,A,Parturition,1,-0.0345247818704
+Forest,2,159,B,Parturition,1,0.0117681056771
+Forest,2,160,A,Parturition,1,0.00248684268714
+Forest,2,160,B,Parturition,1,0.0380880682891
+Forest,2,161,A,Parturition,1,0.00260213290348
+Forest,2,161,B,Parturition,1,0.0621547870913
+Forest,2,162,A,Parturition,1,0.00835351852175
+Forest,2,162,B,Parturition,1,-0.0151911727433
+Forest,2,163,A,Parturition,1,0.0258505546454
+Forest,2,163,B,Parturition,1,0.0523899653772
+Forest,2,164,A,Parturition,1,0.0787158631677
+Forest,2,164,B,Parturition,1,0.0613496323838
+Forest,2,165,A,Parturition,1,0.0299482081124
+Forest,2,165,B,Parturition,1,-0.0186244926161
+Forest,2,166,A,Parturition,1,0.264318523074
+Forest,2,166,B,Parturition,1,0.0275579893563
+Forest,2,167,A,Parturition,1,0.0324444358071
+Forest,2,167,B,Parturition,2,-0.00523064843906
+Forest,2,168,A,Parturition,1,-0.0304257299833
+Forest,2,168,B,Parturition,1,-0.0791545978601
+Forest,2,169,A,Parturition,1,0.0610221349946
+Forest,2,169,B,Parturition,1,0.114348444312
+Forest,2,170,A,Parturition,2,0.0487591029158
+Forest,2,170,B,Parturition,1,0.0483537759057
+Forest,2,171,A,Parturition,2,0.0163116108837
+Forest,2,171,B,Parturition,1,0.358035126698
+Forest,2,172,A,Parturition,1,0.197454373502
+Forest,2,172,B,Parturition,1,0.205752659269
+Forest,2,173,A,Parturition,1,0.0305613897188
+Forest,2,173,B,Parturition,1,-0.0253738053594
+Forest,2,174,A,Parturition,1,0.161430500108
+Forest,2,174,B,Parturition,1,0.164551198755
+Forest,2,175,A,Parturition,1,0.0289154541332
+Forest,2,175,B,Parturition,2,0.167052572479
+Forest,2,176,A,Parturition,1,0.109432504866
+Forest,2,176,B,Parturition,1,0.403270571857
+Forest,2,177,A,Parturition,2,0.00946920048386
+Forest,2,177,B,Parturition,1,0.176726099724
+Forest,2,178,A,Parturition,1,0.00825991756382
+Forest,2,178,B,Parturition,1,0.0198493035764
+Forest,2,179,A,Parturition,1,0.0464725027093
+Forest,2,179,B,Parturition,2,0.426126653562
+Forest,2,180,A,Parturition,2,0.180505320564
+Forest,2,180,B,Parturition,2,0.0389703250205
+Forest,2,181,A,Parturition,2,-0.00207368867915
+Forest,2,181,B,Parturition,2,0.24917276835
+Forest,2,182,A,Parturition,2,0.0109163214589
+Forest,2,182,B,Parturition,1,-0.0808649124996
+Forest,2,183,A,Parturition,3,0.163332449313
+Forest,2,183,B,Parturition,2,0.384248235922
+Forest,2,184,A,Parturition,4,0.0262818195573
+Forest,2,184,B,Parturition,2,0.221501853128
+Forest,2,185,A,Parturition,4,0.0513778349349
+Forest,2,185,B,Parturition,2,0.013752835943
+Forest,2,186,A,Presence of unknown visitors,1,0.00775193176029
+Forest,2,186,B,Presence of unknown visitors,1,0.00276336219004
+Forest,2,187,A,Presence of unknown visitors,1,0.00426096901542
+Forest,2,187,B,Presence of unknown visitors,1,0.0491500672271
+Forest,2,188,A,Presence of unknown visitors,1,0.0671397996719
+Forest,2,188,B,Presence of unknown visitors,1,-0.0753300891662
+Forest,2,189,A,Presence of unknown visitors,1,0.181834218364
+Forest,2,189,B,Presence of unknown visitors,6,0.0907794161445
+Forest,2,190,A,Presence of unknown visitors,1,0.00846206864349
+Forest,2,190,B,Presence of unknown visitors,1,-0.0320107195408
+Forest,2,191,A,Presence of unknown visitors,1,0.171048464691
+Forest,2,191,B,Presence of unknown visitors,1,-0.00582822272324
+Forest,2,192,A,Presence of unknown visitors,1,0.0226576834174
+Forest,2,192,B,Presence of unknown visitors,1,-0.0265595366967
+Forest,2,193,A,Presence of unknown visitors,1,-0.0439799094324
+Forest,2,193,B,Presence of unknown visitors,1,0.0741738890246
+Forest,2,194,A,Presence of unknown visitors,1,0.139496993224
+Forest,2,194,B,Presence of unknown visitors,2,0.0252248543342
+Forest,2,195,A,Presence of unknown visitors,1,0.0097954357477
+Forest,2,195,B,Presence of unknown visitors,1,0.00999829592437
+Forest,2,196,A,Presence of unknown visitors,2,0.0138614989465
+Forest,2,196,B,Presence of unknown visitors,1,0.0164964138744
+Forest,2,197,A,Presence of unknown visitors,1,-0.0705468578927
+Forest,2,197,B,Presence of unknown visitors,1,0.107334390627
+Forest,2,198,A,Presence of unknown visitors,2,0.118808464331
+Forest,2,198,B,Presence of unknown visitors,1,-0.000924540673174
+Forest,2,199,A,Presence of unknown visitors,1,0.121940845928
+Forest,2,199,B,Presence of unknown visitors,1,0.173556874094
+Forest,2,200,A,Presence of unknown visitors,1,0.171709155164
+Forest,2,200,B,Presence of unknown visitors,1,0.124707835891
+Forest,2,201,A,Presence of unknown visitors,2,0.118096170948
+Forest,2,201,B,Presence of unknown visitors,2,0.168020550034
+Forest,2,202,A,Presence of unknown visitors,2,0.00454133624101
+Forest,2,202,B,Presence of unknown visitors,1,0.129195048726
+Forest,2,203,A,Presence of unknown visitors,2,0.127402733324
+Forest,2,203,B,Presence of unknown visitors,2,0.176761465379
+Forest,2,204,A,Presence of unknown visitors,2,0.0317780739357
+Forest,2,204,B,Presence of unknown visitors,3,-0.0181719601051
+Forest,2,205,A,Presence of unknown visitors,2,0.137595746313
+Forest,2,205,B,Presence of unknown visitors,3,0.0791941634597
+Forest,2,206,A,Presence of unknown visitors,3,0.240396318194
+Forest,2,206,B,Presence of unknown visitors,3,0.121593865926
+Forest,2,207,A,Presence of unknown visitors,5,0.221142803996
+Forest,2,207,B,Presence of unknown visitors,6,0.112563054369
+Forest,2,208,A,Presence of unknown visitors,13,0.172089359043
+Forest,2,208,B,Presence of unknown visitors,9,0.269524901616
+Forest,2,209,A,Social isolation,1,-0.0199484931938
+Forest,2,209,B,Social isolation,1,-0.00574654479469
+Forest,2,210,A,Social isolation,1,0.0381832199613
+Forest,2,210,B,Social isolation,1,-0.0211622590185
+Forest,2,211,A,Social isolation,1,0.0458617511772
+Forest,2,211,B,Social isolation,1,0.123922836583
+Forest,2,212,A,Social isolation,1,0.203679906257
+Forest,2,212,B,Social isolation,1,0.0562955714105
+Forest,2,213,A,Social isolation,1,0.442251890221
+Forest,2,213,B,Social isolation,2,0.0821218134165
+Forest,2,214,A,Social isolation,1,0.242894086265
+Forest,2,214,B,Social isolation,2,0.249864785663
+Forest,2,215,A,Social isolation,4,0.289715570011
+Forest,2,215,B,Social isolation,2,0.564399979201
+Logistic,3,0,A,Feed distribution,1,0.0226165339186
+Logistic,3,0,B,Feed distribution,2,0.0239651653867
+Logistic,3,1,A,Feed distribution,1,0.0450902029698
+Logistic,3,1,B,Feed distribution,1,0.0158359490578
+Logistic,3,2,A,Feed distribution,1,0.0213022747077
+Logistic,3,2,B,Feed distribution,1,-0.032570853
+Logistic,3,3,A,Feed distribution,1,0.0392258240185
+Logistic,3,3,B,Feed distribution,1,0.0676243386289
+Logistic,3,4,A,Feed distribution,1,-0.0237057804568
+Logistic,3,4,B,Feed distribution,1,-0.00924569713236
+Logistic,3,5,A,Feed distribution,1,-0.00711868084144
+Logistic,3,5,B,Feed distribution,1,0.0258444225654
+Logistic,3,6,A,Feed distribution,1,0.0212474053181
+Logistic,3,6,B,Feed distribution,1,0.0348870303289
+Logistic,3,7,A,Feed distribution,1,-0.00120359566208
+Logistic,3,7,B,Feed distribution,1,0.0298366352298
+Logistic,3,8,A,Feed distribution,1,0.0523626041842
+Logistic,3,8,B,Feed distribution,1,-0.00123315042459
+Logistic,3,9,A,Feed distribution,2,-0.00279176338518
+Logistic,3,9,B,Feed distribution,1,-0.00756690996305
+Logistic,3,10,A,Feed distribution,1,-0.00621632366896
+Logistic,3,10,B,Feed distribution,1,0.0113344117888
+Logistic,3,11,A,Feed distribution,1,-0.00155135805479
+Logistic,3,11,B,Feed distribution,1,0.0217681920041
+Logistic,3,12,A,Feed distribution,1,0.0334484091674
+Logistic,3,12,B,Feed distribution,1,0.0543877174563
+Logistic,3,13,A,Feed distribution,1,-0.0264513222575
+Logistic,3,13,B,Feed distribution,1,-0.0038856102175
+Logistic,3,14,A,Feed distribution,1,0.00474114368516
+Logistic,3,14,B,Feed distribution,1,0.0322893096871
+Logistic,3,15,A,Feed distribution,1,0.206174124896
+Logistic,3,15,B,Feed distribution,1,-0.0502043517629
+Logistic,3,16,A,Feed distribution,1,0.0357752975049
+Logistic,3,16,B,Feed distribution,1,0.00613203022966
+Logistic,3,17,A,Feed distribution,1,0.020879141338
+Logistic,3,17,B,Feed distribution,1,-0.0566572781657
+Logistic,3,18,A,Feed distribution,1,0.0177175451159
+Logistic,3,18,B,Feed distribution,2,0.0409901519182
+Logistic,3,19,A,Feed distribution,1,-0.00856453073192
+Logistic,3,19,B,Feed distribution,1,0.00699539087784
+Logistic,3,20,A,Feed distribution,1,0.118689971693
+Logistic,3,20,B,Feed distribution,2,0.0316186048016
+Logistic,3,21,A,Feed distribution,2,0.0814207465919
+Logistic,3,21,B,Feed distribution,1,-0.00536596483782
+Logistic,3,22,A,Feed distribution,1,-0.0124803842599
+Logistic,3,22,B,Feed distribution,1,0.0391784755586
+Logistic,3,23,A,Feed distribution,1,0.0654606854063
+Logistic,3,23,B,Feed distribution,2,-0.0512415782886
+Logistic,3,24,A,Feed distribution,1,0.0219787730878
+Logistic,3,24,B,Feed distribution,1,0.0129397102583
+Logistic,3,25,A,Feed distribution,2,0.0630112852701
+Logistic,3,25,B,Feed distribution,3,0.00496954992873
+Logistic,3,26,A,Feed distribution,1,-0.0169642322241
+Logistic,3,26,B,Feed distribution,1,0.0141024925258
+Logistic,3,27,A,Feed distribution,1,-0.0432669623348
+Logistic,3,27,B,Feed distribution,1,0.0268755683856
+Logistic,3,28,A,Feed distribution,1,0.0345796641429
+Logistic,3,28,B,Feed distribution,2,0.0182719050606
+Logistic,3,29,A,Feed distribution,2,0.0306501838162
+Logistic,3,29,B,Feed distribution,2,-0.0107881750895
+Logistic,3,30,A,Feed distribution,1,0.0116809427176
+Logistic,3,30,B,Feed distribution,1,0.0500510574046
+Logistic,3,31,A,Feed distribution,2,0.0568003575614
+Logistic,3,31,B,Feed distribution,1,0.103458832158
+Logistic,3,32,A,Feed distribution,2,0.0730110631198
+Logistic,3,32,B,Feed distribution,3,0.0595017454141
+Logistic,3,33,A,Feed distribution,2,0.0188877108267
+Logistic,3,33,B,Feed distribution,1,0.0201338825302
+Logistic,3,34,A,Feed distribution,3,0.0498998955838
+Logistic,3,34,B,Feed distribution,2,0.117128698999
+Logistic,3,35,A,Feed distribution,2,0.0205929708629
+Logistic,3,35,B,Feed distribution,2,0.0652411924294
+Logistic,3,36,A,Feed distribution,2,0.00148004293484
+Logistic,3,36,B,Feed distribution,2,0.0296420347204
+Logistic,3,37,A,Feed distribution,3,0.128804802899
+Logistic,3,37,B,Feed distribution,3,0.00889138479795
+Logistic,3,38,A,Feed distribution,3,-0.0141471407956
+Logistic,3,38,B,Feed distribution,3,0.0309588079746
+Logistic,3,39,A,Feed distribution,5,0.0396075910592
+Logistic,3,39,B,Feed distribution,4,0.0178870852328
+Logistic,3,40,A,Feed distribution,4,0.166535386476
+Logistic,3,40,B,Feed distribution,5,0.0792383708575
+Logistic,3,41,A,Feed distribution,8,0.037808997233
+Logistic,3,41,B,Feed distribution,3,0.0204706981646
+Logistic,3,42,A,Feed distribution,4,0.10900060851
+Logistic,3,42,B,Feed distribution,4,0.0690155023315
+Logistic,3,43,A,Heat,1,-0.0156063324775
+Logistic,3,43,B,Heat,1,0.0122822055457
+Logistic,3,44,A,Heat,1,0.00591499122831
+Logistic,3,44,B,Heat,1,0.0131584825016
+Logistic,3,45,A,Heat,1,0.00273635469581
+Logistic,3,45,B,Heat,1,-0.0033964710073
+Logistic,3,46,A,Heat,1,-0.00153909624361
+Logistic,3,46,B,Heat,1,-0.0761236523426
+Logistic,3,47,A,Heat,1,0.0473535606727
+Logistic,3,47,B,Heat,1,-0.0403972988822
+Logistic,3,48,A,Heat,1,0.00919821646811
+Logistic,3,48,B,Heat,1,-0.0203911348012
+Logistic,3,49,A,Heat,1,-0.041343052628
+Logistic,3,49,B,Heat,1,0.00761356424501
+Logistic,3,50,A,Heat,1,0.0083148189327
+Logistic,3,50,B,Heat,1,-0.00237074311174
+Logistic,3,51,A,Heat,1,0.0678508238367
+Logistic,3,51,B,Heat,3,0.00175515249827
+Logistic,3,52,A,Heat,1,0.00625977277125
+Logistic,3,52,B,Heat,1,-0.000211316423113
+Logistic,3,53,A,Heat,1,0.00935143116047
+Logistic,3,53,B,Heat,1,0.00411037335171
+Logistic,3,54,A,Heat,1,-0.0413040095493
+Logistic,3,54,B,Heat,1,0.0472454244391
+Logistic,3,55,A,Heat,1,0.0192880587536
+Logistic,3,55,B,Heat,1,0.051330488813
+Logistic,3,56,A,Heat,1,-0.00612349935805
+Logistic,3,56,B,Heat,1,0.0587702462773
+Logistic,3,57,A,Heat,2,-0.00863694012701
+Logistic,3,57,B,Heat,1,0.0142751171174
+Logistic,3,58,A,Heat,1,0.0223090053708
+Logistic,3,58,B,Heat,1,0.00427045390145
+Logistic,3,59,A,Heat,1,-0.00412849321114
+Logistic,3,59,B,Heat,1,0.00184156234062
+Logistic,3,60,A,Heat,1,0.0172053026873
+Logistic,3,60,B,Heat,1,-0.00507742717485
+Logistic,3,61,A,Heat,1,0.0151984012488
+Logistic,3,61,B,Heat,1,0.00609016283607
+Logistic,3,62,A,Heat,5,0.00815815441849
+Logistic,3,62,B,Heat,1,0.0137874123905
+Logistic,3,63,A,Heat,1,0.00724444072826
+Logistic,3,63,B,Heat,2,0.0179710740342
+Logistic,3,64,A,Heat,1,0.0211632475691
+Logistic,3,64,B,Heat,1,0.0160424298514
+Logistic,3,65,A,Heat,2,-0.0046891743856
+Logistic,3,65,B,Heat,1,-0.0184793819422
+Logistic,3,66,A,Heat,1,-0.00851673876535
+Logistic,3,66,B,Heat,1,0.025503472852
+Logistic,3,67,A,Heat,1,0.0169784443244
+Logistic,3,67,B,Heat,2,0.00950331067371
+Logistic,3,68,A,Heat,2,0.0143212942704
+Logistic,3,68,B,Heat,1,0.00403524192663
+Logistic,3,69,A,Heat,2,0.0162515620076
+Logistic,3,69,B,Heat,1,0.00883354299165
+Logistic,3,70,A,Heat,1,0.00600536048486
+Logistic,3,70,B,Heat,2,0.0558491078388
+Logistic,3,71,A,Heat,2,0.0290937206599
+Logistic,3,71,B,Heat,3,0.00836710278483
+Logistic,3,72,A,Heat,1,-0.00484185671591
+Logistic,3,72,B,Heat,3,-0.014836427549
+Logistic,3,73,A,Heat,2,0.0970179715069
+Logistic,3,73,B,Heat,1,-0.00425995608641
+Logistic,3,74,A,Heat,1,0.00355766238215
+Logistic,3,74,B,Heat,2,0.0021069083336
+Logistic,3,75,A,Heat,2,0.0201797944009
+Logistic,3,75,B,Heat,2,-0.00208519079032
+Logistic,3,76,A,Heat,2,-0.00687328619248
+Logistic,3,76,B,Heat,2,0.0525039192009
+Logistic,3,77,A,Heat,2,0.00413358370077
+Logistic,3,77,B,Heat,4,0.0753109854117
+Logistic,3,78,A,Heat,2,0.0194686172652
+Logistic,3,78,B,Heat,2,0.033159688843
+Logistic,3,79,A,Heat,1,0.000737362321448
+Logistic,3,79,B,Heat,1,0.0209689902968
+Logistic,3,80,A,Heat,3,0.00103719202304
+Logistic,3,80,B,Heat,2,0.0280656898954
+Logistic,3,81,A,Heat,2,0.0210756509384
+Logistic,3,81,B,Heat,3,0.00272299459791
+Logistic,3,82,A,Heat,2,0.0314238419842
+Logistic,3,82,B,Heat,3,0.0821905940357
+Logistic,3,83,A,Heat,3,-0.0117816986872
+Logistic,3,83,B,Heat,3,0.006570268218
+Logistic,3,84,A,Heat,3,0.0634579813405
+Logistic,3,84,B,Heat,2,0.00594837120502
+Logistic,3,85,A,Heat,3,0.0393664689506
+Logistic,3,85,B,Heat,3,0.0322411526724
+Logistic,3,86,A,Heat,4,0.0697836650946
+Logistic,3,86,B,Heat,3,0.00740394325063
+Logistic,3,87,A,Heat,4,0.0237617613532
+Logistic,3,87,B,Heat,3,0.108037732805
+Logistic,3,88,A,Heat,4,0.0589810879296
+Logistic,3,88,B,Heat,3,0.0134926099157
+Logistic,3,89,A,Heat,3,0.0296140061725
+Logistic,3,89,B,Heat,3,-0.0654683537076
+Logistic,3,90,A,Heat,5,-0.0173652867851
+Logistic,3,90,B,Heat,6,0.049646493556
+Logistic,3,91,A,Heat,4,0.0537560627635
+Logistic,3,91,B,Heat,3,0.119331590151
+Logistic,3,92,A,Heat,4,0.0679774234691
+Logistic,3,92,B,Heat,4,-0.00178084919069
+Logistic,3,93,A,Heat,4,0.036757886763
+Logistic,3,93,B,Heat,3,-0.00861700492784
+Logistic,3,94,A,Heat,6,-0.060311724922
+Logistic,3,94,B,Heat,5,0.0497726453037
+Logistic,3,95,A,Heat,5,0.0592136651076
+Logistic,3,95,B,Heat,5,-0.00361521093796
+Logistic,3,96,A,Heat,6,0.0303463948171
+Logistic,3,96,B,Heat,8,0.00404835739514
+Logistic,3,97,A,Injury or death,1,0.00245928211099
+Logistic,3,97,B,Injury or death,1,0.00016666057215
+Logistic,3,98,A,Injury or death,1,3.49724176106e-05
+Logistic,3,98,B,Injury or death,1,0.00949319897974
+Logistic,3,99,A,Injury or death,1,-0.00017000538604
+Logistic,3,99,B,Injury or death,1,5.16482625502e-05
+Logistic,3,100,A,Injury or death,1,-0.0029673608775
+Logistic,3,100,B,Injury or death,1,0.00207515620603
+Logistic,3,101,A,Injury or death,1,-0.00234795460631
+Logistic,3,101,B,Injury or death,1,0.000243906134358
+Logistic,3,102,A,Injury or death,1,0.00302246512112
+Logistic,3,102,B,Injury or death,1,0.0188041525691
+Logistic,3,103,A,Injury or death,1,0.0086815877562
+Logistic,3,103,B,Injury or death,1,0.00118326077037
+Logistic,3,104,A,Injury or death,1,0.001007547763
+Logistic,3,104,B,Injury or death,2,0.00112793563517
+Logistic,3,105,A,Injury or death,1,0.0103001878468
+Logistic,3,105,B,Injury or death,1,-0.00711526116052
+Logistic,3,106,A,Injury or death,1,0.0340856167375
+Logistic,3,106,B,Injury or death,1,1.54947861544e-05
+Logistic,3,107,A,Injury or death,3,-0.00273214949276
+Logistic,3,107,B,Injury or death,2,0.119136352233
+Logistic,3,108,A,Injury or death,1,0.00373685203354
+Logistic,3,108,B,Injury or death,1,0.000203157352298
+Logistic,3,109,A,Injury or death,1,0.00107671053629
+Logistic,3,109,B,Injury or death,1,5.81279800234e-06
+Logistic,3,110,A,Injury or death,2,-3.57597885067e-05
+Logistic,3,110,B,Injury or death,2,0.00270675093426
+Logistic,3,111,A,Mother-kid reunion,1,0.00585274684814
+Logistic,3,111,B,Mother-kid reunion,1,0.0134848336692
+Logistic,3,112,A,Mother-kid reunion,1,-0.00123831033773
+Logistic,3,112,B,Mother-kid reunion,1,-0.0240854917091
+Logistic,3,113,A,Mother-kid reunion,1,0.0491091015288
+Logistic,3,113,B,Mother-kid reunion,1,0.0318638939389
+Logistic,3,114,A,Mother-kid reunion,1,-0.0401346368523
+Logistic,3,114,B,Mother-kid reunion,1,-0.031625467759
+Logistic,3,115,A,Mother-kid reunion,1,-0.0143836851118
+Logistic,3,115,B,Mother-kid reunion,1,-0.037700340663
+Logistic,3,116,A,Mother-kid reunion,1,0.0113733891521
+Logistic,3,116,B,Mother-kid reunion,1,0.000935281685349
+Logistic,3,117,A,Mother-kid reunion,1,-0.0011907445121
+Logistic,3,117,B,Mother-kid reunion,1,-0.00288238691498
+Logistic,3,118,A,Mother-kid reunion,1,0.0135012083515
+Logistic,3,118,B,Mother-kid reunion,1,0.0248976573783
+Logistic,3,119,A,Mother-kid reunion,1,0.102574076885
+Logistic,3,119,B,Mother-kid reunion,2,0.0166405487489
+Logistic,3,120,A,Mother-kid reunion,1,-0.00910290189857
+Logistic,3,120,B,Mother-kid reunion,1,-0.00625554262923
+Logistic,3,121,A,Mother-kid reunion,1,0.0499262264508
+Logistic,3,121,B,Mother-kid reunion,1,0.103951702893
+Logistic,3,122,A,Mother-kid reunion,2,0.000589851834412
+Logistic,3,122,B,Mother-kid reunion,1,0.0340065922651
+Logistic,3,123,A,Mother-kid reunion,1,0.0211365542536
+Logistic,3,123,B,Mother-kid reunion,1,0.00103862015517
+Logistic,3,124,A,Mother-kid reunion,3,0.0445066303642
+Logistic,3,124,B,Mother-kid reunion,1,0.048305712832
+Logistic,3,125,A,Mother-kid reunion,2,0.0322644081389
+Logistic,3,125,B,Mother-kid reunion,3,0.0344044335877
+Logistic,3,126,A,Mother-kid reunion,1,0.021385845752
+Logistic,3,126,B,Mother-kid reunion,2,0.0125965550058
+Logistic,3,127,A,Mother-kid reunion,1,0.0409753057187
+Logistic,3,127,B,Mother-kid reunion,1,0.018234812458
+Logistic,3,128,A,Mother-kid reunion,3,0.0354527675512
+Logistic,3,128,B,Mother-kid reunion,2,0.0307641302443
+Logistic,3,129,A,Mother-kid reunion,2,0.0666498700673
+Logistic,3,129,B,Mother-kid reunion,2,0.0155208047244
+Logistic,3,130,A,Mother-kid reunion,3,0.0106854796823
+Logistic,3,130,B,Mother-kid reunion,2,0.0717750134884
+Logistic,3,131,A,Mother-kid reunion,4,0.120641601826
+Logistic,3,131,B,Mother-kid reunion,2,0.0780161039604
+Logistic,3,132,A,Mother-kid reunion,2,0.0505680766529
+Logistic,3,132,B,Mother-kid reunion,3,0.0230890135033
+Logistic,3,133,A,Mother-kid reunion,4,0.0143640616471
+Logistic,3,133,B,Mother-kid reunion,3,0.0369362049799
+Logistic,3,134,A,Mother-kid reunion,4,0.0578957119139
+Logistic,3,134,B,Mother-kid reunion,4,-0.0133363980522
+Logistic,3,135,A,Mother-kid reunion,5,0.0154285025471
+Logistic,3,135,B,Mother-kid reunion,7,0.0163142984008
+Logistic,3,136,A,Mother-kid separation,1,-0.044806902669
+Logistic,3,136,B,Mother-kid separation,1,0.0224932815519
+Logistic,3,137,A,Mother-kid separation,1,-0.0148715446681
+Logistic,3,137,B,Mother-kid separation,1,0.01561042691
+Logistic,3,138,A,Mother-kid separation,1,-0.0149802507574
+Logistic,3,138,B,Mother-kid separation,1,0.0422891828209
+Logistic,3,139,A,Mother-kid separation,1,0.163359636191
+Logistic,3,139,B,Mother-kid separation,1,0.0265094692882
+Logistic,3,140,A,Mother-kid separation,1,0.00578636645376
+Logistic,3,140,B,Mother-kid separation,1,-0.00563099059808
+Logistic,3,141,A,Mother-kid separation,1,0.0741782881115
+Logistic,3,141,B,Mother-kid separation,1,8.80240330637e-05
+Logistic,3,142,A,Mother-kid separation,1,0.0785736254696
+Logistic,3,142,B,Mother-kid separation,1,0.0954086913822
+Logistic,3,143,A,Mother-kid separation,1,-0.0386855617405
+Logistic,3,143,B,Mother-kid separation,1,0.0399055282197
+Logistic,3,144,A,Mother-kid separation,1,0.311333981828
+Logistic,3,144,B,Mother-kid separation,2,0.0800314204345
+Logistic,3,145,A,Mother-kid separation,1,0.00715419073613
+Logistic,3,145,B,Mother-kid separation,1,0.108403166204
+Logistic,3,146,A,Mother-kid separation,1,0.0150958923475
+Logistic,3,146,B,Mother-kid separation,2,0.0371020763641
+Logistic,3,147,A,Mother-kid separation,1,0.0337710302488
+Logistic,3,147,B,Mother-kid separation,1,0.11762287431
+Logistic,3,148,A,Mother-kid separation,1,0.163048942068
+Logistic,3,148,B,Mother-kid separation,2,0.0983314041171
+Logistic,3,149,A,Mother-kid separation,2,0.13597092345
+Logistic,3,149,B,Mother-kid separation,1,0.075927464129
+Logistic,3,150,A,Mother-kid separation,2,0.112537594425
+Logistic,3,150,B,Mother-kid separation,1,0.0421208643299
+Logistic,3,151,A,Mother-kid separation,3,0.169156691767
+Logistic,3,151,B,Mother-kid separation,2,0.222405384378
+Logistic,3,152,A,Parturition,1,0.0874388596816
+Logistic,3,152,B,Parturition,1,-0.0286829566732
+Logistic,3,153,A,Parturition,1,0.0399644883653
+Logistic,3,153,B,Parturition,1,-0.0227595860642
+Logistic,3,154,A,Parturition,1,-0.0391796543274
+Logistic,3,154,B,Parturition,1,0.0592039372061
+Logistic,3,155,A,Parturition,1,0.0135373846163
+Logistic,3,155,B,Parturition,1,-0.015296282633
+Logistic,3,156,A,Parturition,1,0.00697198637758
+Logistic,3,156,B,Parturition,1,0.0302691195445
+Logistic,3,157,A,Parturition,1,-0.00573289106366
+Logistic,3,157,B,Parturition,1,0.0450106435902
+Logistic,3,158,A,Parturition,1,-0.00828647295831
+Logistic,3,158,B,Parturition,1,-0.0115464581234
+Logistic,3,159,A,Parturition,1,-0.00390406208325
+Logistic,3,159,B,Parturition,1,0.0223049096811
+Logistic,3,160,A,Parturition,1,-0.035316651877
+Logistic,3,160,B,Parturition,1,0.0497972452529
+Logistic,3,161,A,Parturition,1,0.032749475642
+Logistic,3,161,B,Parturition,1,-0.01031530536
+Logistic,3,162,A,Parturition,1,-0.0255192126032
+Logistic,3,162,B,Parturition,1,-0.0337582403806
+Logistic,3,163,A,Parturition,1,0.042488942399
+Logistic,3,163,B,Parturition,1,0.0598292261646
+Logistic,3,164,A,Parturition,1,0.0121522331529
+Logistic,3,164,B,Parturition,1,0.0769120043424
+Logistic,3,165,A,Parturition,1,0.0696392976769
+Logistic,3,165,B,Parturition,1,-0.0311940928076
+Logistic,3,166,A,Parturition,1,0.167715492264
+Logistic,3,166,B,Parturition,1,0.123536382285
+Logistic,3,167,A,Parturition,1,0.00159684031991
+Logistic,3,167,B,Parturition,2,0.0086807196245
+Logistic,3,168,A,Parturition,1,-0.070968838632
+Logistic,3,168,B,Parturition,1,0.0362314614034
+Logistic,3,169,A,Parturition,1,0.0187609202101
+Logistic,3,169,B,Parturition,1,0.0320815467689
+Logistic,3,170,A,Parturition,2,0.0498562795729
+Logistic,3,170,B,Parturition,1,0.102350330993
+Logistic,3,171,A,Parturition,2,0.116340487921
+Logistic,3,171,B,Parturition,1,0.0726551532561
+Logistic,3,172,A,Parturition,1,0.288322313621
+Logistic,3,172,B,Parturition,1,0.00982110243513
+Logistic,3,173,A,Parturition,1,0.014076968771
+Logistic,3,173,B,Parturition,1,0.072116397552
+Logistic,3,174,A,Parturition,1,0.0502531652624
+Logistic,3,174,B,Parturition,1,0.0487536597083
+Logistic,3,175,A,Parturition,1,0.119010383109
+Logistic,3,175,B,Parturition,2,0.0207215606487
+Logistic,3,176,A,Parturition,1,0.0730990121484
+Logistic,3,176,B,Parturition,1,0.0881659662073
+Logistic,3,177,A,Parturition,2,0.0481827968951
+Logistic,3,177,B,Parturition,1,0.0448975635543
+Logistic,3,178,A,Parturition,1,0.0534494147668
+Logistic,3,178,B,Parturition,1,0.0503693666672
+Logistic,3,179,A,Parturition,1,0.0894975315405
+Logistic,3,179,B,Parturition,2,0.0123570924258
+Logistic,3,180,A,Parturition,2,0.0580161072539
+Logistic,3,180,B,Parturition,2,0.122060013609
+Logistic,3,181,A,Parturition,2,-0.0147354376118
+Logistic,3,181,B,Parturition,2,0.132011087833
+Logistic,3,182,A,Parturition,2,0.0984561320262
+Logistic,3,182,B,Parturition,1,-0.158105938143
+Logistic,3,183,A,Parturition,3,0.231394989256
+Logistic,3,183,B,Parturition,2,0.0820706825311
+Logistic,3,184,A,Parturition,4,0.0364428036587
+Logistic,3,184,B,Parturition,2,0.259876058148
+Logistic,3,185,A,Parturition,4,0.103005619707
+Logistic,3,185,B,Parturition,2,-0.058780788345
+Logistic,3,186,A,Presence of unknown visitors,1,0.0158546751313
+Logistic,3,186,B,Presence of unknown visitors,1,0.0274533683329
+Logistic,3,187,A,Presence of unknown visitors,1,0.0165326050415
+Logistic,3,187,B,Presence of unknown visitors,1,-0.0111470361051
+Logistic,3,188,A,Presence of unknown visitors,1,0.00103428831836
+Logistic,3,188,B,Presence of unknown visitors,1,0.0120225404964
+Logistic,3,189,A,Presence of unknown visitors,1,-0.00286440828887
+Logistic,3,189,B,Presence of unknown visitors,6,0.0380945460229
+Logistic,3,190,A,Presence of unknown visitors,1,0.0555361729715
+Logistic,3,190,B,Presence of unknown visitors,1,0.0113180370178
+Logistic,3,191,A,Presence of unknown visitors,1,0.108262636293
+Logistic,3,191,B,Presence of unknown visitors,1,0.0286777672736
+Logistic,3,192,A,Presence of unknown visitors,1,-0.00630592399893
+Logistic,3,192,B,Presence of unknown visitors,1,0.0613083511655
+Logistic,3,193,A,Presence of unknown visitors,1,0.0772116876124
+Logistic,3,193,B,Presence of unknown visitors,1,-0.0292585983705
+Logistic,3,194,A,Presence of unknown visitors,1,0.0649619028714
+Logistic,3,194,B,Presence of unknown visitors,2,0.0439690424211
+Logistic,3,195,A,Presence of unknown visitors,1,0.000282588631386
+Logistic,3,195,B,Presence of unknown visitors,1,0.00708574061382
+Logistic,3,196,A,Presence of unknown visitors,2,0.0632998848898
+Logistic,3,196,B,Presence of unknown visitors,1,0.0607908465413
+Logistic,3,197,A,Presence of unknown visitors,1,-0.00674572229494
+Logistic,3,197,B,Presence of unknown visitors,1,0.0841381443429
+Logistic,3,198,A,Presence of unknown visitors,2,0.038871484899
+Logistic,3,198,B,Presence of unknown visitors,1,-0.00335083102439
+Logistic,3,199,A,Presence of unknown visitors,1,0.0805060235086
+Logistic,3,199,B,Presence of unknown visitors,1,0.0420862675805
+Logistic,3,200,A,Presence of unknown visitors,1,0.0242581192499
+Logistic,3,200,B,Presence of unknown visitors,1,0.066286975893
+Logistic,3,201,A,Presence of unknown visitors,2,0.0488265826472
+Logistic,3,201,B,Presence of unknown visitors,2,0.123241383074
+Logistic,3,202,A,Presence of unknown visitors,2,0.0462667448333
+Logistic,3,202,B,Presence of unknown visitors,1,0.0540746510743
+Logistic,3,203,A,Presence of unknown visitors,2,0.109171880846
+Logistic,3,203,B,Presence of unknown visitors,2,0.113631750993
+Logistic,3,204,A,Presence of unknown visitors,2,0.0258515717781
+Logistic,3,204,B,Presence of unknown visitors,3,0.0320512836434
+Logistic,3,205,A,Presence of unknown visitors,2,-0.0231706212701
+Logistic,3,205,B,Presence of unknown visitors,3,0.0224799289138
+Logistic,3,206,A,Presence of unknown visitors,3,0.178483962913
+Logistic,3,206,B,Presence of unknown visitors,3,-0.0161572258514
+Logistic,3,207,A,Presence of unknown visitors,5,0.090707541542
+Logistic,3,207,B,Presence of unknown visitors,6,0.0594122065243
+Logistic,3,208,A,Presence of unknown visitors,13,0.109850448454
+Logistic,3,208,B,Presence of unknown visitors,9,0.133339937573
+Logistic,3,209,A,Social isolation,1,0.110687652558
+Logistic,3,209,B,Social isolation,1,0.0401586692511
+Logistic,3,210,A,Social isolation,1,0.076306565899
+Logistic,3,210,B,Social isolation,1,0.0362162344166
+Logistic,3,211,A,Social isolation,1,-0.00047336924441
+Logistic,3,211,B,Social isolation,1,0.0041698870218
+Logistic,3,212,A,Social isolation,1,0.155091555927
+Logistic,3,212,B,Social isolation,1,0.0419832517124
+Logistic,3,213,A,Social isolation,1,0.16994557096
+Logistic,3,213,B,Social isolation,2,-0.0371243550167
+Logistic,3,214,A,Social isolation,1,0.0314683076209
+Logistic,3,214,B,Social isolation,2,0.25278874359
+Logistic,3,215,A,Social isolation,4,0.467502614152
+Logistic,3,215,B,Social isolation,2,0.666855647449
+Forest,3,0,A,Feed distribution,1,-0.0151569590022
+Forest,3,0,B,Feed distribution,2,0.00499389233209
+Forest,3,1,A,Feed distribution,1,0.0217532195338
+Forest,3,1,B,Feed distribution,1,0.0406245726435
+Forest,3,2,A,Feed distribution,1,0.00862631712922
+Forest,3,2,B,Feed distribution,1,-0.0192029909826
+Forest,3,3,A,Feed distribution,1,-0.00502991893841
+Forest,3,3,B,Feed distribution,1,0.0107387844565
+Forest,3,4,A,Feed distribution,1,0.0341597225643
+Forest,3,4,B,Feed distribution,1,0.0242225398348
+Forest,3,5,A,Feed distribution,1,0.0552179754275
+Forest,3,5,B,Feed distribution,1,0.0791797929586
+Forest,3,6,A,Feed distribution,1,0.0191376119504
+Forest,3,6,B,Feed distribution,1,0.138895481507
+Forest,3,7,A,Feed distribution,1,0.0103438751871
+Forest,3,7,B,Feed distribution,1,0.0495693089326
+Forest,3,8,A,Feed distribution,1,0.137279961302
+Forest,3,8,B,Feed distribution,1,-0.0551504678438
+Forest,3,9,A,Feed distribution,2,-0.00791309251759
+Forest,3,9,B,Feed distribution,1,0.265741795851
+Forest,3,10,A,Feed distribution,1,-0.0349971635581
+Forest,3,10,B,Feed distribution,1,0.00157134005507
+Forest,3,11,A,Feed distribution,1,0.0692771024109
+Forest,3,11,B,Feed distribution,1,0.0200863573157
+Forest,3,12,A,Feed distribution,1,0.0424467747642
+Forest,3,12,B,Feed distribution,1,0.0231758388733
+Forest,3,13,A,Feed distribution,1,-0.054525331207
+Forest,3,13,B,Feed distribution,1,-0.00268853416956
+Forest,3,14,A,Feed distribution,1,0.0111117073346
+Forest,3,14,B,Feed distribution,1,0.0566263423559
+Forest,3,15,A,Feed distribution,1,0.148851400806
+Forest,3,15,B,Feed distribution,1,0.0498993969282
+Forest,3,16,A,Feed distribution,1,0.00341168866628
+Forest,3,16,B,Feed distribution,1,0.0277057032198
+Forest,3,17,A,Feed distribution,1,0.00539464737031
+Forest,3,17,B,Feed distribution,1,-0.0214982572048
+Forest,3,18,A,Feed distribution,1,-0.00460638803101
+Forest,3,18,B,Feed distribution,2,0.0886152937061
+Forest,3,19,A,Feed distribution,1,0.0516427987542
+Forest,3,19,B,Feed distribution,1,0.0343922994864
+Forest,3,20,A,Feed distribution,1,0.19845003635
+Forest,3,20,B,Feed distribution,2,0.0576395306435
+Forest,3,21,A,Feed distribution,2,0.132412656683
+Forest,3,21,B,Feed distribution,1,-0.00857477558876
+Forest,3,22,A,Feed distribution,1,0.0897910604738
+Forest,3,22,B,Feed distribution,1,0.00952258105078
+Forest,3,23,A,Feed distribution,1,0.09103546729
+Forest,3,23,B,Feed distribution,2,-0.019612505227
+Forest,3,24,A,Feed distribution,1,0.0513456091937
+Forest,3,24,B,Feed distribution,1,-0.0262098832653
+Forest,3,25,A,Feed distribution,2,0.0765955484683
+Forest,3,25,B,Feed distribution,3,-0.0133667463211
+Forest,3,26,A,Feed distribution,1,-0.00276388579563
+Forest,3,26,B,Feed distribution,1,0.0899366209478
+Forest,3,27,A,Feed distribution,1,0.0911954654839
+Forest,3,27,B,Feed distribution,1,0.0131921790893
+Forest,3,28,A,Feed distribution,1,0.0476252775579
+Forest,3,28,B,Feed distribution,2,0.0444077126239
+Forest,3,29,A,Feed distribution,2,0.429089629893
+Forest,3,29,B,Feed distribution,2,-0.0446520266511
+Forest,3,30,A,Feed distribution,1,0.144189065954
+Forest,3,30,B,Feed distribution,1,0.0608087806415
+Forest,3,31,A,Feed distribution,2,0.0384907690965
+Forest,3,31,B,Feed distribution,1,0.131468033111
+Forest,3,32,A,Feed distribution,2,0.111192946071
+Forest,3,32,B,Feed distribution,3,0.112673530495
+Forest,3,33,A,Feed distribution,2,0.0564576322001
+Forest,3,33,B,Feed distribution,1,0.0397510310276
+Forest,3,34,A,Feed distribution,3,-0.0105742688026
+Forest,3,34,B,Feed distribution,2,0.420280430698
+Forest,3,35,A,Feed distribution,2,0.094331779104
+Forest,3,35,B,Feed distribution,2,0.104046422996
+Forest,3,36,A,Feed distribution,2,-0.0211884071399
+Forest,3,36,B,Feed distribution,2,0.0869887909689
+Forest,3,37,A,Feed distribution,3,0.315040793144
+Forest,3,37,B,Feed distribution,3,0.0509719185198
+Forest,3,38,A,Feed distribution,3,0.0344127138446
+Forest,3,38,B,Feed distribution,3,0.102419976757
+Forest,3,39,A,Feed distribution,5,0.0874368947327
+Forest,3,39,B,Feed distribution,4,0.0459419213851
+Forest,3,40,A,Feed distribution,4,0.295678198175
+Forest,3,40,B,Feed distribution,5,0.180091955851
+Forest,3,41,A,Feed distribution,8,0.0470360596432
+Forest,3,41,B,Feed distribution,3,0.0708552111255
+Forest,3,42,A,Feed distribution,4,0.125970030505
+Forest,3,42,B,Feed distribution,4,0.107101473667
+Forest,3,43,A,Heat,1,-0.00745494617855
+Forest,3,43,B,Heat,1,0.00369398113663
+Forest,3,44,A,Heat,1,0.0294973174389
+Forest,3,44,B,Heat,1,-0.0283195152966
+Forest,3,45,A,Heat,1,0.0336917131469
+Forest,3,45,B,Heat,1,0.0274647141705
+Forest,3,46,A,Heat,1,-0.0118553117707
+Forest,3,46,B,Heat,1,-0.000352867861682
+Forest,3,47,A,Heat,1,0.00906612430722
+Forest,3,47,B,Heat,1,0.0121414097311
+Forest,3,48,A,Heat,1,0.0380048026127
+Forest,3,48,B,Heat,1,-0.0384917964002
+Forest,3,49,A,Heat,1,-0.00250842137746
+Forest,3,49,B,Heat,1,0.0110416558061
+Forest,3,50,A,Heat,1,-0.0135655102407
+Forest,3,50,B,Heat,1,0.0355064503417
+Forest,3,51,A,Heat,1,0.0521545825954
+Forest,3,51,B,Heat,3,0.0301265245699
+Forest,3,52,A,Heat,1,0.00988568962408
+Forest,3,52,B,Heat,1,-0.0790010172551
+Forest,3,53,A,Heat,1,0.026677555296
+Forest,3,53,B,Heat,1,-0.015887207129
+Forest,3,54,A,Heat,1,-0.00462186030843
+Forest,3,54,B,Heat,1,0.0401694240725
+Forest,3,55,A,Heat,1,-0.00635796549796
+Forest,3,55,B,Heat,1,0.055292753482
+Forest,3,56,A,Heat,1,0.0051318585046
+Forest,3,56,B,Heat,1,0.026369216563
+Forest,3,57,A,Heat,2,0.039883913635
+Forest,3,57,B,Heat,1,-0.0144485631846
+Forest,3,58,A,Heat,1,-0.000181647124491
+Forest,3,58,B,Heat,1,0.0530362281738
+Forest,3,59,A,Heat,1,-0.0130768812485
+Forest,3,59,B,Heat,1,0.42361911592
+Forest,3,60,A,Heat,1,0.0148768283288
+Forest,3,60,B,Heat,1,0.0343248915254
+Forest,3,61,A,Heat,1,0.0625475099446
+Forest,3,61,B,Heat,1,-0.00684764174745
+Forest,3,62,A,Heat,5,0.00122100460643
+Forest,3,62,B,Heat,1,0.00669215023486
+Forest,3,63,A,Heat,1,0.0694066873301
+Forest,3,63,B,Heat,2,-0.0169080540649
+Forest,3,64,A,Heat,1,0.104973662437
+Forest,3,64,B,Heat,1,0.059946859331
+Forest,3,65,A,Heat,2,0.0842019719644
+Forest,3,65,B,Heat,1,-0.0162655646891
+Forest,3,66,A,Heat,1,0.0493370074495
+Forest,3,66,B,Heat,1,0.00564278024915
+Forest,3,67,A,Heat,1,0.0655700441455
+Forest,3,67,B,Heat,2,0.0622316273876
+Forest,3,68,A,Heat,2,-0.00681717508268
+Forest,3,68,B,Heat,1,0.0893583372429
+Forest,3,69,A,Heat,2,0.00620160813098
+Forest,3,69,B,Heat,1,-0.0119266775376
+Forest,3,70,A,Heat,1,0.0248021200282
+Forest,3,70,B,Heat,2,0.172846895708
+Forest,3,71,A,Heat,2,0.0742525125284
+Forest,3,71,B,Heat,3,0.0235168246248
+Forest,3,72,A,Heat,1,-0.0103448226356
+Forest,3,72,B,Heat,3,0.00363734192847
+Forest,3,73,A,Heat,2,0.022205570567
+Forest,3,73,B,Heat,1,-0.0204919373135
+Forest,3,74,A,Heat,1,0.0196743428221
+Forest,3,74,B,Heat,2,0.00524991352739
+Forest,3,75,A,Heat,2,0.0245072624357
+Forest,3,75,B,Heat,2,0.0882073592335
+Forest,3,76,A,Heat,2,0.0110303493399
+Forest,3,76,B,Heat,2,0.154302917163
+Forest,3,77,A,Heat,2,0.0372287735867
+Forest,3,77,B,Heat,4,0.0243055011084
+Forest,3,78,A,Heat,2,0.00902528723034
+Forest,3,78,B,Heat,2,-0.00577756364349
+Forest,3,79,A,Heat,1,-0.0302530539654
+Forest,3,79,B,Heat,1,0.0744023317104
+Forest,3,80,A,Heat,3,-0.00796819448511
+Forest,3,80,B,Heat,2,0.158440431369
+Forest,3,81,A,Heat,2,0.018395290601
+Forest,3,81,B,Heat,3,0.0219301657765
+Forest,3,82,A,Heat,2,0.131752882123
+Forest,3,82,B,Heat,3,0.0574331203005
+Forest,3,83,A,Heat,3,-0.00198868104347
+Forest,3,83,B,Heat,3,-0.00858052569157
+Forest,3,84,A,Heat,3,0.0219436097576
+Forest,3,84,B,Heat,2,-0.00106169523908
+Forest,3,85,A,Heat,3,0.0525950931653
+Forest,3,85,B,Heat,3,0.0231352249723
+Forest,3,86,A,Heat,4,0.069593468986
+Forest,3,86,B,Heat,3,0.0523130105216
+Forest,3,87,A,Heat,4,0.0467661096517
+Forest,3,87,B,Heat,3,0.079623730188
+Forest,3,88,A,Heat,4,0.0415676127216
+Forest,3,88,B,Heat,3,0.0490960547946
+Forest,3,89,A,Heat,3,0.0743125317913
+Forest,3,89,B,Heat,3,-0.0313134573726
+Forest,3,90,A,Heat,5,0.0330772191109
+Forest,3,90,B,Heat,6,0.0376590458128
+Forest,3,91,A,Heat,4,0.0122335798105
+Forest,3,91,B,Heat,3,0.158763641799
+Forest,3,92,A,Heat,4,0.0839772459855
+Forest,3,92,B,Heat,4,0.026110439775
+Forest,3,93,A,Heat,4,0.00461815184742
+Forest,3,93,B,Heat,3,0.00747094039432
+Forest,3,94,A,Heat,6,0.0394068198908
+Forest,3,94,B,Heat,5,-0.00272446339002
+Forest,3,95,A,Heat,5,0.10401474457
+Forest,3,95,B,Heat,5,0.0111593743503
+Forest,3,96,A,Heat,6,0.016555417408
+Forest,3,96,B,Heat,8,0.0846679664082
+Forest,3,97,A,Injury or death,1,-0.108302145488
+Forest,3,97,B,Injury or death,1,-9.50794161764e-05
+Forest,3,98,A,Injury or death,1,0.00028172310801
+Forest,3,98,B,Injury or death,1,-0.0279772754621
+Forest,3,99,A,Injury or death,1,0.000315653730216
+Forest,3,99,B,Injury or death,1,0.193637292082
+Forest,3,100,A,Injury or death,1,0.000239643150803
+Forest,3,100,B,Injury or death,1,0.0208612316026
+Forest,3,101,A,Injury or death,1,0.00286163303372
+Forest,3,101,B,Injury or death,1,0.00177010387235
+Forest,3,102,A,Injury or death,1,0.000892026351892
+Forest,3,102,B,Injury or death,1,0.0353646661979
+Forest,3,103,A,Injury or death,1,0.0699525912847
+Forest,3,103,B,Injury or death,1,-0.0127187977177
+Forest,3,104,A,Injury or death,1,-0.00462043149403
+Forest,3,104,B,Injury or death,2,0.00250995437816
+Forest,3,105,A,Injury or death,1,0.00438786039851
+Forest,3,105,B,Injury or death,1,-0.0013715482224
+Forest,3,106,A,Injury or death,1,-6.13508406142e-05
+Forest,3,106,B,Injury or death,1,-0.000472271283741
+Forest,3,107,A,Injury or death,3,0.020234861869
+Forest,3,107,B,Injury or death,2,0.121968573306
+Forest,3,108,A,Injury or death,1,0.0656168398799
+Forest,3,108,B,Injury or death,1,0.0792152687652
+Forest,3,109,A,Injury or death,1,-0.0016807294219
+Forest,3,109,B,Injury or death,1,0.0164929287266
+Forest,3,110,A,Injury or death,2,0.000262727024803
+Forest,3,110,B,Injury or death,2,-0.0193059422388
+Forest,3,111,A,Mother-kid reunion,1,-0.00702964613689
+Forest,3,111,B,Mother-kid reunion,1,-0.0219281161265
+Forest,3,112,A,Mother-kid reunion,1,-0.0602683802286
+Forest,3,112,B,Mother-kid reunion,1,-0.0455304496352
+Forest,3,113,A,Mother-kid reunion,1,0.054008218592
+Forest,3,113,B,Mother-kid reunion,1,-0.013546791344
+Forest,3,114,A,Mother-kid reunion,1,-0.0320122536868
+Forest,3,114,B,Mother-kid reunion,1,0.00235693900649
+Forest,3,115,A,Mother-kid reunion,1,0.0864125766442
+Forest,3,115,B,Mother-kid reunion,1,-0.0508486157607
+Forest,3,116,A,Mother-kid reunion,1,-0.0094679914886
+Forest,3,116,B,Mother-kid reunion,1,0.0118409602549
+Forest,3,117,A,Mother-kid reunion,1,0.0173144621895
+Forest,3,117,B,Mother-kid reunion,1,-0.0266199097616
+Forest,3,118,A,Mother-kid reunion,1,0.127408244547
+Forest,3,118,B,Mother-kid reunion,1,0.0263745130187
+Forest,3,119,A,Mother-kid reunion,1,0.0638426188192
+Forest,3,119,B,Mother-kid reunion,2,0.0506368632787
+Forest,3,120,A,Mother-kid reunion,1,0.12277600791
+Forest,3,120,B,Mother-kid reunion,1,-0.0288740350465
+Forest,3,121,A,Mother-kid reunion,1,0.0886159450484
+Forest,3,121,B,Mother-kid reunion,1,0.340376287447
+Forest,3,122,A,Mother-kid reunion,2,-0.00864433091036
+Forest,3,122,B,Mother-kid reunion,1,0.136289569581
+Forest,3,123,A,Mother-kid reunion,1,0.0386265340744
+Forest,3,123,B,Mother-kid reunion,1,0.0522553993128
+Forest,3,124,A,Mother-kid reunion,3,0.0300988576215
+Forest,3,124,B,Mother-kid reunion,1,0.0470450911756
+Forest,3,125,A,Mother-kid reunion,2,0.0656834634179
+Forest,3,125,B,Mother-kid reunion,3,0.0244036428459
+Forest,3,126,A,Mother-kid reunion,1,0.0543815399275
+Forest,3,126,B,Mother-kid reunion,2,-0.0332752812386
+Forest,3,127,A,Mother-kid reunion,1,0.0912907203699
+Forest,3,127,B,Mother-kid reunion,1,0.0669107979324
+Forest,3,128,A,Mother-kid reunion,3,0.0965956594528
+Forest,3,128,B,Mother-kid reunion,2,0.0821031604714
+Forest,3,129,A,Mother-kid reunion,2,0.205633303161
+Forest,3,129,B,Mother-kid reunion,2,-0.0211367966392
+Forest,3,130,A,Mother-kid reunion,3,0.0338199486381
+Forest,3,130,B,Mother-kid reunion,2,0.105814263308
+Forest,3,131,A,Mother-kid reunion,4,0.218863335784
+Forest,3,131,B,Mother-kid reunion,2,0.181456075222
+Forest,3,132,A,Mother-kid reunion,2,0.0688924577805
+Forest,3,132,B,Mother-kid reunion,3,0.0300958421092
+Forest,3,133,A,Mother-kid reunion,4,0.0764532422096
+Forest,3,133,B,Mother-kid reunion,3,0.109123385314
+Forest,3,134,A,Mother-kid reunion,4,0.0657964566361
+Forest,3,134,B,Mother-kid reunion,4,0.0708265353941
+Forest,3,135,A,Mother-kid reunion,5,0.165914060808
+Forest,3,135,B,Mother-kid reunion,7,0.0850677112421
+Forest,3,136,A,Mother-kid separation,1,-0.00533058308699
+Forest,3,136,B,Mother-kid separation,1,-0.0342784941407
+Forest,3,137,A,Mother-kid separation,1,0.00542136109443
+Forest,3,137,B,Mother-kid separation,1,0.0571505453774
+Forest,3,138,A,Mother-kid separation,1,0.0225399407035
+Forest,3,138,B,Mother-kid separation,1,0.0262501657904
+Forest,3,139,A,Mother-kid separation,1,0.155558519753
+Forest,3,139,B,Mother-kid separation,1,0.0381311240137
+Forest,3,140,A,Mother-kid separation,1,0.0244346037521
+Forest,3,140,B,Mother-kid separation,1,-0.0231384823071
+Forest,3,141,A,Mother-kid separation,1,0.0210177030009
+Forest,3,141,B,Mother-kid separation,1,-0.0562920038492
+Forest,3,142,A,Mother-kid separation,1,0.00963929841301
+Forest,3,142,B,Mother-kid separation,1,0.193797527698
+Forest,3,143,A,Mother-kid separation,1,0.139976845545
+Forest,3,143,B,Mother-kid separation,1,0.0788680026481
+Forest,3,144,A,Mother-kid separation,1,0.183079855899
+Forest,3,144,B,Mother-kid separation,2,0.148261957651
+Forest,3,145,A,Mother-kid separation,1,0.13648251318
+Forest,3,145,B,Mother-kid separation,1,0.416896846991
+Forest,3,146,A,Mother-kid separation,1,0.0648050631601
+Forest,3,146,B,Mother-kid separation,2,0.0216100390825
+Forest,3,147,A,Mother-kid separation,1,0.0793954630298
+Forest,3,147,B,Mother-kid separation,1,0.190199518042
+Forest,3,148,A,Mother-kid separation,1,0.140294320495
+Forest,3,148,B,Mother-kid separation,2,0.227685098049
+Forest,3,149,A,Mother-kid separation,2,0.144677739476
+Forest,3,149,B,Mother-kid separation,1,0.125288573614
+Forest,3,150,A,Mother-kid separation,2,0.0594507900034
+Forest,3,150,B,Mother-kid separation,1,0.112941061421
+Forest,3,151,A,Mother-kid separation,3,0.291785006995
+Forest,3,151,B,Mother-kid separation,2,0.176699579022
+Forest,3,152,A,Parturition,1,0.0143653356469
+Forest,3,152,B,Parturition,1,0.0509507764772
+Forest,3,153,A,Parturition,1,0.0409488990489
+Forest,3,153,B,Parturition,1,0.0637957584425
+Forest,3,154,A,Parturition,1,-0.0209055420946
+Forest,3,154,B,Parturition,1,0.0491627280201
+Forest,3,155,A,Parturition,1,0.00238392362855
+Forest,3,155,B,Parturition,1,-0.0093421209252
+Forest,3,156,A,Parturition,1,0.00273892750699
+Forest,3,156,B,Parturition,1,0.235075270058
+Forest,3,157,A,Parturition,1,0.0444553246271
+Forest,3,157,B,Parturition,1,0.114320603877
+Forest,3,158,A,Parturition,1,0.110765799892
+Forest,3,158,B,Parturition,1,-0.0124785466841
+Forest,3,159,A,Parturition,1,0.0114728898132
+Forest,3,159,B,Parturition,1,0.000623482958894
+Forest,3,160,A,Parturition,1,-0.0274759611162
+Forest,3,160,B,Parturition,1,0.014375949465
+Forest,3,161,A,Parturition,1,0.0802471596129
+Forest,3,161,B,Parturition,1,0.0478123803201
+Forest,3,162,A,Parturition,1,-0.0239173059434
+Forest,3,162,B,Parturition,1,-0.00828174294903
+Forest,3,163,A,Parturition,1,0.0310854661073
+Forest,3,163,B,Parturition,1,-0.0102867358534
+Forest,3,164,A,Parturition,1,0.068318583945
+Forest,3,164,B,Parturition,1,0.0827291382465
+Forest,3,165,A,Parturition,1,0.135362574633
+Forest,3,165,B,Parturition,1,-0.0187711553568
+Forest,3,166,A,Parturition,1,0.274264397646
+Forest,3,166,B,Parturition,1,0.0239801897265
+Forest,3,167,A,Parturition,1,0.0228819101818
+Forest,3,167,B,Parturition,2,0.0347615082147
+Forest,3,168,A,Parturition,1,-0.0295472156032
+Forest,3,168,B,Parturition,1,0.0345995394299
+Forest,3,169,A,Parturition,1,0.0670092709294
+Forest,3,169,B,Parturition,1,0.0625985928793
+Forest,3,170,A,Parturition,2,0.0559805089459
+Forest,3,170,B,Parturition,1,0.0149827566941
+Forest,3,171,A,Parturition,2,0.0474556003405
+Forest,3,171,B,Parturition,1,0.332713300066
+Forest,3,172,A,Parturition,1,0.134002394169
+Forest,3,172,B,Parturition,1,0.183256276093
+Forest,3,173,A,Parturition,1,-0.00913467922001
+Forest,3,173,B,Parturition,1,0.059324372393
+Forest,3,174,A,Parturition,1,0.138930925892
+Forest,3,174,B,Parturition,1,0.156963142525
+Forest,3,175,A,Parturition,1,0.0104093725904
+Forest,3,175,B,Parturition,2,0.0662093449432
+Forest,3,176,A,Parturition,1,0.0883081836765
+Forest,3,176,B,Parturition,1,0.358304359989
+Forest,3,177,A,Parturition,2,0.0151548180531
+Forest,3,177,B,Parturition,1,0.158243117847
+Forest,3,178,A,Parturition,1,0.0462370751249
+Forest,3,178,B,Parturition,1,0.100127086233
+Forest,3,179,A,Parturition,1,0.0204551355056
+Forest,3,179,B,Parturition,2,0.412912034458
+Forest,3,180,A,Parturition,2,0.119209044956
+Forest,3,180,B,Parturition,2,0.105233221475
+Forest,3,181,A,Parturition,2,0.00888788871865
+Forest,3,181,B,Parturition,2,0.238292210598
+Forest,3,182,A,Parturition,2,0.0605915032104
+Forest,3,182,B,Parturition,1,-0.10578144376
+Forest,3,183,A,Parturition,3,0.173219578104
+Forest,3,183,B,Parturition,2,0.374493384402
+Forest,3,184,A,Parturition,4,0.0428640854995
+Forest,3,184,B,Parturition,2,0.222682828483
+Forest,3,185,A,Parturition,4,0.0323830397354
+Forest,3,185,B,Parturition,2,0.0350490855508
+Forest,3,186,A,Presence of unknown visitors,1,-0.00827171040438
+Forest,3,186,B,Presence of unknown visitors,1,-0.0233158109533
+Forest,3,187,A,Presence of unknown visitors,1,0.0182605361759
+Forest,3,187,B,Presence of unknown visitors,1,-0.0520954120372
+Forest,3,188,A,Presence of unknown visitors,1,-0.033488636676
+Forest,3,188,B,Presence of unknown visitors,1,-0.0137333899903
+Forest,3,189,A,Presence of unknown visitors,1,0.283272943493
+Forest,3,189,B,Presence of unknown visitors,6,0.0819284874613
+Forest,3,190,A,Presence of unknown visitors,1,0.0606146415415
+Forest,3,190,B,Presence of unknown visitors,1,0.00694441258074
+Forest,3,191,A,Presence of unknown visitors,1,0.130641394913
+Forest,3,191,B,Presence of unknown visitors,1,0.0555736693005
+Forest,3,192,A,Presence of unknown visitors,1,-0.00899437400064
+Forest,3,192,B,Presence of unknown visitors,1,0.026861820648
+Forest,3,193,A,Presence of unknown visitors,1,0.0612537224365
+Forest,3,193,B,Presence of unknown visitors,1,0.0810407735173
+Forest,3,194,A,Presence of unknown visitors,1,0.210488862188
+Forest,3,194,B,Presence of unknown visitors,2,0.0400737843845
+Forest,3,195,A,Presence of unknown visitors,1,0.0354272264922
+Forest,3,195,B,Presence of unknown visitors,1,0.0287631916053
+Forest,3,196,A,Presence of unknown visitors,2,0.0339929424106
+Forest,3,196,B,Presence of unknown visitors,1,0.0384624912696
+Forest,3,197,A,Presence of unknown visitors,1,-0.000346832354795
+Forest,3,197,B,Presence of unknown visitors,1,0.068086430553
+Forest,3,198,A,Presence of unknown visitors,2,0.115667036128
+Forest,3,198,B,Presence of unknown visitors,1,-0.0182138349498
+Forest,3,199,A,Presence of unknown visitors,1,0.168287160548
+Forest,3,199,B,Presence of unknown visitors,1,0.231880478006
+Forest,3,200,A,Presence of unknown visitors,1,0.11887068119
+Forest,3,200,B,Presence of unknown visitors,1,0.131568997205
+Forest,3,201,A,Presence of unknown visitors,2,0.136033123294
+Forest,3,201,B,Presence of unknown visitors,2,0.118592892441
+Forest,3,202,A,Presence of unknown visitors,2,0.0220564135183
+Forest,3,202,B,Presence of unknown visitors,1,0.184738500744
+Forest,3,203,A,Presence of unknown visitors,2,0.164778716264
+Forest,3,203,B,Presence of unknown visitors,2,0.151782542427
+Forest,3,204,A,Presence of unknown visitors,2,0.0330650729691
+Forest,3,204,B,Presence of unknown visitors,3,0.0366982252093
+Forest,3,205,A,Presence of unknown visitors,2,0.00309499150555
+Forest,3,205,B,Presence of unknown visitors,3,0.0257079664115
+Forest,3,206,A,Presence of unknown visitors,3,0.114773719951
+Forest,3,206,B,Presence of unknown visitors,3,-0.0196889689306
+Forest,3,207,A,Presence of unknown visitors,5,0.183502752923
+Forest,3,207,B,Presence of unknown visitors,6,0.227581353504
+Forest,3,208,A,Presence of unknown visitors,13,0.212109509404
+Forest,3,208,B,Presence of unknown visitors,9,0.264694306608
+Forest,3,209,A,Social isolation,1,0.0802061935854
+Forest,3,209,B,Social isolation,1,-0.0223248038573
+Forest,3,210,A,Social isolation,1,0.113197969931
+Forest,3,210,B,Social isolation,1,-0.0211141472657
+Forest,3,211,A,Social isolation,1,0.0644543710485
+Forest,3,211,B,Social isolation,1,0.0911088405096
+Forest,3,212,A,Social isolation,1,0.240261741792
+Forest,3,212,B,Social isolation,1,-0.0902683462772
+Forest,3,213,A,Social isolation,1,0.467685814554
+Forest,3,213,B,Social isolation,2,-0.121770328507
+Forest,3,214,A,Social isolation,1,0.257101937979
+Forest,3,214,B,Social isolation,2,0.282799342139
+Forest,3,215,A,Social isolation,4,0.320020100619
+Forest,3,215,B,Social isolation,2,0.481006690302

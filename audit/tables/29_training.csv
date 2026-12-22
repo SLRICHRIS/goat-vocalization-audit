@@ -1,0 +1,96 @@
+task,case,train_species,species_count,train_calls,train_animals,test_animals,test_calls
+Cow/cattle,species,Goat|Horse|Pig|Przewalski's horse|Sheep|Wild boar,6,1554,86,18,593
+Cow/cattle,family,Horse|Pig|Przewalski's horse|Wild boar,4,932,54,18,593
+Cow/cattle,opposite,Przewalski's horse|Wild boar,2,221,16,18,593
+Cow/cattle,species_without_goat,Horse|Pig|Przewalski's horse|Sheep|Wild boar,5,1213,73,18,593
+Cow/cattle,family_without_goat,Horse|Pig|Przewalski's horse|Wild boar,4,932,54,18,593
+Cow/cattle,matched_00,Goat|Horse|Pig|Przewalski's horse,4,1084,55,18,593
+Cow/cattle,matched_01,Goat|Horse|Pig|Sheep,4,1333,70,18,593
+Cow/cattle,matched_02,Goat|Horse|Pig|Wild boar,4,1241,63,18,593
+Cow/cattle,matched_03,Goat|Horse|Przewalski's horse|Sheep,4,849,48,18,593
+Cow/cattle,matched_04,Goat|Horse|Przewalski's horse|Wild boar,4,757,41,18,593
+Cow/cattle,matched_05,Goat|Horse|Sheep|Wild boar,4,1006,56,18,593
+Cow/cattle,matched_06,Goat|Pig|Przewalski's horse|Sheep,4,1170,62,18,593
+Cow/cattle,matched_07,Goat|Pig|Przewalski's horse|Wild boar,4,1078,55,18,593
+Cow/cattle,matched_08,Goat|Pig|Sheep|Wild boar,4,1327,70,18,593
+Cow/cattle,matched_09,Goat|Przewalski's horse|Sheep|Wild boar,4,843,48,18,593
+Cow/cattle,matched_10,Horse|Pig|Przewalski's horse|Sheep,4,1024,61,18,593
+Cow/cattle,matched_11,Horse|Pig|Sheep|Wild boar,4,1181,69,18,593
+Cow/cattle,matched_12,Horse|Przewalski's horse|Sheep|Wild boar,4,697,47,18,593
+Cow/cattle,matched_13,Pig|Przewalski's horse|Sheep|Wild boar,4,1018,61,18,593
+Goat,species,Cow/cattle|Horse|Pig|Przewalski's horse|Sheep|Wild boar,6,1806,91,13,341
+Goat,family,Horse|Pig|Przewalski's horse|Wild boar,4,932,54,13,341
+Goat,opposite,Przewalski's horse|Wild boar,2,221,16,13,341
+Goat,matched_00,Cow/cattle|Horse|Pig|Przewalski's horse,4,1336,60,13,341
+Goat,matched_01,Cow/cattle|Horse|Pig|Sheep,4,1585,75,13,341
+Goat,matched_02,Cow/cattle|Horse|Pig|Wild boar,4,1493,68,13,341
+Goat,matched_03,Cow/cattle|Horse|Przewalski's horse|Sheep,4,1101,53,13,341
+Goat,matched_04,Cow/cattle|Horse|Przewalski's horse|Wild boar,4,1009,46,13,341
+Goat,matched_05,Cow/cattle|Horse|Sheep|Wild boar,4,1258,61,13,341
+Goat,matched_06,Cow/cattle|Pig|Przewalski's horse|Sheep,4,1422,67,13,341
+Goat,matched_07,Cow/cattle|Pig|Przewalski's horse|Wild boar,4,1330,60,13,341
+Goat,matched_08,Cow/cattle|Pig|Sheep|Wild boar,4,1579,75,13,341
+Goat,matched_09,Cow/cattle|Przewalski's horse|Sheep|Wild boar,4,1095,53,13,341
+Goat,matched_10,Horse|Pig|Przewalski's horse|Sheep,4,1024,61,13,341
+Goat,matched_11,Horse|Pig|Sheep|Wild boar,4,1181,69,13,341
+Goat,matched_12,Horse|Przewalski's horse|Sheep|Wild boar,4,697,47,13,341
+Goat,matched_13,Pig|Przewalski's horse|Sheep|Wild boar,4,1018,61,13,341
+Horse,species,Cow/cattle|Goat|Pig|Przewalski's horse|Sheep|Wild boar,6,1952,92,12,195
+Horse,family,Cow/cattle|Goat|Pig|Sheep|Wild boar,5,1920,88,12,195
+Horse,opposite,Przewalski's horse|Wild boar,2,221,16,12,195
+Horse,species_without_goat,Cow/cattle|Pig|Przewalski's horse|Sheep|Wild boar,5,1611,79,12,195
+Horse,family_without_goat,Cow/cattle|Pig|Sheep|Wild boar,4,1579,75,12,195
+Horse,matched_00,Cow/cattle|Goat|Pig|Przewalski's horse|Sheep,5,1763,80,12,195
+Horse,matched_01,Cow/cattle|Goat|Pig|Przewalski's horse|Wild boar,5,1671,73,12,195
+Horse,matched_02,Cow/cattle|Goat|Przewalski's horse|Sheep|Wild boar,5,1436,66,12,195
+Horse,matched_03,Cow/cattle|Pig|Przewalski's horse|Sheep|Wild boar,5,1611,79,12,195
+Horse,matched_04,Goat|Pig|Przewalski's horse|Sheep|Wild boar,5,1359,74,12,195
+Pig,species,Cow/cattle|Goat|Horse|Przewalski's horse|Sheep|Wild boar,6,1631,78,26,516
+Pig,family,Cow/cattle|Goat|Horse|Przewalski's horse|Sheep,5,1442,66,26,516
+Pig,opposite,Przewalski's horse|Wild boar,2,221,16,26,516
+Pig,species_without_goat,Cow/cattle|Horse|Przewalski's horse|Sheep|Wild boar,5,1290,65,26,516
+Pig,family_without_goat,Cow/cattle|Horse|Przewalski's horse|Sheep,4,1101,53,26,516
+Pig,matched_00,Cow/cattle|Goat|Horse|Przewalski's horse|Wild boar,5,1350,59,26,516
+Pig,matched_01,Cow/cattle|Goat|Horse|Sheep|Wild boar,5,1599,74,26,516
+Pig,matched_02,Cow/cattle|Goat|Przewalski's horse|Sheep|Wild boar,5,1436,66,26,516
+Pig,matched_03,Cow/cattle|Horse|Przewalski's horse|Sheep|Wild boar,5,1290,65,26,516
+Pig,matched_04,Goat|Horse|Przewalski's horse|Sheep|Wild boar,5,1038,60,26,516
+Przewalski's horse,species,Cow/cattle|Goat|Horse|Pig|Sheep|Wild boar,6,2115,100,4,32
+Przewalski's horse,family,Cow/cattle|Goat|Pig|Sheep|Wild boar,5,1920,88,4,32
+Przewalski's horse,opposite,Cow/cattle|Goat|Horse|Pig|Sheep,5,1926,88,4,32
+Przewalski's horse,species_without_goat,Cow/cattle|Horse|Pig|Sheep|Wild boar,5,1774,87,4,32
+Przewalski's horse,family_without_goat,Cow/cattle|Pig|Sheep|Wild boar,4,1579,75,4,32
+Przewalski's horse,matched_00,Cow/cattle|Goat|Horse|Pig|Sheep,5,1926,88,4,32
+Przewalski's horse,matched_01,Cow/cattle|Goat|Horse|Pig|Wild boar,5,1834,81,4,32
+Przewalski's horse,matched_02,Cow/cattle|Goat|Horse|Sheep|Wild boar,5,1599,74,4,32
+Przewalski's horse,matched_03,Cow/cattle|Horse|Pig|Sheep|Wild boar,5,1774,87,4,32
+Przewalski's horse,matched_04,Goat|Horse|Pig|Sheep|Wild boar,5,1522,82,4,32
+Sheep,species,Cow/cattle|Goat|Horse|Pig|Przewalski's horse|Wild boar,6,1866,85,19,281
+Sheep,family,Horse|Pig|Przewalski's horse|Wild boar,4,932,54,19,281
+Sheep,opposite,Przewalski's horse|Wild boar,2,221,16,19,281
+Sheep,species_without_goat,Cow/cattle|Horse|Pig|Przewalski's horse|Wild boar,5,1525,72,19,281
+Sheep,family_without_goat,Horse|Pig|Przewalski's horse|Wild boar,4,932,54,19,281
+Sheep,matched_00,Cow/cattle|Goat|Horse|Pig,4,1645,69,19,281
+Sheep,matched_01,Cow/cattle|Goat|Horse|Przewalski's horse,4,1161,47,19,281
+Sheep,matched_02,Cow/cattle|Goat|Horse|Wild boar,4,1318,55,19,281
+Sheep,matched_03,Cow/cattle|Goat|Pig|Przewalski's horse,4,1482,61,19,281
+Sheep,matched_04,Cow/cattle|Goat|Pig|Wild boar,4,1639,69,19,281
+Sheep,matched_05,Cow/cattle|Goat|Przewalski's horse|Wild boar,4,1155,47,19,281
+Sheep,matched_06,Cow/cattle|Horse|Pig|Przewalski's horse,4,1336,60,19,281
+Sheep,matched_07,Cow/cattle|Horse|Pig|Wild boar,4,1493,68,19,281
+Sheep,matched_08,Cow/cattle|Horse|Przewalski's horse|Wild boar,4,1009,46,19,281
+Sheep,matched_09,Cow/cattle|Pig|Przewalski's horse|Wild boar,4,1330,60,19,281
+Sheep,matched_10,Goat|Horse|Pig|Przewalski's horse,4,1084,55,19,281
+Sheep,matched_11,Goat|Horse|Pig|Wild boar,4,1241,63,19,281
+Sheep,matched_12,Goat|Horse|Przewalski's horse|Wild boar,4,757,41,19,281
+Sheep,matched_13,Goat|Pig|Przewalski's horse|Wild boar,4,1078,55,19,281
+Wild boar,species,Cow/cattle|Goat|Horse|Pig|Przewalski's horse|Sheep,6,1958,92,12,189
+Wild boar,family,Cow/cattle|Goat|Horse|Przewalski's horse|Sheep,5,1442,66,12,189
+Wild boar,opposite,Cow/cattle|Goat|Horse|Pig|Sheep,5,1926,88,12,189
+Wild boar,species_without_goat,Cow/cattle|Horse|Pig|Przewalski's horse|Sheep,5,1617,79,12,189
+Wild boar,family_without_goat,Cow/cattle|Horse|Przewalski's horse|Sheep,4,1101,53,12,189
+Wild boar,matched_00,Cow/cattle|Goat|Horse|Pig|Przewalski's horse,5,1677,73,12,189
+Wild boar,matched_01,Cow/cattle|Goat|Horse|Pig|Sheep,5,1926,88,12,189
+Wild boar,matched_02,Cow/cattle|Goat|Pig|Przewalski's horse|Sheep,5,1763,80,12,189
+Wild boar,matched_03,Cow/cattle|Horse|Pig|Przewalski's horse|Sheep,5,1617,79,12,189
+Wild boar,matched_04,Goat|Horse|Pig|Przewalski's horse|Sheep,5,1365,74,12,189

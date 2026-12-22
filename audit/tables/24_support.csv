@@ -1,0 +1,193 @@
+task,calls,depth_ids,breadth_ids,depth_per_label,breadth_per_label,available,supported
+Cow/cattle,4,1,2,2,1,13,True
+Cow/cattle,8,1,2,4,2,7,True
+Cow/cattle,12,1,2,6,3,4,True
+Cow/cattle,16,1,2,8,4,2,False
+Cow/cattle,8,2,4,2,1,13,True
+Cow/cattle,16,2,4,4,2,7,True
+Cow/cattle,24,2,4,6,3,4,False
+Cow/cattle,32,2,4,8,4,2,False
+Cow/cattle,12,3,6,2,1,13,True
+Cow/cattle,24,3,6,4,2,7,True
+Cow/cattle,36,3,6,6,3,4,False
+Cow/cattle,48,3,6,8,4,2,False
+Cow/cattle,16,4,8,2,1,13,True
+Cow/cattle,32,4,8,4,2,7,False
+Cow/cattle,48,4,8,6,3,4,False
+Cow/cattle,64,4,8,8,4,2,False
+Cow/cattle,24,6,12,2,1,13,True
+Cow/cattle,48,6,12,4,2,7,False
+Cow/cattle,72,6,12,6,3,4,False
+Cow/cattle,96,6,12,8,4,2,False
+Cow/cattle,32,8,16,2,1,13,False
+Cow/cattle,64,8,16,4,2,7,False
+Cow/cattle,96,8,16,6,3,4,False
+Cow/cattle,128,8,16,8,4,2,False
+Goat,4,1,2,2,1,10,True
+Goat,8,1,2,4,2,5,True
+Goat,12,1,2,6,3,2,False
+Goat,16,1,2,8,4,2,False
+Goat,8,2,4,2,1,10,True
+Goat,16,2,4,4,2,5,True
+Goat,24,2,4,6,3,2,False
+Goat,32,2,4,8,4,2,False
+Goat,12,3,6,2,1,10,True
+Goat,24,3,6,4,2,5,False
+Goat,36,3,6,6,3,2,False
+Goat,48,3,6,8,4,2,False
+Goat,16,4,8,2,1,10,True
+Goat,32,4,8,4,2,5,False
+Goat,48,4,8,6,3,2,False
+Goat,64,4,8,8,4,2,False
+Goat,24,6,12,2,1,10,False
+Goat,48,6,12,4,2,5,False
+Goat,72,6,12,6,3,2,False
+Goat,96,6,12,8,4,2,False
+Goat,32,8,16,2,1,10,False
+Goat,64,8,16,4,2,5,False
+Goat,96,8,16,6,3,2,False
+Goat,128,8,16,8,4,2,False
+Horse,4,1,2,2,1,11,True
+Horse,8,1,2,4,2,8,True
+Horse,12,1,2,6,3,2,False
+Horse,16,1,2,8,4,1,False
+Horse,8,2,4,2,1,11,True
+Horse,16,2,4,4,2,8,True
+Horse,24,2,4,6,3,2,False
+Horse,32,2,4,8,4,1,False
+Horse,12,3,6,2,1,11,True
+Horse,24,3,6,4,2,8,True
+Horse,36,3,6,6,3,2,False
+Horse,48,3,6,8,4,1,False
+Horse,16,4,8,2,1,11,True
+Horse,32,4,8,4,2,8,False
+Horse,48,4,8,6,3,2,False
+Horse,64,4,8,8,4,1,False
+Horse,24,6,12,2,1,11,False
+Horse,48,6,12,4,2,8,False
+Horse,72,6,12,6,3,2,False
+Horse,96,6,12,8,4,1,False
+Horse,32,8,16,2,1,11,False
+Horse,64,8,16,4,2,8,False
+Horse,96,8,16,6,3,2,False
+Horse,128,8,16,8,4,1,False
+Pig,4,1,2,2,1,26,True
+Pig,8,1,2,4,2,26,True
+Pig,12,1,2,6,3,26,True
+Pig,16,1,2,8,4,22,True
+Pig,8,2,4,2,1,26,True
+Pig,16,2,4,4,2,26,True
+Pig,24,2,4,6,3,26,True
+Pig,32,2,4,8,4,22,True
+Pig,12,3,6,2,1,26,True
+Pig,24,3,6,4,2,26,True
+Pig,36,3,6,6,3,26,True
+Pig,48,3,6,8,4,22,True
+Pig,16,4,8,2,1,26,True
+Pig,32,4,8,4,2,26,True
+Pig,48,4,8,6,3,26,True
+Pig,64,4,8,8,4,22,True
+Pig,24,6,12,2,1,26,True
+Pig,48,6,12,4,2,26,True
+Pig,72,6,12,6,3,26,True
+Pig,96,6,12,8,4,22,True
+Pig,32,8,16,2,1,26,True
+Pig,64,8,16,4,2,26,True
+Pig,96,8,16,6,3,26,True
+Pig,128,8,16,8,4,22,True
+Przewalski's horse,4,1,2,2,1,3,True
+Przewalski's horse,8,1,2,4,2,1,False
+Przewalski's horse,12,1,2,6,3,0,False
+Przewalski's horse,16,1,2,8,4,0,False
+Przewalski's horse,8,2,4,2,1,3,False
+Przewalski's horse,16,2,4,4,2,1,False
+Przewalski's horse,24,2,4,6,3,0,False
+Przewalski's horse,32,2,4,8,4,0,False
+Przewalski's horse,12,3,6,2,1,3,False
+Przewalski's horse,24,3,6,4,2,1,False
+Przewalski's horse,36,3,6,6,3,0,False
+Przewalski's horse,48,3,6,8,4,0,False
+Przewalski's horse,16,4,8,2,1,3,False
+Przewalski's horse,32,4,8,4,2,1,False
+Przewalski's horse,48,4,8,6,3,0,False
+Przewalski's horse,64,4,8,8,4,0,False
+Przewalski's horse,24,6,12,2,1,3,False
+Przewalski's horse,48,6,12,4,2,1,False
+Przewalski's horse,72,6,12,6,3,0,False
+Przewalski's horse,96,6,12,8,4,0,False
+Przewalski's horse,32,8,16,2,1,3,False
+Przewalski's horse,64,8,16,4,2,1,False
+Przewalski's horse,96,8,16,6,3,0,False
+Przewalski's horse,128,8,16,8,4,0,False
+Sheep,4,1,2,2,1,15,True
+Sheep,8,1,2,4,2,4,True
+Sheep,12,1,2,6,3,1,False
+Sheep,16,1,2,8,4,0,False
+Sheep,8,2,4,2,1,15,True
+Sheep,16,2,4,4,2,4,False
+Sheep,24,2,4,6,3,1,False
+Sheep,32,2,4,8,4,0,False
+Sheep,12,3,6,2,1,15,True
+Sheep,24,3,6,4,2,4,False
+Sheep,36,3,6,6,3,1,False
+Sheep,48,3,6,8,4,0,False
+Sheep,16,4,8,2,1,15,True
+Sheep,32,4,8,4,2,4,False
+Sheep,48,4,8,6,3,1,False
+Sheep,64,4,8,8,4,0,False
+Sheep,24,6,12,2,1,15,True
+Sheep,48,6,12,4,2,4,False
+Sheep,72,6,12,6,3,1,False
+Sheep,96,6,12,8,4,0,False
+Sheep,32,8,16,2,1,15,False
+Sheep,64,8,16,4,2,4,False
+Sheep,96,8,16,6,3,1,False
+Sheep,128,8,16,8,4,0,False
+UK contexts,4,1,2,2,1,6,True
+UK contexts,8,1,2,4,2,3,True
+UK contexts,12,1,2,6,3,2,False
+UK contexts,16,1,2,8,4,1,False
+UK contexts,8,2,4,2,1,6,True
+UK contexts,16,2,4,4,2,3,False
+UK contexts,24,2,4,6,3,2,False
+UK contexts,32,2,4,8,4,1,False
+UK contexts,12,3,6,2,1,6,False
+UK contexts,24,3,6,4,2,3,False
+UK contexts,36,3,6,6,3,2,False
+UK contexts,48,3,6,8,4,1,False
+UK contexts,16,4,8,2,1,6,False
+UK contexts,32,4,8,4,2,3,False
+UK contexts,48,4,8,6,3,2,False
+UK contexts,64,4,8,8,4,1,False
+UK contexts,24,6,12,2,1,6,False
+UK contexts,48,6,12,4,2,3,False
+UK contexts,72,6,12,6,3,2,False
+UK contexts,96,6,12,8,4,1,False
+UK contexts,32,8,16,2,1,6,False
+UK contexts,64,8,16,4,2,3,False
+UK contexts,96,8,16,6,3,2,False
+UK contexts,128,8,16,8,4,1,False
+Wild boar,4,1,2,2,1,12,True
+Wild boar,8,1,2,4,2,9,True
+Wild boar,12,1,2,6,3,7,True
+Wild boar,16,1,2,8,4,5,True
+Wild boar,8,2,4,2,1,12,True
+Wild boar,16,2,4,4,2,9,True
+Wild boar,24,2,4,6,3,7,True
+Wild boar,32,2,4,8,4,5,True
+Wild boar,12,3,6,2,1,12,True
+Wild boar,24,3,6,4,2,9,True
+Wild boar,36,3,6,6,3,7,True
+Wild boar,48,3,6,8,4,5,False
+Wild boar,16,4,8,2,1,12,True
+Wild boar,32,4,8,4,2,9,True
+Wild boar,48,4,8,6,3,7,False
+Wild boar,64,4,8,8,4,5,False
+Wild boar,24,6,12,2,1,12,False
+Wild boar,48,6,12,4,2,9,False
+Wild boar,72,6,12,6,3,7,False
+Wild boar,96,6,12,8,4,5,False
+Wild boar,32,8,16,2,1,12,False
+Wild boar,64,8,16,4,2,9,False
+Wild boar,96,8,16,6,3,7,False
+Wild boar,128,8,16,8,4,5,False

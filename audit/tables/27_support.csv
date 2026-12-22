@@ -1,0 +1,513 @@
+task,draw,copies_99030,n_missing,missing_in,max_train_count_gap
+UK paired,0,1,0,,20
+UK paired,1,0,2,file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,2,1,0,,10
+UK paired,3,1,0,,19
+UK paired,4,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,13
+UK paired,5,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,17
+UK paired,6,1,0,,12
+UK paired,7,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,17
+UK paired,8,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,9,1,0,,7
+UK paired,10,1,0,,7
+UK paired,11,2,0,,11
+UK paired,12,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,32
+UK paired,13,1,0,,15
+UK paired,14,2,0,,14
+UK paired,15,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,20
+UK paired,16,1,0,,19
+UK paired,17,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,11
+UK paired,18,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,19,0,2,file.1.2.ShortIsolation|file.3.2.ShortIsolation,8
+UK paired,20,1,0,,10
+UK paired,21,3,0,,24
+UK paired,22,2,0,,26
+UK paired,23,2,0,,16
+UK paired,24,0,4,file.1.2.ShortIsolation|strict.1.0.FoodFrustration|strict.1.0.ShortIsolation|file.3.2.ShortIsolation,22
+UK paired,25,1,0,,10
+UK paired,26,1,0,,16
+UK paired,27,1,0,,17
+UK paired,28,1,0,,11
+UK paired,29,2,0,,20
+UK paired,30,2,0,,29
+UK paired,31,2,0,,14
+UK paired,32,2,0,,16
+UK paired,33,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,34,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,20
+UK paired,35,1,0,,21
+UK paired,36,1,0,,18
+UK paired,37,2,0,,13
+UK paired,38,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,39,1,0,,11
+UK paired,40,1,0,,18
+UK paired,41,2,0,,13
+UK paired,42,1,0,,19
+UK paired,43,1,0,,16
+UK paired,44,3,0,,43
+UK paired,45,2,0,,17
+UK paired,46,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,12
+UK paired,47,2,0,,14
+UK paired,48,1,0,,18
+UK paired,49,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,50,1,0,,18
+UK paired,51,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,11
+UK paired,52,1,0,,10
+UK paired,53,1,0,,19
+UK paired,54,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,55,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,13
+UK paired,56,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,17
+UK paired,57,3,0,,26
+UK paired,58,1,0,,8
+UK paired,59,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,60,1,0,,6
+UK paired,61,1,0,,17
+UK paired,62,2,0,,14
+UK paired,63,1,0,,29
+UK paired,64,0,2,file.2.1.ShortIsolation|file.3.2.ShortIsolation,21
+UK paired,65,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,66,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,67,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,68,1,0,,19
+UK paired,69,1,0,,15
+UK paired,70,1,0,,27
+UK paired,71,1,0,,14
+UK paired,72,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,73,2,0,,22
+UK paired,74,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,75,1,0,,29
+UK paired,76,1,0,,11
+UK paired,77,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,12
+UK paired,78,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,79,2,0,,18
+UK paired,80,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,21
+UK paired,81,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,11
+UK paired,82,1,0,,17
+UK paired,83,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,84,1,0,,19
+UK paired,85,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,19
+UK paired,86,1,0,,11
+UK paired,87,0,2,file.1.2.ShortIsolation|file.3.2.ShortIsolation,11
+UK paired,88,1,0,,14
+UK paired,89,2,0,,11
+UK paired,90,1,0,,13
+UK paired,91,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,92,1,0,,14
+UK paired,93,1,0,,9
+UK paired,94,1,0,,13
+UK paired,95,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,96,2,0,,7
+UK paired,97,3,0,,23
+UK paired,98,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,22
+UK paired,99,1,0,,10
+UK paired,100,1,0,,13
+UK paired,101,1,0,,14
+UK paired,102,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,14
+UK paired,103,2,0,,16
+UK paired,104,1,0,,17
+UK paired,105,1,0,,11
+UK paired,106,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,16
+UK paired,107,1,0,,24
+UK paired,108,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,109,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,110,2,0,,19
+UK paired,111,2,0,,11
+UK paired,112,1,0,,17
+UK paired,113,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,26
+UK paired,114,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,19
+UK paired,115,2,0,,20
+UK paired,116,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,10
+UK paired,117,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,118,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,22
+UK paired,119,2,0,,16
+UK paired,120,1,0,,13
+UK paired,121,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,16
+UK paired,122,1,0,,8
+UK paired,123,3,0,,39
+UK paired,124,2,0,,34
+UK paired,125,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,30
+UK paired,126,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,25
+UK paired,127,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,10
+UK paired,128,1,0,,12
+UK paired,129,0,2,file.1.2.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,130,1,0,,8
+UK paired,131,2,0,,15
+UK paired,132,1,0,,8
+UK paired,133,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,19
+UK paired,134,2,0,,22
+UK paired,135,1,0,,17
+UK paired,136,1,0,,21
+UK paired,137,2,0,,22
+UK paired,138,1,0,,6
+UK paired,139,1,0,,22
+UK paired,140,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,11
+UK paired,141,1,0,,7
+UK paired,142,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,143,3,0,,34
+UK paired,144,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,145,1,0,,17
+UK paired,146,1,0,,23
+UK paired,147,1,0,,17
+UK paired,148,1,0,,12
+UK paired,149,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,19
+UK paired,150,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,12
+UK paired,151,1,0,,16
+UK paired,152,2,0,,11
+UK paired,153,1,0,,21
+UK paired,154,3,0,,22
+UK paired,155,1,0,,15
+UK paired,156,1,0,,9
+UK paired,157,0,3,file.1.2.ShortIsolation|file.2.1.FoodFrustration|file.2.1.ShortIsolation,13
+UK paired,158,1,0,,12
+UK paired,159,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,160,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,13
+UK paired,161,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,24
+UK paired,162,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,11
+UK paired,163,3,0,,29
+UK paired,164,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,9
+UK paired,165,1,0,,37
+UK paired,166,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,12
+UK paired,167,2,0,,13
+UK paired,168,1,0,,17
+UK paired,169,3,0,,24
+UK paired,170,1,0,,15
+UK paired,171,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,172,1,0,,16
+UK paired,173,1,4,strict.0.2.FoodFrustration|strict.0.2.ShortIsolation|strict.2.1.FoodFrustration|strict.2.1.ShortIsolation,30
+UK paired,174,1,0,,6
+UK paired,175,2,0,,23
+UK paired,176,1,0,,15
+UK paired,177,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,178,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,179,1,0,,21
+UK paired,180,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,181,1,0,,10
+UK paired,182,2,0,,18
+UK paired,183,1,0,,23
+UK paired,184,2,0,,21
+UK paired,185,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,10
+UK paired,186,1,0,,12
+UK paired,187,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,20
+UK paired,188,2,0,,12
+UK paired,189,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,21
+UK paired,190,1,0,,19
+UK paired,191,2,0,,16
+UK paired,192,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,23
+UK paired,193,1,0,,16
+UK paired,194,1,0,,8
+UK paired,195,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,17
+UK paired,196,1,0,,11
+UK paired,197,1,2,strict.1.2.FoodFrustration|strict.1.2.ShortIsolation,14
+UK paired,198,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,199,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,10
+UK paired,200,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,201,1,0,,14
+UK paired,202,2,0,,14
+UK paired,203,1,0,,13
+UK paired,204,3,0,,25
+UK paired,205,2,0,,13
+UK paired,206,1,0,,13
+UK paired,207,0,2,file.1.2.ShortIsolation|file.3.2.ShortIsolation,15
+UK paired,208,1,0,,18
+UK paired,209,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,210,2,0,,30
+UK paired,211,1,0,,10
+UK paired,212,1,0,,13
+UK paired,213,3,0,,25
+UK paired,214,2,0,,15
+UK paired,215,1,0,,22
+UK paired,216,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,21
+UK paired,217,2,0,,22
+UK paired,218,1,0,,8
+UK paired,219,2,0,,22
+UK paired,220,2,0,,21
+UK paired,221,2,0,,18
+UK paired,222,1,0,,12
+UK paired,223,1,0,,12
+UK paired,224,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,17
+UK paired,225,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,226,2,0,,26
+UK paired,227,1,0,,12
+UK paired,228,3,0,,26
+UK paired,229,2,0,,15
+UK paired,230,1,0,,10
+UK paired,231,2,0,,16
+UK paired,232,1,0,,11
+UK paired,233,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,22
+UK paired,234,1,0,,19
+UK paired,235,2,0,,18
+UK paired,236,2,0,,15
+UK paired,237,0,2,file.1.2.ShortIsolation|file.3.2.ShortIsolation,26
+UK paired,238,1,0,,20
+UK paired,239,1,0,,13
+UK paired,240,0,6,file.2.1.ShortIsolation|strict.2.0.FoodFrustration|strict.2.0.ShortIsolation|file.3.2.ShortIsolation|strict.3.1.FoodFrustration|strict.3.1.ShortIsolation,32
+UK paired,241,1,0,,21
+UK paired,242,1,0,,16
+UK paired,243,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,8
+UK paired,244,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,18
+UK paired,245,3,0,,22
+UK paired,246,2,0,,12
+UK paired,247,1,0,,11
+UK paired,248,0,2,file.1.2.ShortIsolation|file.2.1.ShortIsolation,19
+UK paired,249,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,14
+UK paired,250,0,3,file.1.2.ShortIsolation|file.2.1.ShortIsolation|file.3.2.ShortIsolation,29
+UK paired,251,2,0,,29
+UK paired,252,3,0,,25
+UK paired,253,1,0,,19
+UK paired,254,1,0,,13
+UK paired,255,2,0,,15
+Goat,0,0,0,,34
+Goat,1,2,0,,50
+Goat,2,2,0,,42
+Goat,3,1,0,,29
+Goat,4,1,0,,15
+Goat,5,1,0,,31
+Goat,6,2,0,,56
+Goat,7,2,0,,62
+Goat,8,0,0,,44
+Goat,9,0,0,,25
+Goat,10,1,0,,16
+Goat,11,0,0,,47
+Goat,12,2,0,,68
+Goat,13,1,0,,34
+Goat,14,1,0,,22
+Goat,15,2,0,,65
+Goat,16,0,0,,62
+Goat,17,0,0,,55
+Goat,18,0,0,,42
+Goat,19,0,0,,38
+Goat,20,0,0,,55
+Goat,21,1,0,,25
+Goat,22,1,0,,30
+Goat,23,0,0,,60
+Goat,24,0,0,,86
+Goat,25,1,0,,29
+Goat,26,0,0,,36
+Goat,27,1,0,,23
+Goat,28,0,0,,42
+Goat,29,0,0,,47
+Goat,30,0,0,,79
+Goat,31,1,0,,12
+Goat,32,0,0,,32
+Goat,33,1,0,,42
+Goat,34,0,0,,55
+Goat,35,0,0,,35
+Goat,36,2,0,,40
+Goat,37,0,0,,43
+Goat,38,0,0,,71
+Goat,39,2,0,,33
+Goat,40,1,0,,23
+Goat,41,1,0,,19
+Goat,42,0,0,,63
+Goat,43,1,0,,13
+Goat,44,1,0,,24
+Goat,45,1,0,,17
+Goat,46,0,0,,44
+Goat,47,1,0,,21
+Goat,48,0,0,,81
+Goat,49,2,0,,38
+Goat,50,1,0,,20
+Goat,51,1,0,,29
+Goat,52,0,0,,66
+Goat,53,1,0,,31
+Goat,54,1,0,,17
+Goat,55,0,0,,57
+Goat,56,1,0,,54
+Goat,57,1,0,,29
+Goat,58,0,0,,69
+Goat,59,2,0,,55
+Goat,60,0,0,,66
+Goat,61,1,0,,17
+Goat,62,0,0,,34
+Goat,63,2,0,,34
+Goat,64,1,0,,16
+Goat,65,0,0,,50
+Goat,66,0,0,,50
+Goat,67,3,0,,71
+Goat,68,3,0,,111
+Goat,69,1,0,,11
+Goat,70,1,0,,28
+Goat,71,1,0,,30
+Goat,72,3,1,strict.2.0.Positive,120
+Goat,73,1,0,,22
+Goat,74,1,0,,31
+Goat,75,2,0,,66
+Goat,76,0,0,,38
+Goat,77,4,0,,149
+Goat,78,1,0,,30
+Goat,79,0,0,,64
+Goat,80,1,0,,23
+Goat,81,1,0,,22
+Goat,82,2,0,,41
+Goat,83,0,0,,45
+Goat,84,1,0,,22
+Goat,85,2,0,,51
+Goat,86,0,0,,76
+Goat,87,2,0,,46
+Goat,88,1,0,,20
+Goat,89,2,0,,33
+Goat,90,1,0,,12
+Goat,91,1,0,,21
+Goat,92,1,0,,32
+Goat,93,1,0,,19
+Goat,94,1,0,,34
+Goat,95,3,0,,86
+Goat,96,2,0,,34
+Goat,97,1,0,,22
+Goat,98,1,0,,38
+Goat,99,1,0,,35
+Goat,100,0,0,,62
+Goat,101,1,0,,39
+Goat,102,1,0,,31
+Goat,103,1,0,,37
+Goat,104,2,0,,65
+Goat,105,1,0,,29
+Goat,106,0,0,,45
+Goat,107,2,0,,35
+Goat,108,2,0,,64
+Goat,109,0,0,,59
+Goat,110,3,0,,88
+Goat,111,0,0,,86
+Goat,112,0,0,,64
+Goat,113,0,0,,31
+Goat,114,1,0,,43
+Goat,115,2,0,,38
+Goat,116,1,0,,16
+Goat,117,2,0,,36
+Goat,118,3,0,,89
+Goat,119,1,0,,22
+Goat,120,1,0,,39
+Goat,121,0,0,,26
+Goat,122,0,0,,45
+Goat,123,1,0,,24
+Goat,124,0,0,,47
+Goat,125,0,0,,39
+Goat,126,0,0,,82
+Goat,127,1,0,,53
+Goat,128,0,0,,40
+Goat,129,1,0,,19
+Goat,130,1,0,,17
+Goat,131,0,0,,48
+Goat,132,0,0,,74
+Goat,133,1,0,,22
+Goat,134,1,0,,14
+Goat,135,0,0,,55
+Goat,136,1,0,,14
+Goat,137,1,0,,18
+Goat,138,0,0,,44
+Goat,139,1,0,,25
+Goat,140,3,0,,67
+Goat,141,0,0,,46
+Goat,142,0,0,,49
+Goat,143,1,0,,11
+Goat,144,3,0,,92
+Goat,145,0,0,,55
+Goat,146,0,0,,30
+Goat,147,2,0,,36
+Goat,148,1,0,,20
+Goat,149,0,0,,66
+Goat,150,2,0,,55
+Goat,151,0,0,,29
+Goat,152,2,0,,69
+Goat,153,1,0,,34
+Goat,154,0,0,,41
+Goat,155,2,0,,55
+Goat,156,1,0,,20
+Goat,157,1,0,,23
+Goat,158,1,0,,27
+Goat,159,3,0,,95
+Goat,160,3,0,,100
+Goat,161,1,0,,34
+Goat,162,1,0,,76
+Goat,163,0,1,strict.3.1.Positive,71
+Goat,164,0,0,,43
+Goat,165,1,0,,41
+Goat,166,2,0,,56
+Goat,167,1,0,,26
+Goat,168,0,0,,45
+Goat,169,0,0,,62
+Goat,170,1,0,,37
+Goat,171,2,0,,40
+Goat,172,0,0,,58
+Goat,173,4,0,,146
+Goat,174,2,0,,58
+Goat,175,0,0,,25
+Goat,176,0,0,,53
+Goat,177,1,0,,35
+Goat,178,1,0,,15
+Goat,179,3,0,,102
+Goat,180,2,0,,46
+Goat,181,2,0,,41
+Goat,182,1,0,,27
+Goat,183,1,0,,28
+Goat,184,0,0,,78
+Goat,185,0,0,,40
+Goat,186,1,0,,20
+Goat,187,1,0,,21
+Goat,188,1,0,,16
+Goat,189,2,0,,38
+Goat,190,1,0,,45
+Goat,191,0,0,,58
+Goat,192,3,0,,94
+Goat,193,1,0,,13
+Goat,194,0,0,,46
+Goat,195,2,0,,65
+Goat,196,0,0,,35
+Goat,197,0,0,,39
+Goat,198,1,0,,22
+Goat,199,0,0,,28
+Goat,200,1,0,,18
+Goat,201,2,0,,63
+Goat,202,1,0,,28
+Goat,203,1,0,,13
+Goat,204,0,0,,38
+Goat,205,0,0,,53
+Goat,206,0,0,,24
+Goat,207,0,0,,72
+Goat,208,0,0,,53
+Goat,209,2,0,,43
+Goat,210,2,0,,48
+Goat,211,0,0,,57
+Goat,212,2,0,,62
+Goat,213,0,0,,36
+Goat,214,0,0,,81
+Goat,215,1,0,,10
+Goat,216,0,0,,41
+Goat,217,1,0,,46
+Goat,218,2,0,,66
+Goat,219,0,0,,72
+Goat,220,1,0,,17
+Goat,221,0,0,,44
+Goat,222,0,0,,56
+Goat,223,0,0,,41
+Goat,224,1,0,,28
+Goat,225,1,0,,18
+Goat,226,1,0,,51
+Goat,227,1,0,,21
+Goat,228,1,0,,20
+Goat,229,1,0,,34
+Goat,230,2,0,,65
+Goat,231,2,0,,65
+Goat,232,1,0,,20
+Goat,233,1,0,,33
+Goat,234,0,0,,51
+Goat,235,1,0,,12
+Goat,236,0,0,,58
+Goat,237,1,0,,48
+Goat,238,2,0,,61
+Goat,239,0,0,,42
+Goat,240,0,0,,58
+Goat,241,0,0,,45
+Goat,242,0,0,,45
+Goat,243,2,0,,35
+Goat,244,2,0,,53
+Goat,245,1,0,,17
+Goat,246,0,0,,72
+Goat,247,1,0,,36
+Goat,248,1,0,,34
+Goat,249,1,0,,23
+Goat,250,1,0,,32
+Goat,251,3,0,,84
+Goat,252,1,0,,23
+Goat,253,2,0,,49
+Goat,254,2,0,,59
+Goat,255,1,0,,60
