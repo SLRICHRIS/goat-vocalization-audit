@@ -1,9 +1,0 @@
-task,mode,rule,metric,N,target,deleted,attempts,feasible,mean_refit,mean_error,rmse,max_abs_error,negative,tie,positive
-UK paired,rebuild,Optimized minus GroupKFold,brier,10,-0.09794,1,10,10,-0.018864,0.07908,0.08462,0.12343,5,3,2
-UK paired,rebuild,Optimized minus GroupKFold,brier,10,-0.09794,2,45,45,-0.002049,0.09589,0.10593,0.21307,17,11,17
-UK paired,preserve,Optimized minus GroupKFold,brier,10,-0.09794,1,10,10,-0.014762,0.08318,0.09098,0.13786,5,1,4
-UK paired,preserve,Optimized minus GroupKFold,brier,10,-0.09794,2,45,45,0.003929,0.10187,0.11323,0.24936,20,6,19
-Przewalski's horse,rebuild,Optimized minus GroupKFold,brier,15,0.05313,1,15,15,0.025259,-0.02787,0.05123,0.10117,4,0,11
-Przewalski's horse,rebuild,Optimized minus GroupKFold,brier,15,0.05313,2,105,105,0.005195,-0.04793,0.07740,0.17558,48,3,54
-Przewalski's horse,preserve,Optimized minus GroupKFold,brier,15,0.05313,1,15,15,0.010272,-0.04286,0.09362,0.25752,6,0,9
-Przewalski's horse,preserve,Optimized minus GroupKFold,brier,15,0.05313,2,105,105,0.003075,-0.05005,0.08653,0.26354,48,2,55

@@ -1,7 +1,0 @@
-# Phase 40 · Italian multiclass check
-
-23 December 2026. Use the existing 4,147-recording Italian archive, eight observed labels and the archived 849 linked groups. These groups are source proxies. No Italian caller or farm identifier is inferred. Evaluate the original five-fold assignment where available, three grouped validation folds from GroupKFold and StratifiedGroupKFold and a deterministic allocation that spreads each single-label source type evenly across three folds, treating the mixed-label group as indivisible. Count exact whole-group resampling support by label and jointly. Show training carrier counts, individual deletion tolerance, assignment balance and a certificate or bound on improvement. Use integer support counts or exact combinatorial expressions, and report rare failures in scientific notation. No classifiers are selected using this diagnostic. No new observations are imputed. Smaller real UK tasks test the full constrained solver separately.
-
-### Certificate strategy after inspecting the group structure
-
-The observed counts show exactly one mixed group. Before comparing probabilities, we elected to bound the intersection of class failures under a candidate optimal assignment. We can then test whether any optimum must balance the per-label carrier counts, optimize the remaining choices of mixed-group placement, and test whether an unconstrained optimum can meet the group-size constraints. This argument is specific to this archive and sampling law. It will not be treated as a universal multiclass theorem.

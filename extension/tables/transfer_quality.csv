@@ -1,9 +1,0 @@
-task,screen,files,groups,confidence,accuracy
-Italy,Missing pitch,100,70,0.4729791217,0.425
-Italy,Other agreement,1474,542,0.4900650341,0.4575394437
-Italy,Strict agreement,1173,464,0.560426489,0.5124083771
-Italy,Trackers disagree,1400,507,0.5103719576,0.4790476751
-UK,Missing pitch,6,1,0.6733097578,0
-UK,Other agreement,64,8,0.8142619054,0.5789215686
-UK,Strict agreement,109,9,0.7631173413,0.5582892416
-UK,Trackers disagree,53,8,0.8116555441,0.578125

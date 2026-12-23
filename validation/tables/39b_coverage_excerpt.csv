@@ -1,9 +1,0 @@
-task,mode,rule,metric,target,parents,issued,refit_finite_hits,refit_finite_width,refit_ordinary_hits,refit_ordinary_width,frozen_finite_hits,frozen_finite_width,frozen_ordinary_hits,frozen_ordinary_width
-UK paired,rebuild,Optimized minus GroupKFold,brier,-0.09794,10,10,5,0.16481,10,0.52117,9,0.08194,10,0.25911
-UK paired,preserve,Optimized minus GroupKFold,brier,-0.09794,10,10,6,0.17704,10,0.55985,9,0.08194,10,0.25911
-Przewalski's horse,rebuild,Optimized minus GroupKFold,brier,0.05313,15,15,15,0.23320,15,0.90317,14,0.09760,15,0.37800
-Przewalski's horse,preserve,Optimized minus GroupKFold,brier,0.05313,15,15,12,0.25869,15,1.00191,14,0.09760,15,0.37800
-UK paired,rebuild,Optimized minus GroupKFold,f1,-0.01431,10,10,10,0.17554,10,0.55510,9,0.08571,10,0.27103
-UK paired,preserve,Optimized minus GroupKFold,f1,-0.01431,10,10,10,0.22178,10,0.70133,9,0.08571,10,0.27103
-Przewalski's horse,rebuild,Optimized minus GroupKFold,f1,-0.06822,15,15,14,0.28507,15,1.10407,13,0.10732,15,0.41567
-Przewalski's horse,preserve,Optimized minus GroupKFold,f1,-0.06822,15,15,11,0.24547,15,0.95071,13,0.10732,15,0.41567

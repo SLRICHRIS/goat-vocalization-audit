@@ -1,9 +1,0 @@
-task,attempts,valid,failed,draws,supported,incomplete,reduced_test_folds,missing_class,few_folds
-Cow/cattle,768,768,0,256,256,0,0,0,0
-Goat,768,756,12,256,247,9,13,12,0
-Horse,768,766,2,256,254,2,22,2,0
-Pig,768,768,0,256,256,0,0,0,0
-Przewalski's horse,768,611,157,256,164,92,22,157,0
-Sheep,768,768,0,256,256,0,1,0,0
-Wild boar,768,741,27,256,235,21,19,27,0
-Seven species,5376,5178,198,256,141,115,77,198,0
