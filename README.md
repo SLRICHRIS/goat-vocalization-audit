@@ -2,6 +2,16 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## Phases 39 and 41 · What changes when an animal is left out?
+
+[Detailed findings](validation/README.md) · [Eight graphs](validation/figures/README.md) · [Numerical results](validation/tables/README.md) · [Code and checks](validation/docs/reproduce.md) · [Phase 36 and 37 source review](validation/docs/evidence.md)
+
+**The apparent UK prediction advantage was sensitive to refitting.** With original predictions held fixed, the optimized design had lower Brier loss than GroupKFold in all ten single-goat omissions on the first layout. Rebuilding validation folds and retraining retained the advantage in five cases, produced three ties and reversed it in two. The full-panel gap was −0.09794. The average gap after two omissions was −0.00205. The [retraining report](validation/docs/jackknife.md) provides the checked, rounded results and describes the complete exports that still need regeneration.
+
+Across three external applications, optimizing the probability of keeping both training classes gave no consistent held-out prediction gain. The [finite-panel interval analysis](validation/docs/finite.md) evaluates known targets under a specified sampling design. Independent herd coverage is unverified. Neither of the two outstanding goat checks has a biological result. A [blinded worklist](validation/screening/README.md) covers all 4,493 distinct recording hashes.
+
+![Average difference in Brier loss after one or two animal omissions](validation/figures/39b_means.svg)
+
 ## Phases 38 and 40 · Full retraining, multiple classes and species hierarchies
 
 [13-page report](generalization/Goat_Vocalization_Phases_38_40.pdf) · [Results, code and reproduction](generalization/README.md) · [18 graphs](generalization/figures/README.md) · [31 tables](generalization/tables/) · [Refitting protocol](generalization/docs/phase38.md) · [Multiclass method](generalization/docs/multiclass.md) · [Hierarchical design](generalization/docs/hierarchy.md)
@@ -10,7 +20,7 @@
 
 Both fresh rules worked on 167 draws. The median difference in animal-weighted macro F1 was +0.69 percentage points. The central 95% ranged from −4.53 to +5.70 points. These conditional results leave the predictive advantage unresolved.
 
-The multiclass analysis counted feasible assignments for three UK and eight Italian contexts. Under a separate fixed-design check, the optimized rule’s mean 98.24% feasibility fell to 74.30% when requiring all seven species and all three layouts to run on the same sampled animals. These analyses retain their original phase numbers. No results are claimed for Phases 36, 37 or 39.
+The multiclass analysis counted feasible assignments for three UK and eight Italian contexts. Under a separate fixed-design check, the optimized rule’s mean 98.24% feasibility fell to 74.30% when requiring all seven species and all three layouts to run on the same sampled animals. These analyses retain their original phase numbers. See the later Phase 39 results above.
 
 ## Phases 33–35 · When does validation depend on one animal?
 
