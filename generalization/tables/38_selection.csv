@@ -1,0 +1,163 @@
+task,mode,rule,decisions,changed,any_changed,successful,fraction_changed
+Cow/cattle,preserve,Balance,1024,817,256,256,0.7978515625
+Cow/cattle,preserve,Fixed logistic,1024,0,0,256,0
+Cow/cattle,preserve,GroupKFold,1024,802,256,256,0.783203125
+Cow/cattle,preserve,LeaveOneOut,1024,848,256,256,0.828125
+Cow/cattle,preserve,Optimized,1024,854,256,256,0.833984375
+Cow/cattle,preserve,Repeated,1020,753,252,255,0.738235294117647
+Cow/cattle,preserve,Shuffled,1020,830,253,255,0.813725490196078
+Cow/cattle,preserve,StratifiedGroupKFold,1024,822,256,256,0.802734375
+Cow/cattle,preserve,Types,1024,801,255,256,0.7822265625
+Cow/cattle,rebuild,Balance,1024,849,256,256,0.8291015625
+Cow/cattle,rebuild,Fixed logistic,1024,0,0,256,0
+Cow/cattle,rebuild,GroupKFold,1024,835,256,256,0.8154296875
+Cow/cattle,rebuild,LeaveOneOut,1024,848,256,256,0.828125
+Cow/cattle,rebuild,Optimized,1024,886,256,256,0.865234375
+Cow/cattle,rebuild,Repeated,1024,797,255,256,0.7783203125
+Cow/cattle,rebuild,Shuffled,1024,849,256,256,0.8291015625
+Cow/cattle,rebuild,StratifiedGroupKFold,1024,834,256,256,0.814453125
+Cow/cattle,rebuild,Types,1024,824,255,256,0.8046875
+Goat,preserve,Balance,1021,741,255,256,0.725759059745348
+Goat,preserve,Fixed logistic,1021,0,0,256,0
+Goat,preserve,GroupKFold,1013,868,253,254,0.856860809476802
+Goat,preserve,LeaveOneOut,1021,850,256,256,0.832517140058766
+Goat,preserve,Optimized,1021,821,256,256,0.80411361410382
+Goat,preserve,Repeated,998,755,250,250,0.756513026052104
+Goat,preserve,Shuffled,1017,821,254,255,0.807276302851524
+Goat,preserve,StratifiedGroupKFold,993,843,249,249,0.848942598187311
+Goat,preserve,Types,1021,838,256,256,0.820763956904995
+Goat,rebuild,Balance,1017,760,255,255,0.747295968534907
+Goat,rebuild,Fixed logistic,1021,0,0,256,0
+Goat,rebuild,GroupKFold,1021,885,256,256,0.866797257590597
+Goat,rebuild,LeaveOneOut,1021,850,256,256,0.832517140058766
+Goat,rebuild,Optimized,1017,834,254,255,0.820058997050148
+Goat,rebuild,Repeated,1017,770,255,255,0.757128810226155
+Goat,rebuild,Shuffled,1017,859,255,255,0.844641101278269
+Goat,rebuild,StratifiedGroupKFold,1021,884,256,256,0.865817825661117
+Goat,rebuild,Types,1017,878,255,255,0.863323500491642
+Horse,preserve,Balance,1013,832,256,256,0.821322803553801
+Horse,preserve,Fixed logistic,1013,0,0,256,0
+Horse,preserve,GroupKFold,1013,821,256,256,0.810463968410661
+Horse,preserve,LeaveOneOut,1013,837,256,256,0.826258637709773
+Horse,preserve,Optimized,1013,814,256,256,0.8035538005923
+Horse,preserve,Repeated,993,794,251,251,0.799597180261833
+Horse,preserve,Shuffled,1005,815,254,254,0.810945273631841
+Horse,preserve,StratifiedGroupKFold,997,858,252,252,0.860581745235707
+Horse,preserve,Types,1009,834,255,255,0.826560951437066
+Horse,rebuild,Balance,1013,846,256,256,0.835143139190523
+Horse,rebuild,Fixed logistic,1013,0,0,256,0
+Horse,rebuild,GroupKFold,1013,851,256,256,0.840078973346496
+Horse,rebuild,LeaveOneOut,1013,837,256,256,0.826258637709773
+Horse,rebuild,Optimized,1013,877,256,256,0.865745310957552
+Horse,rebuild,Repeated,1013,809,256,256,0.798617966436328
+Horse,rebuild,Shuffled,1013,864,256,256,0.852912142152024
+Horse,rebuild,StratifiedGroupKFold,1013,886,256,256,0.874629812438302
+Horse,rebuild,Types,1013,866,256,256,0.854886475814413
+Pig,preserve,Balance,1024,764,256,256,0.74609375
+Pig,preserve,Fixed logistic,1024,0,0,256,0
+Pig,preserve,GroupKFold,1024,789,255,256,0.7705078125
+Pig,preserve,LeaveOneOut,1024,791,255,256,0.7724609375
+Pig,preserve,Optimized,1024,847,255,256,0.8271484375
+Pig,preserve,Repeated,1024,713,256,256,0.6962890625
+Pig,preserve,Shuffled,1024,813,256,256,0.7939453125
+Pig,preserve,StratifiedGroupKFold,1024,816,255,256,0.796875
+Pig,preserve,Types,1024,756,255,256,0.73828125
+Pig,rebuild,Balance,1024,791,256,256,0.7724609375
+Pig,rebuild,Fixed logistic,1024,0,0,256,0
+Pig,rebuild,GroupKFold,1024,816,256,256,0.796875
+Pig,rebuild,LeaveOneOut,1024,791,255,256,0.7724609375
+Pig,rebuild,Optimized,1024,835,256,256,0.8154296875
+Pig,rebuild,Repeated,1024,703,255,256,0.6865234375
+Pig,rebuild,Shuffled,1024,853,256,256,0.8330078125
+Pig,rebuild,StratifiedGroupKFold,1024,817,255,256,0.7978515625
+Pig,rebuild,Types,1024,789,255,256,0.7705078125
+Przewalski's horse,preserve,Balance,844,695,212,213,0.82345971563981
+Przewalski's horse,preserve,Fixed logistic,1010,0,0,256,0
+Przewalski's horse,preserve,GroupKFold,861,783,218,218,0.909407665505226
+Przewalski's horse,preserve,LeaveOneOut,977,836,247,247,0.85568065506653
+Przewalski's horse,preserve,Optimized,916,772,231,231,0.842794759825327
+Przewalski's horse,preserve,Repeated,589,478,148,148,0.811544991511036
+Przewalski's horse,preserve,Shuffled,900,754,227,227,0.837777777777778
+Przewalski's horse,preserve,StratifiedGroupKFold,834,701,211,211,0.84052757793765
+Przewalski's horse,preserve,Types,916,769,231,231,0.839519650655022
+Przewalski's horse,rebuild,Balance,763,635,192,192,0.832241153342071
+Przewalski's horse,rebuild,Fixed logistic,1010,0,0,256,0
+Przewalski's horse,rebuild,GroupKFold,877,811,222,222,0.924743443557583
+Przewalski's horse,rebuild,LeaveOneOut,977,836,247,247,0.85568065506653
+Przewalski's horse,rebuild,Optimized,763,665,192,192,0.871559633027523
+Przewalski's horse,rebuild,Repeated,763,610,192,192,0.799475753604194
+Przewalski's horse,rebuild,Shuffled,763,661,192,192,0.866317169069463
+Przewalski's horse,rebuild,StratifiedGroupKFold,977,845,247,247,0.86489252814739
+Przewalski's horse,rebuild,Types,763,671,192,192,0.879423328964613
+Sheep,preserve,Balance,1024,834,256,256,0.814453125
+Sheep,preserve,Fixed logistic,1024,0,0,256,0
+Sheep,preserve,GroupKFold,1024,822,256,256,0.802734375
+Sheep,preserve,LeaveOneOut,1024,786,256,256,0.767578125
+Sheep,preserve,Optimized,1024,799,255,256,0.7802734375
+Sheep,preserve,Repeated,1024,711,252,256,0.6943359375
+Sheep,preserve,Shuffled,1024,803,256,256,0.7841796875
+Sheep,preserve,StratifiedGroupKFold,1024,737,256,256,0.7197265625
+Sheep,preserve,Types,1024,829,256,256,0.8095703125
+Sheep,rebuild,Balance,1024,849,256,256,0.8291015625
+Sheep,rebuild,Fixed logistic,1024,0,0,256,0
+Sheep,rebuild,GroupKFold,1024,835,256,256,0.8154296875
+Sheep,rebuild,LeaveOneOut,1024,786,256,256,0.767578125
+Sheep,rebuild,Optimized,1024,825,256,256,0.8056640625
+Sheep,rebuild,Repeated,1024,704,252,256,0.6875
+Sheep,rebuild,Shuffled,1024,858,256,256,0.837890625
+Sheep,rebuild,StratifiedGroupKFold,1024,824,256,256,0.8046875
+Sheep,rebuild,Types,1024,826,255,256,0.806640625
+UK nine,preserve,Balance,896,751,238,242,0.838169642857143
+UK nine,preserve,Fixed logistic,937,0,0,256,0
+UK nine,preserve,GroupKFold,892,749,239,241,0.839686098654709
+UK nine,preserve,LeaveOneOut,937,848,254,256,0.905016008537887
+UK nine,preserve,Optimized,896,747,239,242,0.833705357142857
+UK nine,preserve,Repeated,847,666,223,226,0.786304604486423
+UK nine,preserve,Shuffled,905,810,243,245,0.895027624309392
+UK nine,preserve,StratifiedGroupKFold,872,718,232,234,0.823394495412844
+UK nine,preserve,Types,911,803,245,247,0.881448957189901
+UK nine,rebuild,Balance,858,752,226,228,0.876456876456876
+UK nine,rebuild,Fixed logistic,937,0,0,256,0
+UK nine,rebuild,GroupKFold,858,740,225,228,0.862470862470862
+UK nine,rebuild,LeaveOneOut,937,848,254,256,0.905016008537887
+UK nine,rebuild,Optimized,858,749,225,228,0.872960372960373
+UK nine,rebuild,Repeated,858,710,226,228,0.827505827505827
+UK nine,rebuild,Shuffled,858,773,226,228,0.900932400932401
+UK nine,rebuild,StratifiedGroupKFold,858,735,226,228,0.856643356643357
+UK nine,rebuild,Types,858,769,226,228,0.896270396270396
+UK paired,preserve,Balance,941,797,250,250,0.846971307120085
+UK paired,preserve,Fixed logistic,956,0,0,256,0
+UK paired,preserve,GroupKFold,925,766,244,245,0.828108108108108
+UK paired,preserve,LeaveOneOut,952,806,254,254,0.846638655462185
+UK paired,preserve,Optimized,944,798,251,251,0.845338983050847
+UK paired,preserve,Repeated,888,658,233,233,0.740990990990991
+UK paired,preserve,Shuffled,944,762,250,251,0.807203389830508
+UK paired,preserve,StratifiedGroupKFold,921,697,244,244,0.756786102062975
+UK paired,preserve,Types,934,712,245,247,0.762312633832976
+UK paired,rebuild,Balance,917,822,241,241,0.896401308615049
+UK paired,rebuild,Fixed logistic,956,0,0,256,0
+UK paired,rebuild,GroupKFold,917,789,241,241,0.86041439476554
+UK paired,rebuild,LeaveOneOut,952,806,254,254,0.846638655462185
+UK paired,rebuild,Optimized,917,803,241,241,0.875681570338059
+UK paired,rebuild,Repeated,917,704,239,241,0.767720828789531
+UK paired,rebuild,Shuffled,917,730,241,241,0.796074154852781
+UK paired,rebuild,StratifiedGroupKFold,917,718,241,241,0.78298800436205
+UK paired,rebuild,Types,917,730,240,241,0.796074154852781
+Wild boar,preserve,Balance,1002,848,252,252,0.846307385229541
+Wild boar,preserve,Fixed logistic,1018,0,0,256,0
+Wild boar,preserve,GroupKFold,986,801,247,248,0.81237322515213
+Wild boar,preserve,LeaveOneOut,1010,842,253,254,0.833663366336634
+Wild boar,preserve,Optimized,990,816,249,249,0.824242424242424
+Wild boar,preserve,Repeated,895,675,225,225,0.754189944134078
+Wild boar,preserve,Shuffled,979,823,246,246,0.840653728294178
+Wild boar,preserve,StratifiedGroupKFold,998,822,250,251,0.823647294589178
+Wild boar,preserve,Types,986,794,247,248,0.8052738336714
+Wild boar,rebuild,Balance,970,831,244,244,0.856701030927835
+Wild boar,rebuild,Fixed logistic,1018,0,0,256,0
+Wild boar,rebuild,GroupKFold,1002,850,252,252,0.848303393213573
+Wild boar,rebuild,LeaveOneOut,1010,842,253,254,0.833663366336634
+Wild boar,rebuild,Optimized,970,840,244,244,0.865979381443299
+Wild boar,rebuild,Repeated,970,751,244,244,0.774226804123711
+Wild boar,rebuild,Shuffled,970,839,243,244,0.864948453608247
+Wild boar,rebuild,StratifiedGroupKFold,1010,870,254,254,0.861386138613861
+Wild boar,rebuild,Types,970,821,244,244,0.84639175257732

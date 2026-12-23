@@ -1,0 +1,541 @@
+panel,rule,repeat,animal_id,fold,FoodAnticipation,FoodFrustration,ShortIsolation
+UK all,GroupKFold,0,99003,1,3,5,2
+UK all,GroupKFold,0,99006,2,1,2,2
+UK all,GroupKFold,0,99009,2,0,0,1
+UK all,GroupKFold,0,99010,2,2,3,1
+UK all,GroupKFold,0,99012,1,0,1,1
+UK all,GroupKFold,0,99016,1,1,7,0
+UK all,GroupKFold,0,99017,1,8,12,6
+UK all,GroupKFold,0,99018,2,5,6,4
+UK all,GroupKFold,0,99022,2,4,3,1
+UK all,GroupKFold,0,99030,0,54,17,146
+UK all,GroupKFold,0,99034,2,4,9,2
+UK all,GroupKFold,0,99040,1,4,0,1
+UK all,GroupKFold,0,99046,1,0,1,0
+UK all,GroupKFold,0,99058,1,2,0,5
+UK all,GroupKFold,0,99062,2,3,6,0
+UK all,GroupKFold,0,99066,1,0,0,2
+UK all,GroupKFold,0,99067,2,0,0,1
+UK all,GroupKFold,0,99070,1,0,8,1
+UK all,GroupKFold,0,99071,2,2,0,8
+UK all,StratifiedGroupKFold,0,99003,1,3,5,2
+UK all,StratifiedGroupKFold,0,99006,2,1,2,2
+UK all,StratifiedGroupKFold,0,99009,2,0,0,1
+UK all,StratifiedGroupKFold,0,99010,0,2,3,1
+UK all,StratifiedGroupKFold,0,99012,0,0,1,1
+UK all,StratifiedGroupKFold,0,99016,2,1,7,0
+UK all,StratifiedGroupKFold,0,99017,1,8,12,6
+UK all,StratifiedGroupKFold,0,99018,1,5,6,4
+UK all,StratifiedGroupKFold,0,99022,2,4,3,1
+UK all,StratifiedGroupKFold,0,99030,0,54,17,146
+UK all,StratifiedGroupKFold,0,99034,2,4,9,2
+UK all,StratifiedGroupKFold,0,99040,2,4,0,1
+UK all,StratifiedGroupKFold,0,99046,0,0,1,0
+UK all,StratifiedGroupKFold,0,99058,1,2,0,5
+UK all,StratifiedGroupKFold,0,99062,2,3,6,0
+UK all,StratifiedGroupKFold,0,99066,2,0,0,2
+UK all,StratifiedGroupKFold,0,99067,2,0,0,1
+UK all,StratifiedGroupKFold,0,99070,1,0,8,1
+UK all,StratifiedGroupKFold,0,99071,2,2,0,8
+UK all,Shuffled,0,99003,0,3,5,2
+UK all,Shuffled,0,99006,1,1,2,2
+UK all,Shuffled,0,99009,2,0,0,1
+UK all,Shuffled,0,99010,0,2,3,1
+UK all,Shuffled,0,99012,1,0,1,1
+UK all,Shuffled,0,99016,0,1,7,0
+UK all,Shuffled,0,99017,1,8,12,6
+UK all,Shuffled,0,99018,0,5,6,4
+UK all,Shuffled,0,99022,2,4,3,1
+UK all,Shuffled,0,99030,1,54,17,146
+UK all,Shuffled,0,99034,1,4,9,2
+UK all,Shuffled,0,99040,0,4,0,1
+UK all,Shuffled,0,99046,2,0,1,0
+UK all,Shuffled,0,99058,0,2,0,5
+UK all,Shuffled,0,99062,2,3,6,0
+UK all,Shuffled,0,99066,0,0,0,2
+UK all,Shuffled,0,99067,2,0,0,1
+UK all,Shuffled,0,99070,1,0,8,1
+UK all,Shuffled,0,99071,2,2,0,8
+UK all,Repeated,0,99003,0,3,5,2
+UK all,Repeated,0,99006,1,1,2,2
+UK all,Repeated,0,99009,2,0,0,1
+UK all,Repeated,0,99010,0,2,3,1
+UK all,Repeated,0,99012,1,0,1,1
+UK all,Repeated,0,99016,0,1,7,0
+UK all,Repeated,0,99017,1,8,12,6
+UK all,Repeated,0,99018,0,5,6,4
+UK all,Repeated,0,99022,2,4,3,1
+UK all,Repeated,0,99030,1,54,17,146
+UK all,Repeated,0,99034,1,4,9,2
+UK all,Repeated,0,99040,0,4,0,1
+UK all,Repeated,0,99046,2,0,1,0
+UK all,Repeated,0,99058,0,2,0,5
+UK all,Repeated,0,99062,2,3,6,0
+UK all,Repeated,0,99066,0,0,0,2
+UK all,Repeated,0,99067,2,0,0,1
+UK all,Repeated,0,99070,1,0,8,1
+UK all,Repeated,0,99071,2,2,0,8
+UK all,Repeated,1,99003,1,3,5,2
+UK all,Repeated,1,99006,0,1,2,2
+UK all,Repeated,1,99009,2,0,0,1
+UK all,Repeated,1,99010,0,2,3,1
+UK all,Repeated,1,99012,0,0,1,1
+UK all,Repeated,1,99016,1,1,7,0
+UK all,Repeated,1,99017,2,8,12,6
+UK all,Repeated,1,99018,1,5,6,4
+UK all,Repeated,1,99022,2,4,3,1
+UK all,Repeated,1,99030,0,54,17,146
+UK all,Repeated,1,99034,2,4,9,2
+UK all,Repeated,1,99040,1,4,0,1
+UK all,Repeated,1,99046,0,0,1,0
+UK all,Repeated,1,99058,2,2,0,5
+UK all,Repeated,1,99062,2,3,6,0
+UK all,Repeated,1,99066,1,0,0,2
+UK all,Repeated,1,99067,0,0,0,1
+UK all,Repeated,1,99070,0,0,8,1
+UK all,Repeated,1,99071,1,2,0,8
+UK all,Repeated,2,99003,1,3,5,2
+UK all,Repeated,2,99006,1,1,2,2
+UK all,Repeated,2,99009,2,0,0,1
+UK all,Repeated,2,99010,0,2,3,1
+UK all,Repeated,2,99012,0,0,1,1
+UK all,Repeated,2,99016,2,1,7,0
+UK all,Repeated,2,99017,0,8,12,6
+UK all,Repeated,2,99018,1,5,6,4
+UK all,Repeated,2,99022,0,4,3,1
+UK all,Repeated,2,99030,2,54,17,146
+UK all,Repeated,2,99034,1,4,9,2
+UK all,Repeated,2,99040,2,4,0,1
+UK all,Repeated,2,99046,2,0,1,0
+UK all,Repeated,2,99058,2,2,0,5
+UK all,Repeated,2,99062,0,3,6,0
+UK all,Repeated,2,99066,1,0,0,2
+UK all,Repeated,2,99067,1,0,0,1
+UK all,Repeated,2,99070,0,0,8,1
+UK all,Repeated,2,99071,0,2,0,8
+UK all,Repeated,3,99003,0,3,5,2
+UK all,Repeated,3,99006,2,1,2,2
+UK all,Repeated,3,99009,2,0,0,1
+UK all,Repeated,3,99010,0,2,3,1
+UK all,Repeated,3,99012,1,0,1,1
+UK all,Repeated,3,99016,1,1,7,0
+UK all,Repeated,3,99017,2,8,12,6
+UK all,Repeated,3,99018,0,5,6,4
+UK all,Repeated,3,99022,2,4,3,1
+UK all,Repeated,3,99030,0,54,17,146
+UK all,Repeated,3,99034,1,4,9,2
+UK all,Repeated,3,99040,2,4,0,1
+UK all,Repeated,3,99046,1,0,1,0
+UK all,Repeated,3,99058,1,2,0,5
+UK all,Repeated,3,99062,2,3,6,0
+UK all,Repeated,3,99066,0,0,0,2
+UK all,Repeated,3,99067,0,0,0,1
+UK all,Repeated,3,99070,1,0,8,1
+UK all,Repeated,3,99071,0,2,0,8
+UK all,Repeated,4,99003,2,3,5,2
+UK all,Repeated,4,99006,1,1,2,2
+UK all,Repeated,4,99009,0,0,0,1
+UK all,Repeated,4,99010,1,2,3,1
+UK all,Repeated,4,99012,2,0,1,1
+UK all,Repeated,4,99016,1,1,7,0
+UK all,Repeated,4,99017,2,8,12,6
+UK all,Repeated,4,99018,0,5,6,4
+UK all,Repeated,4,99022,0,4,3,1
+UK all,Repeated,4,99030,1,54,17,146
+UK all,Repeated,4,99034,2,4,9,2
+UK all,Repeated,4,99040,1,4,0,1
+UK all,Repeated,4,99046,1,0,1,0
+UK all,Repeated,4,99058,0,2,0,5
+UK all,Repeated,4,99062,2,3,6,0
+UK all,Repeated,4,99066,0,0,0,2
+UK all,Repeated,4,99067,2,0,0,1
+UK all,Repeated,4,99070,0,0,8,1
+UK all,Repeated,4,99071,0,2,0,8
+UK all,LeaveOneOut,0,99003,0,3,5,2
+UK all,LeaveOneOut,0,99006,1,1,2,2
+UK all,LeaveOneOut,0,99009,2,0,0,1
+UK all,LeaveOneOut,0,99010,3,2,3,1
+UK all,LeaveOneOut,0,99012,4,0,1,1
+UK all,LeaveOneOut,0,99016,5,1,7,0
+UK all,LeaveOneOut,0,99017,6,8,12,6
+UK all,LeaveOneOut,0,99018,7,5,6,4
+UK all,LeaveOneOut,0,99022,8,4,3,1
+UK all,LeaveOneOut,0,99030,9,54,17,146
+UK all,LeaveOneOut,0,99034,10,4,9,2
+UK all,LeaveOneOut,0,99040,11,4,0,1
+UK all,LeaveOneOut,0,99046,12,0,1,0
+UK all,LeaveOneOut,0,99058,13,2,0,5
+UK all,LeaveOneOut,0,99062,14,3,6,0
+UK all,LeaveOneOut,0,99066,15,0,0,2
+UK all,LeaveOneOut,0,99067,16,0,0,1
+UK all,LeaveOneOut,0,99070,17,0,8,1
+UK all,LeaveOneOut,0,99071,18,2,0,8
+UK all,Balance,0,99003,0,3,5,2
+UK all,Balance,0,99006,1,1,2,2
+UK all,Balance,0,99009,2,0,0,1
+UK all,Balance,0,99010,1,2,3,1
+UK all,Balance,0,99012,2,0,1,1
+UK all,Balance,0,99016,0,1,7,0
+UK all,Balance,0,99017,1,8,12,6
+UK all,Balance,0,99018,0,5,6,4
+UK all,Balance,0,99022,1,4,3,1
+UK all,Balance,0,99030,2,54,17,146
+UK all,Balance,0,99034,0,4,9,2
+UK all,Balance,0,99040,0,4,0,1
+UK all,Balance,0,99046,2,0,1,0
+UK all,Balance,0,99058,0,2,0,5
+UK all,Balance,0,99062,1,3,6,0
+UK all,Balance,0,99066,0,0,0,2
+UK all,Balance,0,99067,2,0,0,1
+UK all,Balance,0,99070,2,0,8,1
+UK all,Balance,0,99071,1,2,0,8
+UK all,Types,0,99003,1,3,5,2
+UK all,Types,0,99006,0,1,2,2
+UK all,Types,0,99009,0,0,0,1
+UK all,Types,0,99010,1,2,3,1
+UK all,Types,0,99012,2,0,1,1
+UK all,Types,0,99016,2,1,7,0
+UK all,Types,0,99017,1,8,12,6
+UK all,Types,0,99018,0,5,6,4
+UK all,Types,0,99022,1,4,3,1
+UK all,Types,0,99030,0,54,17,146
+UK all,Types,0,99034,0,4,9,2
+UK all,Types,0,99040,2,4,0,1
+UK all,Types,0,99046,1,0,1,0
+UK all,Types,0,99058,2,2,0,5
+UK all,Types,0,99062,2,3,6,0
+UK all,Types,0,99066,1,0,0,2
+UK all,Types,0,99067,0,0,0,1
+UK all,Types,0,99070,2,0,8,1
+UK all,Types,0,99071,2,2,0,8
+UK all,Optimized,0,99003,0,3,5,2
+UK all,Optimized,0,99006,0,1,2,2
+UK all,Optimized,0,99009,0,0,0,1
+UK all,Optimized,0,99010,0,2,3,1
+UK all,Optimized,0,99012,2,0,1,1
+UK all,Optimized,0,99016,2,1,7,0
+UK all,Optimized,0,99017,1,8,12,6
+UK all,Optimized,0,99018,1,5,6,4
+UK all,Optimized,0,99022,1,4,3,1
+UK all,Optimized,0,99030,0,54,17,146
+UK all,Optimized,0,99034,1,4,9,2
+UK all,Optimized,0,99040,2,4,0,1
+UK all,Optimized,0,99046,1,0,1,0
+UK all,Optimized,0,99058,2,2,0,5
+UK all,Optimized,0,99062,2,3,6,0
+UK all,Optimized,0,99066,1,0,0,2
+UK all,Optimized,0,99067,0,0,0,1
+UK all,Optimized,0,99070,2,0,8,1
+UK all,Optimized,0,99071,2,2,0,8
+UK without 99030,GroupKFold,0,99003,2,3,5,2
+UK without 99030,GroupKFold,0,99006,2,1,2,2
+UK without 99030,GroupKFold,0,99009,1,0,0,1
+UK without 99030,GroupKFold,0,99010,2,2,3,1
+UK without 99030,GroupKFold,0,99012,0,0,1,1
+UK without 99030,GroupKFold,0,99016,0,1,7,0
+UK without 99030,GroupKFold,0,99017,0,8,12,6
+UK without 99030,GroupKFold,0,99018,2,5,6,4
+UK without 99030,GroupKFold,0,99022,0,4,3,1
+UK without 99030,GroupKFold,0,99034,1,4,9,2
+UK without 99030,GroupKFold,0,99040,1,4,0,1
+UK without 99030,GroupKFold,0,99046,0,0,1,0
+UK without 99030,GroupKFold,0,99058,1,2,0,5
+UK without 99030,GroupKFold,0,99062,2,3,6,0
+UK without 99030,GroupKFold,0,99066,0,0,0,2
+UK without 99030,GroupKFold,0,99067,2,0,0,1
+UK without 99030,GroupKFold,0,99070,1,0,8,1
+UK without 99030,GroupKFold,0,99071,1,2,0,8
+UK without 99030,StratifiedGroupKFold,0,99003,1,3,5,2
+UK without 99030,StratifiedGroupKFold,0,99006,0,1,2,2
+UK without 99030,StratifiedGroupKFold,0,99009,0,0,0,1
+UK without 99030,StratifiedGroupKFold,0,99010,1,2,3,1
+UK without 99030,StratifiedGroupKFold,0,99012,0,0,1,1
+UK without 99030,StratifiedGroupKFold,0,99016,2,1,7,0
+UK without 99030,StratifiedGroupKFold,0,99017,2,8,12,6
+UK without 99030,StratifiedGroupKFold,0,99018,2,5,6,4
+UK without 99030,StratifiedGroupKFold,0,99022,0,4,3,1
+UK without 99030,StratifiedGroupKFold,0,99034,1,4,9,2
+UK without 99030,StratifiedGroupKFold,0,99040,0,4,0,1
+UK without 99030,StratifiedGroupKFold,0,99046,1,0,1,0
+UK without 99030,StratifiedGroupKFold,0,99058,0,2,0,5
+UK without 99030,StratifiedGroupKFold,0,99062,0,3,6,0
+UK without 99030,StratifiedGroupKFold,0,99066,2,0,0,2
+UK without 99030,StratifiedGroupKFold,0,99067,0,0,0,1
+UK without 99030,StratifiedGroupKFold,0,99070,0,0,8,1
+UK without 99030,StratifiedGroupKFold,0,99071,1,2,0,8
+UK without 99030,Shuffled,0,99003,2,3,5,2
+UK without 99030,Shuffled,0,99006,1,1,2,2
+UK without 99030,Shuffled,0,99009,2,0,0,1
+UK without 99030,Shuffled,0,99010,0,2,3,1
+UK without 99030,Shuffled,0,99012,1,0,1,1
+UK without 99030,Shuffled,0,99016,1,1,7,0
+UK without 99030,Shuffled,0,99017,2,8,12,6
+UK without 99030,Shuffled,0,99018,0,5,6,4
+UK without 99030,Shuffled,0,99022,0,4,3,1
+UK without 99030,Shuffled,0,99034,2,4,9,2
+UK without 99030,Shuffled,0,99040,0,4,0,1
+UK without 99030,Shuffled,0,99046,2,0,1,0
+UK without 99030,Shuffled,0,99058,0,2,0,5
+UK without 99030,Shuffled,0,99062,0,3,6,0
+UK without 99030,Shuffled,0,99066,1,0,0,2
+UK without 99030,Shuffled,0,99067,1,0,0,1
+UK without 99030,Shuffled,0,99070,1,0,8,1
+UK without 99030,Shuffled,0,99071,2,2,0,8
+UK without 99030,Repeated,0,99003,2,3,5,2
+UK without 99030,Repeated,0,99006,1,1,2,2
+UK without 99030,Repeated,0,99009,2,0,0,1
+UK without 99030,Repeated,0,99010,0,2,3,1
+UK without 99030,Repeated,0,99012,1,0,1,1
+UK without 99030,Repeated,0,99016,1,1,7,0
+UK without 99030,Repeated,0,99017,2,8,12,6
+UK without 99030,Repeated,0,99018,0,5,6,4
+UK without 99030,Repeated,0,99022,0,4,3,1
+UK without 99030,Repeated,0,99034,2,4,9,2
+UK without 99030,Repeated,0,99040,0,4,0,1
+UK without 99030,Repeated,0,99046,2,0,1,0
+UK without 99030,Repeated,0,99058,0,2,0,5
+UK without 99030,Repeated,0,99062,0,3,6,0
+UK without 99030,Repeated,0,99066,1,0,0,2
+UK without 99030,Repeated,0,99067,1,0,0,1
+UK without 99030,Repeated,0,99070,1,0,8,1
+UK without 99030,Repeated,0,99071,2,2,0,8
+UK without 99030,Repeated,1,99003,0,3,5,2
+UK without 99030,Repeated,1,99006,1,1,2,2
+UK without 99030,Repeated,1,99009,1,0,0,1
+UK without 99030,Repeated,1,99010,0,2,3,1
+UK without 99030,Repeated,1,99012,2,0,1,1
+UK without 99030,Repeated,1,99016,0,1,7,0
+UK without 99030,Repeated,1,99017,1,8,12,6
+UK without 99030,Repeated,1,99018,2,5,6,4
+UK without 99030,Repeated,1,99022,1,4,3,1
+UK without 99030,Repeated,1,99034,2,4,9,2
+UK without 99030,Repeated,1,99040,2,4,0,1
+UK without 99030,Repeated,1,99046,2,0,1,0
+UK without 99030,Repeated,1,99058,1,2,0,5
+UK without 99030,Repeated,1,99062,1,3,6,0
+UK without 99030,Repeated,1,99066,0,0,0,2
+UK without 99030,Repeated,1,99067,2,0,0,1
+UK without 99030,Repeated,1,99070,0,0,8,1
+UK without 99030,Repeated,1,99071,0,2,0,8
+UK without 99030,Repeated,2,99003,2,3,5,2
+UK without 99030,Repeated,2,99006,0,1,2,2
+UK without 99030,Repeated,2,99009,0,0,0,1
+UK without 99030,Repeated,2,99010,1,2,3,1
+UK without 99030,Repeated,2,99012,0,0,1,1
+UK without 99030,Repeated,2,99016,0,1,7,0
+UK without 99030,Repeated,2,99017,1,8,12,6
+UK without 99030,Repeated,2,99018,1,5,6,4
+UK without 99030,Repeated,2,99022,1,4,3,1
+UK without 99030,Repeated,2,99034,1,4,9,2
+UK without 99030,Repeated,2,99040,1,4,0,1
+UK without 99030,Repeated,2,99046,2,0,1,0
+UK without 99030,Repeated,2,99058,2,2,0,5
+UK without 99030,Repeated,2,99062,0,3,6,0
+UK without 99030,Repeated,2,99066,2,0,0,2
+UK without 99030,Repeated,2,99067,2,0,0,1
+UK without 99030,Repeated,2,99070,2,0,8,1
+UK without 99030,Repeated,2,99071,0,2,0,8
+UK without 99030,Repeated,3,99003,0,3,5,2
+UK without 99030,Repeated,3,99006,1,1,2,2
+UK without 99030,Repeated,3,99009,0,0,0,1
+UK without 99030,Repeated,3,99010,1,2,3,1
+UK without 99030,Repeated,3,99012,2,0,1,1
+UK without 99030,Repeated,3,99016,0,1,7,0
+UK without 99030,Repeated,3,99017,0,8,12,6
+UK without 99030,Repeated,3,99018,1,5,6,4
+UK without 99030,Repeated,3,99022,0,4,3,1
+UK without 99030,Repeated,3,99034,1,4,9,2
+UK without 99030,Repeated,3,99040,0,4,0,1
+UK without 99030,Repeated,3,99046,2,0,1,0
+UK without 99030,Repeated,3,99058,1,2,0,5
+UK without 99030,Repeated,3,99062,2,3,6,0
+UK without 99030,Repeated,3,99066,2,0,0,2
+UK without 99030,Repeated,3,99067,2,0,0,1
+UK without 99030,Repeated,3,99070,1,0,8,1
+UK without 99030,Repeated,3,99071,2,2,0,8
+UK without 99030,Repeated,4,99003,1,3,5,2
+UK without 99030,Repeated,4,99006,1,1,2,2
+UK without 99030,Repeated,4,99009,0,0,0,1
+UK without 99030,Repeated,4,99010,2,2,3,1
+UK without 99030,Repeated,4,99012,0,0,1,1
+UK without 99030,Repeated,4,99016,1,1,7,0
+UK without 99030,Repeated,4,99017,1,8,12,6
+UK without 99030,Repeated,4,99018,0,5,6,4
+UK without 99030,Repeated,4,99022,2,4,3,1
+UK without 99030,Repeated,4,99034,2,4,9,2
+UK without 99030,Repeated,4,99040,1,4,0,1
+UK without 99030,Repeated,4,99046,0,0,1,0
+UK without 99030,Repeated,4,99058,2,2,0,5
+UK without 99030,Repeated,4,99062,2,3,6,0
+UK without 99030,Repeated,4,99066,0,0,0,2
+UK without 99030,Repeated,4,99067,0,0,0,1
+UK without 99030,Repeated,4,99070,1,0,8,1
+UK without 99030,Repeated,4,99071,2,2,0,8
+UK without 99030,LeaveOneOut,0,99003,0,3,5,2
+UK without 99030,LeaveOneOut,0,99006,1,1,2,2
+UK without 99030,LeaveOneOut,0,99009,2,0,0,1
+UK without 99030,LeaveOneOut,0,99010,3,2,3,1
+UK without 99030,LeaveOneOut,0,99012,4,0,1,1
+UK without 99030,LeaveOneOut,0,99016,5,1,7,0
+UK without 99030,LeaveOneOut,0,99017,6,8,12,6
+UK without 99030,LeaveOneOut,0,99018,7,5,6,4
+UK without 99030,LeaveOneOut,0,99022,8,4,3,1
+UK without 99030,LeaveOneOut,0,99034,9,4,9,2
+UK without 99030,LeaveOneOut,0,99040,10,4,0,1
+UK without 99030,LeaveOneOut,0,99046,11,0,1,0
+UK without 99030,LeaveOneOut,0,99058,12,2,0,5
+UK without 99030,LeaveOneOut,0,99062,13,3,6,0
+UK without 99030,LeaveOneOut,0,99066,14,0,0,2
+UK without 99030,LeaveOneOut,0,99067,15,0,0,1
+UK without 99030,LeaveOneOut,0,99070,16,0,8,1
+UK without 99030,LeaveOneOut,0,99071,17,2,0,8
+UK without 99030,Balance,0,99003,2,3,5,2
+UK without 99030,Balance,0,99006,1,1,2,2
+UK without 99030,Balance,0,99009,2,0,0,1
+UK without 99030,Balance,0,99010,0,2,3,1
+UK without 99030,Balance,0,99012,0,0,1,1
+UK without 99030,Balance,0,99016,1,1,7,0
+UK without 99030,Balance,0,99017,1,8,12,6
+UK without 99030,Balance,0,99018,0,5,6,4
+UK without 99030,Balance,0,99022,0,4,3,1
+UK without 99030,Balance,0,99034,2,4,9,2
+UK without 99030,Balance,0,99040,1,4,0,1
+UK without 99030,Balance,0,99046,2,0,1,0
+UK without 99030,Balance,0,99058,0,2,0,5
+UK without 99030,Balance,0,99062,2,3,6,0
+UK without 99030,Balance,0,99066,1,0,0,2
+UK without 99030,Balance,0,99067,1,0,0,1
+UK without 99030,Balance,0,99070,0,0,8,1
+UK without 99030,Balance,0,99071,2,2,0,8
+UK without 99030,Types,0,99003,0,3,5,2
+UK without 99030,Types,0,99006,1,1,2,2
+UK without 99030,Types,0,99009,1,0,0,1
+UK without 99030,Types,0,99010,1,2,3,1
+UK without 99030,Types,0,99012,2,0,1,1
+UK without 99030,Types,0,99016,0,1,7,0
+UK without 99030,Types,0,99017,2,8,12,6
+UK without 99030,Types,0,99018,0,5,6,4
+UK without 99030,Types,0,99022,2,4,3,1
+UK without 99030,Types,0,99034,1,4,9,2
+UK without 99030,Types,0,99040,2,4,0,1
+UK without 99030,Types,0,99046,2,0,1,0
+UK without 99030,Types,0,99058,2,2,0,5
+UK without 99030,Types,0,99062,1,3,6,0
+UK without 99030,Types,0,99066,0,0,0,2
+UK without 99030,Types,0,99067,1,0,0,1
+UK without 99030,Types,0,99070,0,0,8,1
+UK without 99030,Types,0,99071,0,2,0,8
+UK without 99030,Optimized,0,99003,0,3,5,2
+UK without 99030,Optimized,0,99006,1,1,2,2
+UK without 99030,Optimized,0,99009,0,0,0,1
+UK without 99030,Optimized,0,99010,2,2,3,1
+UK without 99030,Optimized,0,99012,0,0,1,1
+UK without 99030,Optimized,0,99016,1,1,7,0
+UK without 99030,Optimized,0,99017,1,8,12,6
+UK without 99030,Optimized,0,99018,0,5,6,4
+UK without 99030,Optimized,0,99022,1,4,3,1
+UK without 99030,Optimized,0,99034,2,4,9,2
+UK without 99030,Optimized,0,99040,2,4,0,1
+UK without 99030,Optimized,0,99046,2,0,1,0
+UK without 99030,Optimized,0,99058,0,2,0,5
+UK without 99030,Optimized,0,99062,0,3,6,0
+UK without 99030,Optimized,0,99066,1,0,0,2
+UK without 99030,Optimized,0,99067,1,0,0,1
+UK without 99030,Optimized,0,99070,2,0,8,1
+UK without 99030,Optimized,0,99071,2,2,0,8
+UK complete,GroupKFold,0,99003,1,3,5,2
+UK complete,GroupKFold,0,99006,2,1,2,2
+UK complete,GroupKFold,0,99010,1,2,3,1
+UK complete,GroupKFold,0,99017,1,8,12,6
+UK complete,GroupKFold,0,99018,2,5,6,4
+UK complete,GroupKFold,0,99022,2,4,3,1
+UK complete,GroupKFold,0,99030,0,54,17,146
+UK complete,GroupKFold,0,99034,2,4,9,2
+UK complete,StratifiedGroupKFold,0,99003,1,3,5,2
+UK complete,StratifiedGroupKFold,0,99006,1,1,2,2
+UK complete,StratifiedGroupKFold,0,99010,1,2,3,1
+UK complete,StratifiedGroupKFold,0,99017,2,8,12,6
+UK complete,StratifiedGroupKFold,0,99018,2,5,6,4
+UK complete,StratifiedGroupKFold,0,99022,2,4,3,1
+UK complete,StratifiedGroupKFold,0,99030,0,54,17,146
+UK complete,StratifiedGroupKFold,0,99034,1,4,9,2
+UK complete,Shuffled,0,99003,2,3,5,2
+UK complete,Shuffled,0,99006,0,1,2,2
+UK complete,Shuffled,0,99010,2,2,3,1
+UK complete,Shuffled,0,99017,0,8,12,6
+UK complete,Shuffled,0,99018,1,5,6,4
+UK complete,Shuffled,0,99022,1,4,3,1
+UK complete,Shuffled,0,99030,1,54,17,146
+UK complete,Shuffled,0,99034,0,4,9,2
+UK complete,Repeated,0,99003,2,3,5,2
+UK complete,Repeated,0,99006,0,1,2,2
+UK complete,Repeated,0,99010,2,2,3,1
+UK complete,Repeated,0,99017,0,8,12,6
+UK complete,Repeated,0,99018,1,5,6,4
+UK complete,Repeated,0,99022,1,4,3,1
+UK complete,Repeated,0,99030,1,54,17,146
+UK complete,Repeated,0,99034,0,4,9,2
+UK complete,Repeated,1,99003,0,3,5,2
+UK complete,Repeated,1,99006,2,1,2,2
+UK complete,Repeated,1,99010,0,2,3,1
+UK complete,Repeated,1,99017,1,8,12,6
+UK complete,Repeated,1,99018,2,5,6,4
+UK complete,Repeated,1,99022,0,4,3,1
+UK complete,Repeated,1,99030,1,54,17,146
+UK complete,Repeated,1,99034,1,4,9,2
+UK complete,Repeated,2,99003,1,3,5,2
+UK complete,Repeated,2,99006,2,1,2,2
+UK complete,Repeated,2,99010,0,2,3,1
+UK complete,Repeated,2,99017,1,8,12,6
+UK complete,Repeated,2,99018,2,5,6,4
+UK complete,Repeated,2,99022,0,4,3,1
+UK complete,Repeated,2,99030,1,54,17,146
+UK complete,Repeated,2,99034,0,4,9,2
+UK complete,Repeated,3,99003,0,3,5,2
+UK complete,Repeated,3,99006,0,1,2,2
+UK complete,Repeated,3,99010,1,2,3,1
+UK complete,Repeated,3,99017,2,8,12,6
+UK complete,Repeated,3,99018,1,5,6,4
+UK complete,Repeated,3,99022,0,4,3,1
+UK complete,Repeated,3,99030,1,54,17,146
+UK complete,Repeated,3,99034,2,4,9,2
+UK complete,Repeated,4,99003,0,3,5,2
+UK complete,Repeated,4,99006,0,1,2,2
+UK complete,Repeated,4,99010,1,2,3,1
+UK complete,Repeated,4,99017,1,8,12,6
+UK complete,Repeated,4,99018,2,5,6,4
+UK complete,Repeated,4,99022,2,4,3,1
+UK complete,Repeated,4,99030,0,54,17,146
+UK complete,Repeated,4,99034,1,4,9,2
+UK complete,LeaveOneOut,0,99003,0,3,5,2
+UK complete,LeaveOneOut,0,99006,1,1,2,2
+UK complete,LeaveOneOut,0,99010,2,2,3,1
+UK complete,LeaveOneOut,0,99017,3,8,12,6
+UK complete,LeaveOneOut,0,99018,4,5,6,4
+UK complete,LeaveOneOut,0,99022,5,4,3,1
+UK complete,LeaveOneOut,0,99030,6,54,17,146
+UK complete,LeaveOneOut,0,99034,7,4,9,2
+UK complete,Balance,0,99003,0,3,5,2
+UK complete,Balance,0,99006,2,1,2,2
+UK complete,Balance,0,99010,0,2,3,1
+UK complete,Balance,0,99017,0,8,12,6
+UK complete,Balance,0,99018,1,5,6,4
+UK complete,Balance,0,99022,1,4,3,1
+UK complete,Balance,0,99030,2,54,17,146
+UK complete,Balance,0,99034,1,4,9,2
+UK complete,Types,0,99003,0,3,5,2
+UK complete,Types,0,99006,2,1,2,2
+UK complete,Types,0,99010,0,2,3,1
+UK complete,Types,0,99017,2,8,12,6
+UK complete,Types,0,99018,2,5,6,4
+UK complete,Types,0,99022,1,4,3,1
+UK complete,Types,0,99030,1,54,17,146
+UK complete,Types,0,99034,1,4,9,2
+UK complete,Optimized,0,99003,2,3,5,2
+UK complete,Optimized,0,99006,0,1,2,2
+UK complete,Optimized,0,99010,2,2,3,1
+UK complete,Optimized,0,99017,2,8,12,6
+UK complete,Optimized,0,99018,1,5,6,4
+UK complete,Optimized,0,99022,1,4,3,1
+UK complete,Optimized,0,99030,0,54,17,146
+UK complete,Optimized,0,99034,1,4,9,2

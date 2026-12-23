@@ -1,0 +1,433 @@
+panel,rule,repeat,fold,context,validation_ids,training_ids,validation_calls,training_calls
+UK all,GroupKFold,0,0,FoodAnticipation,1,12,54,39
+UK all,GroupKFold,0,0,FoodFrustration,1,12,17,63
+UK all,GroupKFold,0,0,ShortIsolation,1,15,146,38
+UK all,GroupKFold,0,1,FoodAnticipation,5,8,18,75
+UK all,GroupKFold,0,1,FoodFrustration,6,7,34,46
+UK all,GroupKFold,0,1,ShortIsolation,7,9,18,166
+UK all,GroupKFold,0,2,FoodAnticipation,7,6,21,72
+UK all,GroupKFold,0,2,FoodFrustration,6,7,29,51
+UK all,GroupKFold,0,2,ShortIsolation,8,8,20,164
+UK all,StratifiedGroupKFold,0,0,FoodAnticipation,2,11,56,37
+UK all,StratifiedGroupKFold,0,0,FoodFrustration,4,9,22,58
+UK all,StratifiedGroupKFold,0,0,ShortIsolation,3,13,148,36
+UK all,StratifiedGroupKFold,0,1,FoodAnticipation,4,9,18,75
+UK all,StratifiedGroupKFold,0,1,FoodFrustration,4,9,31,49
+UK all,StratifiedGroupKFold,0,1,ShortIsolation,5,11,18,166
+UK all,StratifiedGroupKFold,0,2,FoodAnticipation,7,6,19,74
+UK all,StratifiedGroupKFold,0,2,FoodFrustration,5,8,27,53
+UK all,StratifiedGroupKFold,0,2,ShortIsolation,8,8,18,166
+UK all,Shuffled,0,0,FoodAnticipation,6,7,17,76
+UK all,Shuffled,0,0,FoodFrustration,4,9,21,59
+UK all,Shuffled,0,0,ShortIsolation,6,10,15,169
+UK all,Shuffled,0,1,FoodAnticipation,4,9,67,26
+UK all,Shuffled,0,1,FoodFrustration,6,7,49,31
+UK all,Shuffled,0,1,ShortIsolation,6,10,158,26
+UK all,Shuffled,0,2,FoodAnticipation,3,10,9,84
+UK all,Shuffled,0,2,FoodFrustration,3,10,10,70
+UK all,Shuffled,0,2,ShortIsolation,4,12,11,173
+UK all,Repeated,0,0,FoodAnticipation,6,7,17,76
+UK all,Repeated,0,0,FoodFrustration,4,9,21,59
+UK all,Repeated,0,0,ShortIsolation,6,10,15,169
+UK all,Repeated,0,1,FoodAnticipation,4,9,67,26
+UK all,Repeated,0,1,FoodFrustration,6,7,49,31
+UK all,Repeated,0,1,ShortIsolation,6,10,158,26
+UK all,Repeated,0,2,FoodAnticipation,3,10,9,84
+UK all,Repeated,0,2,FoodFrustration,3,10,10,70
+UK all,Repeated,0,2,ShortIsolation,4,12,11,173
+UK all,Repeated,1,0,FoodAnticipation,3,10,57,36
+UK all,Repeated,1,0,FoodFrustration,6,7,32,48
+UK all,Repeated,1,0,ShortIsolation,6,10,152,32
+UK all,Repeated,1,1,FoodAnticipation,5,8,15,78
+UK all,Repeated,1,1,FoodFrustration,3,10,18,62
+UK all,Repeated,1,1,ShortIsolation,5,11,17,167
+UK all,Repeated,1,2,FoodAnticipation,5,8,21,72
+UK all,Repeated,1,2,FoodFrustration,4,9,30,50
+UK all,Repeated,1,2,ShortIsolation,5,11,15,169
+UK all,Repeated,2,0,FoodAnticipation,5,8,19,74
+UK all,Repeated,2,0,FoodFrustration,6,7,33,47
+UK all,Repeated,2,0,ShortIsolation,6,10,18,166
+UK all,Repeated,2,1,FoodAnticipation,4,9,13,80
+UK all,Repeated,2,1,FoodFrustration,4,9,22,58
+UK all,Repeated,2,1,ShortIsolation,6,10,13,171
+UK all,Repeated,2,2,FoodAnticipation,4,9,61,32
+UK all,Repeated,2,2,FoodFrustration,3,10,25,55
+UK all,Repeated,2,2,ShortIsolation,4,12,153,31
+UK all,Repeated,3,0,FoodAnticipation,5,8,66,27
+UK all,Repeated,3,0,FoodFrustration,4,9,31,49
+UK all,Repeated,3,0,ShortIsolation,7,9,164,20
+UK all,Repeated,3,1,FoodAnticipation,3,10,7,86
+UK all,Repeated,3,1,FoodFrustration,5,8,26,54
+UK all,Repeated,3,1,ShortIsolation,4,12,9,175
+UK all,Repeated,3,2,FoodAnticipation,5,8,20,73
+UK all,Repeated,3,2,FoodFrustration,4,9,23,57
+UK all,Repeated,3,2,ShortIsolation,5,11,11,173
+UK all,Repeated,4,0,FoodAnticipation,4,9,13,80
+UK all,Repeated,4,0,FoodFrustration,3,10,17,63
+UK all,Repeated,4,0,ShortIsolation,7,9,22,162
+UK all,Repeated,4,1,FoodAnticipation,5,8,62,31
+UK all,Repeated,4,1,FoodFrustration,5,8,30,50
+UK all,Repeated,4,1,ShortIsolation,4,12,150,34
+UK all,Repeated,4,2,FoodAnticipation,4,9,18,75
+UK all,Repeated,4,2,FoodFrustration,5,8,33,47
+UK all,Repeated,4,2,ShortIsolation,5,11,12,172
+UK all,LeaveOneOut,0,0,FoodAnticipation,1,12,3,90
+UK all,LeaveOneOut,0,0,FoodFrustration,1,12,5,75
+UK all,LeaveOneOut,0,0,ShortIsolation,1,15,2,182
+UK all,LeaveOneOut,0,1,FoodAnticipation,1,12,1,92
+UK all,LeaveOneOut,0,1,FoodFrustration,1,12,2,78
+UK all,LeaveOneOut,0,1,ShortIsolation,1,15,2,182
+UK all,LeaveOneOut,0,2,FoodAnticipation,0,13,0,93
+UK all,LeaveOneOut,0,2,FoodFrustration,0,13,0,80
+UK all,LeaveOneOut,0,2,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,3,FoodAnticipation,1,12,2,91
+UK all,LeaveOneOut,0,3,FoodFrustration,1,12,3,77
+UK all,LeaveOneOut,0,3,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,4,FoodAnticipation,0,13,0,93
+UK all,LeaveOneOut,0,4,FoodFrustration,1,12,1,79
+UK all,LeaveOneOut,0,4,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,5,FoodAnticipation,1,12,1,92
+UK all,LeaveOneOut,0,5,FoodFrustration,1,12,7,73
+UK all,LeaveOneOut,0,5,ShortIsolation,0,16,0,184
+UK all,LeaveOneOut,0,6,FoodAnticipation,1,12,8,85
+UK all,LeaveOneOut,0,6,FoodFrustration,1,12,12,68
+UK all,LeaveOneOut,0,6,ShortIsolation,1,15,6,178
+UK all,LeaveOneOut,0,7,FoodAnticipation,1,12,5,88
+UK all,LeaveOneOut,0,7,FoodFrustration,1,12,6,74
+UK all,LeaveOneOut,0,7,ShortIsolation,1,15,4,180
+UK all,LeaveOneOut,0,8,FoodAnticipation,1,12,4,89
+UK all,LeaveOneOut,0,8,FoodFrustration,1,12,3,77
+UK all,LeaveOneOut,0,8,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,9,FoodAnticipation,1,12,54,39
+UK all,LeaveOneOut,0,9,FoodFrustration,1,12,17,63
+UK all,LeaveOneOut,0,9,ShortIsolation,1,15,146,38
+UK all,LeaveOneOut,0,10,FoodAnticipation,1,12,4,89
+UK all,LeaveOneOut,0,10,FoodFrustration,1,12,9,71
+UK all,LeaveOneOut,0,10,ShortIsolation,1,15,2,182
+UK all,LeaveOneOut,0,11,FoodAnticipation,1,12,4,89
+UK all,LeaveOneOut,0,11,FoodFrustration,0,13,0,80
+UK all,LeaveOneOut,0,11,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,12,FoodAnticipation,0,13,0,93
+UK all,LeaveOneOut,0,12,FoodFrustration,1,12,1,79
+UK all,LeaveOneOut,0,12,ShortIsolation,0,16,0,184
+UK all,LeaveOneOut,0,13,FoodAnticipation,1,12,2,91
+UK all,LeaveOneOut,0,13,FoodFrustration,0,13,0,80
+UK all,LeaveOneOut,0,13,ShortIsolation,1,15,5,179
+UK all,LeaveOneOut,0,14,FoodAnticipation,1,12,3,90
+UK all,LeaveOneOut,0,14,FoodFrustration,1,12,6,74
+UK all,LeaveOneOut,0,14,ShortIsolation,0,16,0,184
+UK all,LeaveOneOut,0,15,FoodAnticipation,0,13,0,93
+UK all,LeaveOneOut,0,15,FoodFrustration,0,13,0,80
+UK all,LeaveOneOut,0,15,ShortIsolation,1,15,2,182
+UK all,LeaveOneOut,0,16,FoodAnticipation,0,13,0,93
+UK all,LeaveOneOut,0,16,FoodFrustration,0,13,0,80
+UK all,LeaveOneOut,0,16,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,17,FoodAnticipation,0,13,0,93
+UK all,LeaveOneOut,0,17,FoodFrustration,1,12,8,72
+UK all,LeaveOneOut,0,17,ShortIsolation,1,15,1,183
+UK all,LeaveOneOut,0,18,FoodAnticipation,1,12,2,91
+UK all,LeaveOneOut,0,18,FoodFrustration,0,13,0,80
+UK all,LeaveOneOut,0,18,ShortIsolation,1,15,8,176
+UK all,Balance,0,0,FoodAnticipation,6,7,19,74
+UK all,Balance,0,0,FoodFrustration,4,9,27,53
+UK all,Balance,0,0,ShortIsolation,6,10,16,168
+UK all,Balance,0,1,FoodAnticipation,6,7,20,73
+UK all,Balance,0,1,FoodFrustration,5,8,26,54
+UK all,Balance,0,1,ShortIsolation,5,11,18,166
+UK all,Balance,0,2,FoodAnticipation,1,12,54,39
+UK all,Balance,0,2,FoodFrustration,4,9,27,53
+UK all,Balance,0,2,ShortIsolation,5,11,150,34
+UK all,Types,0,0,FoodAnticipation,4,9,64,29
+UK all,Types,0,0,FoodFrustration,4,9,34,46
+UK all,Types,0,0,ShortIsolation,6,10,156,28
+UK all,Types,0,1,FoodAnticipation,4,9,17,76
+UK all,Types,0,1,FoodFrustration,5,8,24,56
+UK all,Types,0,1,ShortIsolation,5,11,12,172
+UK all,Types,0,2,FoodAnticipation,5,8,12,81
+UK all,Types,0,2,FoodFrustration,4,9,22,58
+UK all,Types,0,2,ShortIsolation,5,11,16,168
+UK all,Optimized,0,0,FoodAnticipation,4,9,60,33
+UK all,Optimized,0,0,FoodFrustration,4,9,27,53
+UK all,Optimized,0,0,ShortIsolation,6,10,153,31
+UK all,Optimized,0,1,FoodAnticipation,4,9,21,72
+UK all,Optimized,0,1,FoodFrustration,5,8,31,49
+UK all,Optimized,0,1,ShortIsolation,5,11,15,169
+UK all,Optimized,0,2,FoodAnticipation,5,8,12,81
+UK all,Optimized,0,2,FoodFrustration,4,9,22,58
+UK all,Optimized,0,2,ShortIsolation,5,11,16,168
+UK without 99030,GroupKFold,0,0,FoodAnticipation,3,9,13,26
+UK without 99030,GroupKFold,0,0,FoodFrustration,5,7,24,39
+UK without 99030,GroupKFold,0,0,ShortIsolation,4,11,10,28
+UK without 99030,GroupKFold,0,1,FoodAnticipation,4,8,12,27
+UK without 99030,GroupKFold,0,1,FoodFrustration,2,10,17,46
+UK without 99030,GroupKFold,0,1,ShortIsolation,6,9,18,20
+UK without 99030,GroupKFold,0,2,FoodAnticipation,5,7,14,25
+UK without 99030,GroupKFold,0,2,FoodFrustration,5,7,22,41
+UK without 99030,GroupKFold,0,2,ShortIsolation,5,10,10,28
+UK without 99030,StratifiedGroupKFold,0,0,FoodAnticipation,5,7,14,25
+UK without 99030,StratifiedGroupKFold,0,0,FoodFrustration,5,7,20,43
+UK without 99030,StratifiedGroupKFold,0,0,ShortIsolation,8,7,13,25
+UK without 99030,StratifiedGroupKFold,0,1,FoodAnticipation,4,8,11,28
+UK without 99030,StratifiedGroupKFold,0,1,FoodFrustration,4,8,18,45
+UK without 99030,StratifiedGroupKFold,0,1,ShortIsolation,4,11,13,25
+UK without 99030,StratifiedGroupKFold,0,2,FoodAnticipation,3,9,14,25
+UK without 99030,StratifiedGroupKFold,0,2,FoodFrustration,3,9,25,38
+UK without 99030,StratifiedGroupKFold,0,2,ShortIsolation,3,12,12,26
+UK without 99030,Shuffled,0,0,FoodAnticipation,6,6,20,19
+UK without 99030,Shuffled,0,0,FoodFrustration,4,8,18,45
+UK without 99030,Shuffled,0,0,ShortIsolation,5,10,12,26
+UK without 99030,Shuffled,0,1,FoodAnticipation,2,10,2,37
+UK without 99030,Shuffled,0,1,FoodFrustration,4,8,18,45
+UK without 99030,Shuffled,0,1,ShortIsolation,5,10,7,31
+UK without 99030,Shuffled,0,2,FoodAnticipation,4,8,17,22
+UK without 99030,Shuffled,0,2,FoodFrustration,4,8,27,36
+UK without 99030,Shuffled,0,2,ShortIsolation,5,10,19,19
+UK without 99030,Repeated,0,0,FoodAnticipation,6,6,20,19
+UK without 99030,Repeated,0,0,FoodFrustration,4,8,18,45
+UK without 99030,Repeated,0,0,ShortIsolation,5,10,12,26
+UK without 99030,Repeated,0,1,FoodAnticipation,2,10,2,37
+UK without 99030,Repeated,0,1,FoodFrustration,4,8,18,45
+UK without 99030,Repeated,0,1,ShortIsolation,5,10,7,31
+UK without 99030,Repeated,0,2,FoodAnticipation,4,8,17,22
+UK without 99030,Repeated,0,2,FoodFrustration,4,8,27,36
+UK without 99030,Repeated,0,2,ShortIsolation,5,10,19,19
+UK without 99030,Repeated,1,0,FoodAnticipation,4,8,8,31
+UK without 99030,Repeated,1,0,FoodFrustration,4,8,23,40
+UK without 99030,Repeated,1,0,ShortIsolation,5,10,14,24
+UK without 99030,Repeated,1,1,FoodAnticipation,5,7,18,21
+UK without 99030,Repeated,1,1,FoodFrustration,4,8,23,40
+UK without 99030,Repeated,1,1,ShortIsolation,5,10,15,23
+UK without 99030,Repeated,1,2,FoodAnticipation,3,9,13,26
+UK without 99030,Repeated,1,2,FoodFrustration,4,8,17,46
+UK without 99030,Repeated,1,2,ShortIsolation,5,10,9,29
+UK without 99030,Repeated,2,0,FoodAnticipation,4,8,7,32
+UK without 99030,Repeated,2,0,FoodFrustration,4,8,16,47
+UK without 99030,Repeated,2,0,ShortIsolation,4,11,12,26
+UK without 99030,Repeated,2,1,FoodAnticipation,6,6,27,12
+UK without 99030,Repeated,2,1,FoodFrustration,5,7,33,30
+UK without 99030,Repeated,2,1,ShortIsolation,6,9,15,23
+UK without 99030,Repeated,2,2,FoodAnticipation,2,10,5,34
+UK without 99030,Repeated,2,2,FoodFrustration,3,9,14,49
+UK without 99030,Repeated,2,2,ShortIsolation,5,10,11,27
+UK without 99030,Repeated,3,0,FoodAnticipation,5,7,20,19
+UK without 99030,Repeated,3,0,FoodFrustration,4,8,27,36
+UK without 99030,Repeated,3,0,ShortIsolation,5,10,11,27
+UK without 99030,Repeated,3,1,FoodAnticipation,5,7,14,25
+UK without 99030,Repeated,3,1,FoodFrustration,5,7,28,35
+UK without 99030,Repeated,3,1,ShortIsolation,6,9,15,23
+UK without 99030,Repeated,3,2,FoodAnticipation,2,10,5,34
+UK without 99030,Repeated,3,2,FoodFrustration,3,9,8,55
+UK without 99030,Repeated,3,2,ShortIsolation,4,11,12,26
+UK without 99030,Repeated,4,0,FoodAnticipation,1,11,5,34
+UK without 99030,Repeated,4,0,FoodFrustration,3,9,8,55
+UK without 99030,Repeated,4,0,ShortIsolation,5,10,9,29
+UK without 99030,Repeated,4,1,FoodAnticipation,5,7,17,22
+UK without 99030,Repeated,4,1,FoodFrustration,5,7,34,29
+UK without 99030,Repeated,4,1,ShortIsolation,5,10,12,26
+UK without 99030,Repeated,4,2,FoodAnticipation,6,6,17,22
+UK without 99030,Repeated,4,2,FoodFrustration,4,8,21,42
+UK without 99030,Repeated,4,2,ShortIsolation,5,10,17,21
+UK without 99030,LeaveOneOut,0,0,FoodAnticipation,1,11,3,36
+UK without 99030,LeaveOneOut,0,0,FoodFrustration,1,11,5,58
+UK without 99030,LeaveOneOut,0,0,ShortIsolation,1,14,2,36
+UK without 99030,LeaveOneOut,0,1,FoodAnticipation,1,11,1,38
+UK without 99030,LeaveOneOut,0,1,FoodFrustration,1,11,2,61
+UK without 99030,LeaveOneOut,0,1,ShortIsolation,1,14,2,36
+UK without 99030,LeaveOneOut,0,2,FoodAnticipation,0,12,0,39
+UK without 99030,LeaveOneOut,0,2,FoodFrustration,0,12,0,63
+UK without 99030,LeaveOneOut,0,2,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,3,FoodAnticipation,1,11,2,37
+UK without 99030,LeaveOneOut,0,3,FoodFrustration,1,11,3,60
+UK without 99030,LeaveOneOut,0,3,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,4,FoodAnticipation,0,12,0,39
+UK without 99030,LeaveOneOut,0,4,FoodFrustration,1,11,1,62
+UK without 99030,LeaveOneOut,0,4,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,5,FoodAnticipation,1,11,1,38
+UK without 99030,LeaveOneOut,0,5,FoodFrustration,1,11,7,56
+UK without 99030,LeaveOneOut,0,5,ShortIsolation,0,15,0,38
+UK without 99030,LeaveOneOut,0,6,FoodAnticipation,1,11,8,31
+UK without 99030,LeaveOneOut,0,6,FoodFrustration,1,11,12,51
+UK without 99030,LeaveOneOut,0,6,ShortIsolation,1,14,6,32
+UK without 99030,LeaveOneOut,0,7,FoodAnticipation,1,11,5,34
+UK without 99030,LeaveOneOut,0,7,FoodFrustration,1,11,6,57
+UK without 99030,LeaveOneOut,0,7,ShortIsolation,1,14,4,34
+UK without 99030,LeaveOneOut,0,8,FoodAnticipation,1,11,4,35
+UK without 99030,LeaveOneOut,0,8,FoodFrustration,1,11,3,60
+UK without 99030,LeaveOneOut,0,8,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,9,FoodAnticipation,1,11,4,35
+UK without 99030,LeaveOneOut,0,9,FoodFrustration,1,11,9,54
+UK without 99030,LeaveOneOut,0,9,ShortIsolation,1,14,2,36
+UK without 99030,LeaveOneOut,0,10,FoodAnticipation,1,11,4,35
+UK without 99030,LeaveOneOut,0,10,FoodFrustration,0,12,0,63
+UK without 99030,LeaveOneOut,0,10,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,11,FoodAnticipation,0,12,0,39
+UK without 99030,LeaveOneOut,0,11,FoodFrustration,1,11,1,62
+UK without 99030,LeaveOneOut,0,11,ShortIsolation,0,15,0,38
+UK without 99030,LeaveOneOut,0,12,FoodAnticipation,1,11,2,37
+UK without 99030,LeaveOneOut,0,12,FoodFrustration,0,12,0,63
+UK without 99030,LeaveOneOut,0,12,ShortIsolation,1,14,5,33
+UK without 99030,LeaveOneOut,0,13,FoodAnticipation,1,11,3,36
+UK without 99030,LeaveOneOut,0,13,FoodFrustration,1,11,6,57
+UK without 99030,LeaveOneOut,0,13,ShortIsolation,0,15,0,38
+UK without 99030,LeaveOneOut,0,14,FoodAnticipation,0,12,0,39
+UK without 99030,LeaveOneOut,0,14,FoodFrustration,0,12,0,63
+UK without 99030,LeaveOneOut,0,14,ShortIsolation,1,14,2,36
+UK without 99030,LeaveOneOut,0,15,FoodAnticipation,0,12,0,39
+UK without 99030,LeaveOneOut,0,15,FoodFrustration,0,12,0,63
+UK without 99030,LeaveOneOut,0,15,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,16,FoodAnticipation,0,12,0,39
+UK without 99030,LeaveOneOut,0,16,FoodFrustration,1,11,8,55
+UK without 99030,LeaveOneOut,0,16,ShortIsolation,1,14,1,37
+UK without 99030,LeaveOneOut,0,17,FoodAnticipation,1,11,2,37
+UK without 99030,LeaveOneOut,0,17,FoodFrustration,0,12,0,63
+UK without 99030,LeaveOneOut,0,17,ShortIsolation,1,14,8,30
+UK without 99030,Balance,0,0,FoodAnticipation,4,8,13,26
+UK without 99030,Balance,0,0,FoodFrustration,5,7,21,42
+UK without 99030,Balance,0,0,ShortIsolation,6,9,13,25
+UK without 99030,Balance,0,1,FoodAnticipation,4,8,14,25
+UK without 99030,Balance,0,1,FoodFrustration,3,9,21,42
+UK without 99030,Balance,0,1,ShortIsolation,5,10,12,26
+UK without 99030,Balance,0,2,FoodAnticipation,4,8,12,27
+UK without 99030,Balance,0,2,FoodFrustration,4,8,21,42
+UK without 99030,Balance,0,2,ShortIsolation,4,11,13,25
+UK without 99030,Types,0,0,FoodAnticipation,4,8,11,28
+UK without 99030,Types,0,0,FoodFrustration,4,8,26,37
+UK without 99030,Types,0,0,ShortIsolation,5,10,17,21
+UK without 99030,Types,0,1,FoodAnticipation,4,8,10,29
+UK without 99030,Types,0,1,FoodFrustration,4,8,20,43
+UK without 99030,Types,0,1,ShortIsolation,5,10,7,31
+UK without 99030,Types,0,2,FoodAnticipation,4,8,18,21
+UK without 99030,Types,0,2,FoodFrustration,4,8,17,46
+UK without 99030,Types,0,2,ShortIsolation,5,10,14,24
+UK without 99030,Optimized,0,0,FoodAnticipation,4,8,13,26
+UK without 99030,Optimized,0,0,FoodFrustration,4,8,18,45
+UK without 99030,Optimized,0,0,ShortIsolation,5,10,13,25
+UK without 99030,Optimized,0,1,FoodAnticipation,4,8,14,25
+UK without 99030,Optimized,0,1,FoodFrustration,4,8,24,39
+UK without 99030,Optimized,0,1,ShortIsolation,5,10,12,26
+UK without 99030,Optimized,0,2,FoodAnticipation,4,8,12,27
+UK without 99030,Optimized,0,2,FoodFrustration,4,8,21,42
+UK without 99030,Optimized,0,2,ShortIsolation,5,10,13,25
+UK complete,GroupKFold,0,0,FoodAnticipation,1,7,54,27
+UK complete,GroupKFold,0,0,FoodFrustration,1,7,17,40
+UK complete,GroupKFold,0,0,ShortIsolation,1,7,146,18
+UK complete,GroupKFold,0,1,FoodAnticipation,3,5,13,68
+UK complete,GroupKFold,0,1,FoodFrustration,3,5,20,37
+UK complete,GroupKFold,0,1,ShortIsolation,3,5,9,155
+UK complete,GroupKFold,0,2,FoodAnticipation,4,4,14,67
+UK complete,GroupKFold,0,2,FoodFrustration,4,4,20,37
+UK complete,GroupKFold,0,2,ShortIsolation,4,4,9,155
+UK complete,StratifiedGroupKFold,0,0,FoodAnticipation,1,7,54,27
+UK complete,StratifiedGroupKFold,0,0,FoodFrustration,1,7,17,40
+UK complete,StratifiedGroupKFold,0,0,ShortIsolation,1,7,146,18
+UK complete,StratifiedGroupKFold,0,1,FoodAnticipation,4,4,10,71
+UK complete,StratifiedGroupKFold,0,1,FoodFrustration,4,4,19,38
+UK complete,StratifiedGroupKFold,0,1,ShortIsolation,4,4,7,157
+UK complete,StratifiedGroupKFold,0,2,FoodAnticipation,3,5,17,64
+UK complete,StratifiedGroupKFold,0,2,FoodFrustration,3,5,21,36
+UK complete,StratifiedGroupKFold,0,2,ShortIsolation,3,5,11,153
+UK complete,Shuffled,0,0,FoodAnticipation,3,5,13,68
+UK complete,Shuffled,0,0,FoodFrustration,3,5,23,34
+UK complete,Shuffled,0,0,ShortIsolation,3,5,10,154
+UK complete,Shuffled,0,1,FoodAnticipation,3,5,63,18
+UK complete,Shuffled,0,1,FoodFrustration,3,5,26,31
+UK complete,Shuffled,0,1,ShortIsolation,3,5,151,13
+UK complete,Shuffled,0,2,FoodAnticipation,2,6,5,76
+UK complete,Shuffled,0,2,FoodFrustration,2,6,8,49
+UK complete,Shuffled,0,2,ShortIsolation,2,6,3,161
+UK complete,Repeated,0,0,FoodAnticipation,3,5,13,68
+UK complete,Repeated,0,0,FoodFrustration,3,5,23,34
+UK complete,Repeated,0,0,ShortIsolation,3,5,10,154
+UK complete,Repeated,0,1,FoodAnticipation,3,5,63,18
+UK complete,Repeated,0,1,FoodFrustration,3,5,26,31
+UK complete,Repeated,0,1,ShortIsolation,3,5,151,13
+UK complete,Repeated,0,2,FoodAnticipation,2,6,5,76
+UK complete,Repeated,0,2,FoodFrustration,2,6,8,49
+UK complete,Repeated,0,2,ShortIsolation,2,6,3,161
+UK complete,Repeated,1,0,FoodAnticipation,3,5,9,72
+UK complete,Repeated,1,0,FoodFrustration,3,5,11,46
+UK complete,Repeated,1,0,ShortIsolation,3,5,4,160
+UK complete,Repeated,1,1,FoodAnticipation,3,5,66,15
+UK complete,Repeated,1,1,FoodFrustration,3,5,38,19
+UK complete,Repeated,1,1,ShortIsolation,3,5,154,10
+UK complete,Repeated,1,2,FoodAnticipation,2,6,6,75
+UK complete,Repeated,1,2,FoodFrustration,2,6,8,49
+UK complete,Repeated,1,2,ShortIsolation,2,6,6,158
+UK complete,Repeated,2,0,FoodAnticipation,3,5,10,71
+UK complete,Repeated,2,0,FoodFrustration,3,5,15,42
+UK complete,Repeated,2,0,ShortIsolation,3,5,4,160
+UK complete,Repeated,2,1,FoodAnticipation,3,5,65,16
+UK complete,Repeated,2,1,FoodFrustration,3,5,34,23
+UK complete,Repeated,2,1,ShortIsolation,3,5,154,10
+UK complete,Repeated,2,2,FoodAnticipation,2,6,6,75
+UK complete,Repeated,2,2,FoodFrustration,2,6,8,49
+UK complete,Repeated,2,2,ShortIsolation,2,6,6,158
+UK complete,Repeated,3,0,FoodAnticipation,3,5,8,73
+UK complete,Repeated,3,0,FoodFrustration,3,5,10,47
+UK complete,Repeated,3,0,ShortIsolation,3,5,5,159
+UK complete,Repeated,3,1,FoodAnticipation,3,5,61,20
+UK complete,Repeated,3,1,FoodFrustration,3,5,26,31
+UK complete,Repeated,3,1,ShortIsolation,3,5,151,13
+UK complete,Repeated,3,2,FoodAnticipation,2,6,12,69
+UK complete,Repeated,3,2,FoodFrustration,2,6,21,36
+UK complete,Repeated,3,2,ShortIsolation,2,6,8,156
+UK complete,Repeated,4,0,FoodAnticipation,3,5,58,23
+UK complete,Repeated,4,0,FoodFrustration,3,5,24,33
+UK complete,Repeated,4,0,ShortIsolation,3,5,150,14
+UK complete,Repeated,4,1,FoodAnticipation,3,5,14,67
+UK complete,Repeated,4,1,FoodFrustration,3,5,24,33
+UK complete,Repeated,4,1,ShortIsolation,3,5,9,155
+UK complete,Repeated,4,2,FoodAnticipation,2,6,9,72
+UK complete,Repeated,4,2,FoodFrustration,2,6,9,48
+UK complete,Repeated,4,2,ShortIsolation,2,6,5,159
+UK complete,LeaveOneOut,0,0,FoodAnticipation,1,7,3,78
+UK complete,LeaveOneOut,0,0,FoodFrustration,1,7,5,52
+UK complete,LeaveOneOut,0,0,ShortIsolation,1,7,2,162
+UK complete,LeaveOneOut,0,1,FoodAnticipation,1,7,1,80
+UK complete,LeaveOneOut,0,1,FoodFrustration,1,7,2,55
+UK complete,LeaveOneOut,0,1,ShortIsolation,1,7,2,162
+UK complete,LeaveOneOut,0,2,FoodAnticipation,1,7,2,79
+UK complete,LeaveOneOut,0,2,FoodFrustration,1,7,3,54
+UK complete,LeaveOneOut,0,2,ShortIsolation,1,7,1,163
+UK complete,LeaveOneOut,0,3,FoodAnticipation,1,7,8,73
+UK complete,LeaveOneOut,0,3,FoodFrustration,1,7,12,45
+UK complete,LeaveOneOut,0,3,ShortIsolation,1,7,6,158
+UK complete,LeaveOneOut,0,4,FoodAnticipation,1,7,5,76
+UK complete,LeaveOneOut,0,4,FoodFrustration,1,7,6,51
+UK complete,LeaveOneOut,0,4,ShortIsolation,1,7,4,160
+UK complete,LeaveOneOut,0,5,FoodAnticipation,1,7,4,77
+UK complete,LeaveOneOut,0,5,FoodFrustration,1,7,3,54
+UK complete,LeaveOneOut,0,5,ShortIsolation,1,7,1,163
+UK complete,LeaveOneOut,0,6,FoodAnticipation,1,7,54,27
+UK complete,LeaveOneOut,0,6,FoodFrustration,1,7,17,40
+UK complete,LeaveOneOut,0,6,ShortIsolation,1,7,146,18
+UK complete,LeaveOneOut,0,7,FoodAnticipation,1,7,4,77
+UK complete,LeaveOneOut,0,7,FoodFrustration,1,7,9,48
+UK complete,LeaveOneOut,0,7,ShortIsolation,1,7,2,162
+UK complete,Balance,0,0,FoodAnticipation,3,5,13,68
+UK complete,Balance,0,0,FoodFrustration,3,5,20,37
+UK complete,Balance,0,0,ShortIsolation,3,5,9,155
+UK complete,Balance,0,1,FoodAnticipation,3,5,13,68
+UK complete,Balance,0,1,FoodFrustration,3,5,18,39
+UK complete,Balance,0,1,ShortIsolation,3,5,7,157
+UK complete,Balance,0,2,FoodAnticipation,2,6,55,26
+UK complete,Balance,0,2,FoodFrustration,2,6,19,38
+UK complete,Balance,0,2,ShortIsolation,2,6,148,16
+UK complete,Types,0,0,FoodAnticipation,2,6,5,76
+UK complete,Types,0,0,FoodFrustration,2,6,8,49
+UK complete,Types,0,0,ShortIsolation,2,6,3,161
+UK complete,Types,0,1,FoodAnticipation,3,5,62,19
+UK complete,Types,0,1,FoodFrustration,3,5,29,28
+UK complete,Types,0,1,ShortIsolation,3,5,149,15
+UK complete,Types,0,2,FoodAnticipation,3,5,14,67
+UK complete,Types,0,2,FoodFrustration,3,5,20,37
+UK complete,Types,0,2,ShortIsolation,3,5,12,152
+UK complete,Optimized,0,0,FoodAnticipation,2,6,55,26
+UK complete,Optimized,0,0,FoodFrustration,2,6,19,38
+UK complete,Optimized,0,0,ShortIsolation,2,6,148,16
+UK complete,Optimized,0,1,FoodAnticipation,3,5,13,68
+UK complete,Optimized,0,1,FoodFrustration,3,5,18,39
+UK complete,Optimized,0,1,ShortIsolation,3,5,7,157
+UK complete,Optimized,0,2,FoodAnticipation,3,5,13,68
+UK complete,Optimized,0,2,FoodFrustration,3,5,20,37
+UK complete,Optimized,0,2,ShortIsolation,3,5,9,155

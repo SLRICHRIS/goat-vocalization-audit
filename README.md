@@ -2,6 +2,16 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## Phases 38 and 40 · Full retraining, multiple classes and species hierarchies
+
+[13-page report](generalization/Goat_Vocalization_Phases_38_40.pdf) · [Results, code and reproduction](generalization/README.md) · [18 graphs](generalization/figures/README.md) · [31 tables](generalization/tables/) · [Refitting protocol](generalization/docs/phase38.md) · [Multiclass method](generalization/docs/multiclass.md) · [Hierarchical design](generalization/docs/hierarchy.md)
+
+**Whether the optimized rule completed more evaluations than GroupKFold depended on how the validation folds were handled.** On 256 matched whole-animal draws, the optimized rule completed all seven species 225 times versus 208 when keeping the original validation assignments. Rebuilding from the active animals reversed those counts to 181 versus 218. Fresh constrained folds require three distinct contributors to each class in every development panel.
+
+Both fresh rules worked on 167 draws. The median difference in animal-weighted macro F1 was +0.69 percentage points. The central 95% ranged from −4.53 to +5.70 points. These conditional results leave the predictive advantage unresolved.
+
+The multiclass analysis counted feasible assignments for three UK and eight Italian contexts. Under a separate fixed-design check, the optimized rule’s mean 98.24% feasibility fell to 74.30% when requiring all seven species and all three layouts to run on the same sampled animals. These analyses retain their original phase numbers. No results are claimed for Phases 36, 37 or 39.
+
 ## Phases 33–35 · When does validation depend on one animal?
 
 [10-page report](partitions/Goat_Vocalization_Phases_33_35.pdf) · [Methods and reproduction](partitions/README.md) · [14 figures](partitions/figures/README.md) · [23 tables](partitions/tables/) · [Assignment algorithm](partitions/src/assignment.py) · [Prior work](partitions/docs/prior_work.md)

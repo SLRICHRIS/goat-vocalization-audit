@@ -1,0 +1,255 @@
+task,mode,rule,status,attempts
+Cow/cattle,preserve,Balance,ok,256
+Cow/cattle,preserve,Fixed logistic,ok,256
+Cow/cattle,preserve,GroupKFold,ok,256
+Cow/cattle,preserve,LeaveOneOut,ok,256
+Cow/cattle,preserve,Optimized,ok,256
+Cow/cattle,preserve,Repeated,inner_class,1
+Cow/cattle,preserve,Repeated,ok,255
+Cow/cattle,preserve,Shuffled,inner_class,1
+Cow/cattle,preserve,Shuffled,ok,255
+Cow/cattle,preserve,StratifiedGroupKFold,ok,256
+Cow/cattle,preserve,Types,ok,256
+Cow/cattle,rebuild,Balance,ok,256
+Cow/cattle,rebuild,Fixed logistic,ok,256
+Cow/cattle,rebuild,GroupKFold,ok,256
+Cow/cattle,rebuild,LeaveOneOut,ok,256
+Cow/cattle,rebuild,Optimized,ok,256
+Cow/cattle,rebuild,Repeated,ok,256
+Cow/cattle,rebuild,Shuffled,ok,256
+Cow/cattle,rebuild,StratifiedGroupKFold,ok,256
+Cow/cattle,rebuild,Types,ok,256
+Goat,preserve,Balance,ok,256
+Goat,preserve,Fixed logistic,ok,256
+Goat,preserve,GroupKFold,inner_class,2
+Goat,preserve,GroupKFold,ok,254
+Goat,preserve,LeaveOneOut,ok,256
+Goat,preserve,Optimized,ok,256
+Goat,preserve,Repeated,inner_class,6
+Goat,preserve,Repeated,ok,250
+Goat,preserve,Shuffled,inner_class,1
+Goat,preserve,Shuffled,ok,255
+Goat,preserve,StratifiedGroupKFold,inner_class,7
+Goat,preserve,StratifiedGroupKFold,ok,249
+Goat,preserve,Types,ok,256
+Goat,rebuild,Balance,insufficient_carriers,1
+Goat,rebuild,Balance,ok,255
+Goat,rebuild,Fixed logistic,ok,256
+Goat,rebuild,GroupKFold,ok,256
+Goat,rebuild,LeaveOneOut,ok,256
+Goat,rebuild,Optimized,insufficient_carriers,1
+Goat,rebuild,Optimized,ok,255
+Goat,rebuild,Repeated,insufficient_carriers,1
+Goat,rebuild,Repeated,ok,255
+Goat,rebuild,Shuffled,insufficient_carriers,1
+Goat,rebuild,Shuffled,ok,255
+Goat,rebuild,StratifiedGroupKFold,ok,256
+Goat,rebuild,Types,insufficient_carriers,1
+Goat,rebuild,Types,ok,255
+Horse,preserve,Balance,ok,256
+Horse,preserve,Fixed logistic,ok,256
+Horse,preserve,GroupKFold,ok,256
+Horse,preserve,LeaveOneOut,ok,256
+Horse,preserve,Optimized,ok,256
+Horse,preserve,Repeated,inner_class,5
+Horse,preserve,Repeated,ok,251
+Horse,preserve,Shuffled,inner_class,2
+Horse,preserve,Shuffled,ok,254
+Horse,preserve,StratifiedGroupKFold,inner_class,4
+Horse,preserve,StratifiedGroupKFold,ok,252
+Horse,preserve,Types,inner_class,1
+Horse,preserve,Types,ok,255
+Horse,rebuild,Balance,ok,256
+Horse,rebuild,Fixed logistic,ok,256
+Horse,rebuild,GroupKFold,ok,256
+Horse,rebuild,LeaveOneOut,ok,256
+Horse,rebuild,Optimized,ok,256
+Horse,rebuild,Repeated,ok,256
+Horse,rebuild,Shuffled,ok,256
+Horse,rebuild,StratifiedGroupKFold,ok,256
+Horse,rebuild,Types,ok,256
+Pig,preserve,Balance,ok,256
+Pig,preserve,Fixed logistic,ok,256
+Pig,preserve,GroupKFold,ok,256
+Pig,preserve,LeaveOneOut,ok,256
+Pig,preserve,Optimized,ok,256
+Pig,preserve,Repeated,ok,256
+Pig,preserve,Shuffled,ok,256
+Pig,preserve,StratifiedGroupKFold,ok,256
+Pig,preserve,Types,ok,256
+Pig,rebuild,Balance,ok,256
+Pig,rebuild,Fixed logistic,ok,256
+Pig,rebuild,GroupKFold,ok,256
+Pig,rebuild,LeaveOneOut,ok,256
+Pig,rebuild,Optimized,ok,256
+Pig,rebuild,Repeated,ok,256
+Pig,rebuild,Shuffled,ok,256
+Pig,rebuild,StratifiedGroupKFold,ok,256
+Pig,rebuild,Types,ok,256
+Przewalski's horse,preserve,Balance,inner_class,43
+Przewalski's horse,preserve,Balance,ok,213
+Przewalski's horse,preserve,Fixed logistic,ok,256
+Przewalski's horse,preserve,GroupKFold,inner_class,38
+Przewalski's horse,preserve,GroupKFold,ok,218
+Przewalski's horse,preserve,LeaveOneOut,inner_class,9
+Przewalski's horse,preserve,LeaveOneOut,ok,247
+Przewalski's horse,preserve,Optimized,inner_class,25
+Przewalski's horse,preserve,Optimized,ok,231
+Przewalski's horse,preserve,Repeated,inner_class,108
+Przewalski's horse,preserve,Repeated,ok,148
+Przewalski's horse,preserve,Shuffled,inner_class,29
+Przewalski's horse,preserve,Shuffled,ok,227
+Przewalski's horse,preserve,StratifiedGroupKFold,inner_class,45
+Przewalski's horse,preserve,StratifiedGroupKFold,ok,211
+Przewalski's horse,preserve,Types,inner_class,25
+Przewalski's horse,preserve,Types,ok,231
+Przewalski's horse,rebuild,Balance,inner_class,7
+Przewalski's horse,rebuild,Balance,insufficient_carriers,57
+Przewalski's horse,rebuild,Balance,ok,192
+Przewalski's horse,rebuild,Fixed logistic,ok,256
+Przewalski's horse,rebuild,GroupKFold,inner_class,34
+Przewalski's horse,rebuild,GroupKFold,ok,222
+Przewalski's horse,rebuild,LeaveOneOut,inner_class,9
+Przewalski's horse,rebuild,LeaveOneOut,ok,247
+Przewalski's horse,rebuild,Optimized,inner_class,7
+Przewalski's horse,rebuild,Optimized,insufficient_carriers,57
+Przewalski's horse,rebuild,Optimized,ok,192
+Przewalski's horse,rebuild,Repeated,inner_class,7
+Przewalski's horse,rebuild,Repeated,insufficient_carriers,57
+Przewalski's horse,rebuild,Repeated,ok,192
+Przewalski's horse,rebuild,Shuffled,inner_class,7
+Przewalski's horse,rebuild,Shuffled,insufficient_carriers,57
+Przewalski's horse,rebuild,Shuffled,ok,192
+Przewalski's horse,rebuild,StratifiedGroupKFold,inner_class,9
+Przewalski's horse,rebuild,StratifiedGroupKFold,ok,247
+Przewalski's horse,rebuild,Types,inner_class,7
+Przewalski's horse,rebuild,Types,insufficient_carriers,57
+Przewalski's horse,rebuild,Types,ok,192
+Sheep,preserve,Balance,ok,256
+Sheep,preserve,Fixed logistic,ok,256
+Sheep,preserve,GroupKFold,ok,256
+Sheep,preserve,LeaveOneOut,ok,256
+Sheep,preserve,Optimized,ok,256
+Sheep,preserve,Repeated,ok,256
+Sheep,preserve,Shuffled,ok,256
+Sheep,preserve,StratifiedGroupKFold,ok,256
+Sheep,preserve,Types,ok,256
+Sheep,rebuild,Balance,ok,256
+Sheep,rebuild,Fixed logistic,ok,256
+Sheep,rebuild,GroupKFold,ok,256
+Sheep,rebuild,LeaveOneOut,ok,256
+Sheep,rebuild,Optimized,ok,256
+Sheep,rebuild,Repeated,ok,256
+Sheep,rebuild,Shuffled,ok,256
+Sheep,rebuild,StratifiedGroupKFold,ok,256
+Sheep,rebuild,Types,ok,256
+UK nine,preserve,Balance,inner_folds,14
+UK nine,preserve,Balance,ok,242
+UK nine,preserve,Fixed logistic,ok,256
+UK nine,preserve,GroupKFold,inner_folds,15
+UK nine,preserve,GroupKFold,ok,241
+UK nine,preserve,LeaveOneOut,ok,256
+UK nine,preserve,Optimized,inner_folds,14
+UK nine,preserve,Optimized,ok,242
+UK nine,preserve,Repeated,inner_folds,30
+UK nine,preserve,Repeated,ok,226
+UK nine,preserve,Shuffled,inner_folds,11
+UK nine,preserve,Shuffled,ok,245
+UK nine,preserve,StratifiedGroupKFold,inner_folds,22
+UK nine,preserve,StratifiedGroupKFold,ok,234
+UK nine,preserve,Types,inner_folds,9
+UK nine,preserve,Types,ok,247
+UK nine,rebuild,Balance,insufficient_carriers,28
+UK nine,rebuild,Balance,ok,228
+UK nine,rebuild,Fixed logistic,ok,256
+UK nine,rebuild,GroupKFold,insufficient_groups,28
+UK nine,rebuild,GroupKFold,ok,228
+UK nine,rebuild,LeaveOneOut,ok,256
+UK nine,rebuild,Optimized,insufficient_carriers,28
+UK nine,rebuild,Optimized,ok,228
+UK nine,rebuild,Repeated,insufficient_carriers,28
+UK nine,rebuild,Repeated,ok,228
+UK nine,rebuild,Shuffled,insufficient_carriers,28
+UK nine,rebuild,Shuffled,ok,228
+UK nine,rebuild,StratifiedGroupKFold,insufficient_groups,28
+UK nine,rebuild,StratifiedGroupKFold,ok,228
+UK nine,rebuild,Types,insufficient_carriers,28
+UK nine,rebuild,Types,ok,228
+UK paired,preserve,Balance,inner_folds,6
+UK paired,preserve,Balance,ok,250
+UK paired,preserve,Fixed logistic,ok,256
+UK paired,preserve,GroupKFold,inner_folds,11
+UK paired,preserve,GroupKFold,ok,245
+UK paired,preserve,LeaveOneOut,inner_folds,2
+UK paired,preserve,LeaveOneOut,ok,254
+UK paired,preserve,Optimized,inner_folds,5
+UK paired,preserve,Optimized,ok,251
+UK paired,preserve,Repeated,inner_folds,23
+UK paired,preserve,Repeated,ok,233
+UK paired,preserve,Shuffled,inner_folds,5
+UK paired,preserve,Shuffled,ok,251
+UK paired,preserve,StratifiedGroupKFold,inner_folds,12
+UK paired,preserve,StratifiedGroupKFold,ok,244
+UK paired,preserve,Types,inner_folds,9
+UK paired,preserve,Types,ok,247
+UK paired,rebuild,Balance,inner_class,1
+UK paired,rebuild,Balance,insufficient_carriers,14
+UK paired,rebuild,Balance,ok,241
+UK paired,rebuild,Fixed logistic,ok,256
+UK paired,rebuild,GroupKFold,insufficient_groups,15
+UK paired,rebuild,GroupKFold,ok,241
+UK paired,rebuild,LeaveOneOut,inner_class,2
+UK paired,rebuild,LeaveOneOut,ok,254
+UK paired,rebuild,Optimized,inner_class,1
+UK paired,rebuild,Optimized,insufficient_carriers,14
+UK paired,rebuild,Optimized,ok,241
+UK paired,rebuild,Repeated,inner_class,1
+UK paired,rebuild,Repeated,insufficient_carriers,14
+UK paired,rebuild,Repeated,ok,241
+UK paired,rebuild,Shuffled,inner_class,1
+UK paired,rebuild,Shuffled,insufficient_carriers,14
+UK paired,rebuild,Shuffled,ok,241
+UK paired,rebuild,StratifiedGroupKFold,insufficient_groups,15
+UK paired,rebuild,StratifiedGroupKFold,ok,241
+UK paired,rebuild,Types,inner_class,1
+UK paired,rebuild,Types,insufficient_carriers,14
+UK paired,rebuild,Types,ok,241
+Wild boar,preserve,Balance,inner_class,4
+Wild boar,preserve,Balance,ok,252
+Wild boar,preserve,Fixed logistic,ok,256
+Wild boar,preserve,GroupKFold,inner_class,8
+Wild boar,preserve,GroupKFold,ok,248
+Wild boar,preserve,LeaveOneOut,inner_class,2
+Wild boar,preserve,LeaveOneOut,ok,254
+Wild boar,preserve,Optimized,inner_class,7
+Wild boar,preserve,Optimized,ok,249
+Wild boar,preserve,Repeated,inner_class,31
+Wild boar,preserve,Repeated,ok,225
+Wild boar,preserve,Shuffled,inner_class,10
+Wild boar,preserve,Shuffled,ok,246
+Wild boar,preserve,StratifiedGroupKFold,inner_class,5
+Wild boar,preserve,StratifiedGroupKFold,ok,251
+Wild boar,preserve,Types,inner_class,8
+Wild boar,preserve,Types,ok,248
+Wild boar,rebuild,Balance,inner_class,2
+Wild boar,rebuild,Balance,insufficient_carriers,10
+Wild boar,rebuild,Balance,ok,244
+Wild boar,rebuild,Fixed logistic,ok,256
+Wild boar,rebuild,GroupKFold,inner_class,4
+Wild boar,rebuild,GroupKFold,ok,252
+Wild boar,rebuild,LeaveOneOut,inner_class,2
+Wild boar,rebuild,LeaveOneOut,ok,254
+Wild boar,rebuild,Optimized,inner_class,2
+Wild boar,rebuild,Optimized,insufficient_carriers,10
+Wild boar,rebuild,Optimized,ok,244
+Wild boar,rebuild,Repeated,inner_class,2
+Wild boar,rebuild,Repeated,insufficient_carriers,10
+Wild boar,rebuild,Repeated,ok,244
+Wild boar,rebuild,Shuffled,inner_class,2
+Wild boar,rebuild,Shuffled,insufficient_carriers,10
+Wild boar,rebuild,Shuffled,ok,244
+Wild boar,rebuild,StratifiedGroupKFold,inner_class,2
+Wild boar,rebuild,StratifiedGroupKFold,ok,254
+Wild boar,rebuild,Types,inner_class,2
+Wild boar,rebuild,Types,insufficient_carriers,10
+Wild boar,rebuild,Types,ok,244

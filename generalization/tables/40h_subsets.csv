@@ -1,0 +1,2959 @@
+task,rule,joint,animals,distinct,feasible,subsets
+Cow/cattle,GroupKFold,0,32,0,1,1
+Cow/cattle,GroupKFold,0,32,1,0,32
+Cow/cattle,GroupKFold,0,32,2,0,496
+Cow/cattle,GroupKFold,0,32,3,2,4960
+Cow/cattle,GroupKFold,0,32,4,395,35960
+Cow/cattle,GroupKFold,0,32,5,9653,201376
+Cow/cattle,GroupKFold,0,32,6,121622,906192
+Cow/cattle,GroupKFold,0,32,7,921543,3365856
+Cow/cattle,GroupKFold,0,32,8,4632237,10518300
+Cow/cattle,GroupKFold,0,32,9,16820985,28048800
+Cow/cattle,GroupKFold,0,32,10,47153711,64512240
+Cow/cattle,GroupKFold,0,32,11,106904710,129024480
+Cow/cattle,GroupKFold,0,32,12,202290422,225792840
+Cow/cattle,GroupKFold,0,32,13,326385271,347373600
+Cow/cattle,GroupKFold,0,32,14,455595696,471435600
+Cow/cattle,GroupKFold,0,32,15,555586836,565722720
+Cow/cattle,GroupKFold,0,32,16,595575922,601080390
+Cow/cattle,GroupKFold,0,32,17,563190406,565722720
+Cow/cattle,GroupKFold,0,32,18,470453912,471435600
+Cow/cattle,GroupKFold,0,32,19,347056014,347373600
+Cow/cattle,GroupKFold,0,32,20,225708438,225792840
+Cow/cattle,GroupKFold,0,32,21,129006498,129024480
+Cow/cattle,GroupKFold,0,32,22,64509284,64512240
+Cow/cattle,GroupKFold,0,32,23,28048448,28048800
+Cow/cattle,GroupKFold,0,32,24,10518273,10518300
+Cow/cattle,GroupKFold,0,32,25,3365855,3365856
+Cow/cattle,GroupKFold,0,32,26,906192,906192
+Cow/cattle,GroupKFold,0,32,27,201376,201376
+Cow/cattle,GroupKFold,0,32,28,35960,35960
+Cow/cattle,GroupKFold,0,32,29,4960,4960
+Cow/cattle,GroupKFold,0,32,30,496,496
+Cow/cattle,GroupKFold,0,32,31,32,32
+Cow/cattle,GroupKFold,0,32,32,1,1
+Cow/cattle,StratifiedGroupKFold,0,32,0,1,1
+Cow/cattle,StratifiedGroupKFold,0,32,1,0,32
+Cow/cattle,StratifiedGroupKFold,0,32,2,0,496
+Cow/cattle,StratifiedGroupKFold,0,32,3,8,4960
+Cow/cattle,StratifiedGroupKFold,0,32,4,597,35960
+Cow/cattle,StratifiedGroupKFold,0,32,5,12504,201376
+Cow/cattle,StratifiedGroupKFold,0,32,6,144036,906192
+Cow/cattle,StratifiedGroupKFold,0,32,7,1026888,3365856
+Cow/cattle,StratifiedGroupKFold,0,32,8,4957335,10518300
+Cow/cattle,StratifiedGroupKFold,0,32,9,17548459,28048800
+Cow/cattle,StratifiedGroupKFold,0,32,10,48420991,64512240
+Cow/cattle,StratifiedGroupKFold,0,32,11,108692761,129024480
+Cow/cattle,StratifiedGroupKFold,0,32,12,204375183,225792840
+Cow/cattle,StratifiedGroupKFold,0,32,13,328414868,347373600
+Cow/cattle,StratifiedGroupKFold,0,32,14,457254274,471435600
+Cow/cattle,StratifiedGroupKFold,0,32,15,556726423,565722720
+Cow/cattle,StratifiedGroupKFold,0,32,16,596232963,601080390
+Cow/cattle,StratifiedGroupKFold,0,32,17,563506372,565722720
+Cow/cattle,StratifiedGroupKFold,0,32,18,470579269,471435600
+Cow/cattle,StratifiedGroupKFold,0,32,19,347096352,347373600
+Cow/cattle,StratifiedGroupKFold,0,32,20,225718700,225792840
+Cow/cattle,StratifiedGroupKFold,0,32,21,129008483,129024480
+Cow/cattle,StratifiedGroupKFold,0,32,22,64509558,64512240
+Cow/cattle,StratifiedGroupKFold,0,32,23,28048472,28048800
+Cow/cattle,StratifiedGroupKFold,0,32,24,10518274,10518300
+Cow/cattle,StratifiedGroupKFold,0,32,25,3365855,3365856
+Cow/cattle,StratifiedGroupKFold,0,32,26,906192,906192
+Cow/cattle,StratifiedGroupKFold,0,32,27,201376,201376
+Cow/cattle,StratifiedGroupKFold,0,32,28,35960,35960
+Cow/cattle,StratifiedGroupKFold,0,32,29,4960,4960
+Cow/cattle,StratifiedGroupKFold,0,32,30,496,496
+Cow/cattle,StratifiedGroupKFold,0,32,31,32,32
+Cow/cattle,StratifiedGroupKFold,0,32,32,1,1
+Cow/cattle,Shuffled,0,32,0,1,1
+Cow/cattle,Shuffled,0,32,1,0,32
+Cow/cattle,Shuffled,0,32,2,0,496
+Cow/cattle,Shuffled,0,32,3,3,4960
+Cow/cattle,Shuffled,0,32,4,417,35960
+Cow/cattle,Shuffled,0,32,5,9883,201376
+Cow/cattle,Shuffled,0,32,6,125322,906192
+Cow/cattle,Shuffled,0,32,7,958011,3365856
+Cow/cattle,Shuffled,0,32,8,4819654,10518300
+Cow/cattle,Shuffled,0,32,9,17428610,28048800
+Cow/cattle,Shuffled,0,32,10,48556649,64512240
+Cow/cattle,Shuffled,0,32,11,109375679,129024480
+Cow/cattle,Shuffled,0,32,12,205745023,225792840
+Cow/cattle,Shuffled,0,32,13,330311303,347373600
+Cow/cattle,Shuffled,0,32,14,459275504,471435600
+Cow/cattle,Shuffled,0,32,15,558455752,565722720
+Cow/cattle,Shuffled,0,32,16,597444037,601080390
+Cow/cattle,Shuffled,0,32,17,564206468,565722720
+Cow/cattle,Shuffled,0,32,18,470913624,471435600
+Cow/cattle,Shuffled,0,32,19,347227480,347373600
+Cow/cattle,Shuffled,0,32,20,225760357,225792840
+Cow/cattle,Shuffled,0,32,21,129018955,129024480
+Cow/cattle,Shuffled,0,32,22,64511564,64512240
+Cow/cattle,Shuffled,0,32,23,28048747,28048800
+Cow/cattle,Shuffled,0,32,24,10518298,10518300
+Cow/cattle,Shuffled,0,32,25,3365856,3365856
+Cow/cattle,Shuffled,0,32,26,906192,906192
+Cow/cattle,Shuffled,0,32,27,201376,201376
+Cow/cattle,Shuffled,0,32,28,35960,35960
+Cow/cattle,Shuffled,0,32,29,4960,4960
+Cow/cattle,Shuffled,0,32,30,496,496
+Cow/cattle,Shuffled,0,32,31,32,32
+Cow/cattle,Shuffled,0,32,32,1,1
+Cow/cattle,Repeated,0,32,0,1,1
+Cow/cattle,Repeated,0,32,1,0,32
+Cow/cattle,Repeated,0,32,2,0,496
+Cow/cattle,Repeated,0,32,3,0,4960
+Cow/cattle,Repeated,0,32,4,0,35960
+Cow/cattle,Repeated,0,32,5,198,201376
+Cow/cattle,Repeated,0,32,6,6885,906192
+Cow/cattle,Repeated,0,32,7,113997,3365856
+Cow/cattle,Repeated,0,32,8,1084085,10518300
+Cow/cattle,Repeated,0,32,9,6316279,28048800
+Cow/cattle,Repeated,0,32,10,24627632,64512240
+Cow/cattle,Repeated,0,32,11,69910123,129024480
+Cow/cattle,Repeated,0,32,12,154089768,225792840
+Cow/cattle,Repeated,0,32,13,275565233,347373600
+Cow/cattle,Repeated,0,32,14,411743274,471435600
+Cow/cattle,Repeated,0,32,15,524386460,565722720
+Cow/cattle,Repeated,0,32,16,577164301,601080390
+Cow/cattle,Repeated,0,32,17,554132100,565722720
+Cow/cattle,Repeated,0,32,18,466721871,471435600
+Cow/cattle,Repeated,0,32,19,345764790,347373600
+Cow/cattle,Repeated,0,32,20,225333483,225792840
+Cow/cattle,Repeated,0,32,21,128915707,129024480
+Cow/cattle,Repeated,0,32,22,64491254,64512240
+Cow/cattle,Repeated,0,32,23,28045607,28048800
+Cow/cattle,Repeated,0,32,24,10517939,10518300
+Cow/cattle,Repeated,0,32,25,3365829,3365856
+Cow/cattle,Repeated,0,32,26,906191,906192
+Cow/cattle,Repeated,0,32,27,201376,201376
+Cow/cattle,Repeated,0,32,28,35960,35960
+Cow/cattle,Repeated,0,32,29,4960,4960
+Cow/cattle,Repeated,0,32,30,496,496
+Cow/cattle,Repeated,0,32,31,32,32
+Cow/cattle,Repeated,0,32,32,1,1
+Cow/cattle,LeaveOneOut,0,32,0,1,1
+Cow/cattle,LeaveOneOut,0,32,1,0,32
+Cow/cattle,LeaveOneOut,0,32,2,0,496
+Cow/cattle,LeaveOneOut,0,32,3,64,4960
+Cow/cattle,LeaveOneOut,0,32,4,2814,35960
+Cow/cattle,LeaveOneOut,0,32,5,51849,201376
+Cow/cattle,LeaveOneOut,0,32,6,448545,906192
+Cow/cattle,LeaveOneOut,0,32,7,2345633,3365856
+Cow/cattle,LeaveOneOut,0,32,8,8772543,10518300
+Cow/cattle,LeaveOneOut,0,32,9,25706505,28048800
+Cow/cattle,LeaveOneOut,0,32,10,62032902,64512240
+Cow/cattle,LeaveOneOut,0,32,11,126952063,129024480
+Cow/cattle,LeaveOneOut,0,32,12,224427845,225792840
+Cow/cattle,LeaveOneOut,0,32,13,346669247,347373600
+Cow/cattle,LeaveOneOut,0,32,14,471153915,471435600
+Cow/cattle,LeaveOneOut,0,32,15,565636998,565722720
+Cow/cattle,LeaveOneOut,0,32,16,601061140,601080390
+Cow/cattle,LeaveOneOut,0,32,17,565719698,565722720
+Cow/cattle,LeaveOneOut,0,32,18,471435302,471435600
+Cow/cattle,LeaveOneOut,0,32,19,347373586,347373600
+Cow/cattle,LeaveOneOut,0,32,20,225792840,225792840
+Cow/cattle,LeaveOneOut,0,32,21,129024480,129024480
+Cow/cattle,LeaveOneOut,0,32,22,64512240,64512240
+Cow/cattle,LeaveOneOut,0,32,23,28048800,28048800
+Cow/cattle,LeaveOneOut,0,32,24,10518300,10518300
+Cow/cattle,LeaveOneOut,0,32,25,3365856,3365856
+Cow/cattle,LeaveOneOut,0,32,26,906192,906192
+Cow/cattle,LeaveOneOut,0,32,27,201376,201376
+Cow/cattle,LeaveOneOut,0,32,28,35960,35960
+Cow/cattle,LeaveOneOut,0,32,29,4960,4960
+Cow/cattle,LeaveOneOut,0,32,30,496,496
+Cow/cattle,LeaveOneOut,0,32,31,32,32
+Cow/cattle,LeaveOneOut,0,32,32,1,1
+Cow/cattle,Balance,0,32,0,1,1
+Cow/cattle,Balance,0,32,1,0,32
+Cow/cattle,Balance,0,32,2,0,496
+Cow/cattle,Balance,0,32,3,5,4960
+Cow/cattle,Balance,0,32,4,475,35960
+Cow/cattle,Balance,0,32,5,10715,201376
+Cow/cattle,Balance,0,32,6,130606,906192
+Cow/cattle,Balance,0,32,7,972804,3365856
+Cow/cattle,Balance,0,32,8,4840544,10518300
+Cow/cattle,Balance,0,32,9,17440330,28048800
+Cow/cattle,Balance,0,32,10,48547243,64512240
+Cow/cattle,Balance,0,32,11,109360235,129024480
+Cow/cattle,Balance,0,32,12,205768338,225792840
+Cow/cattle,Balance,0,32,13,330414433,347373600
+Cow/cattle,Balance,0,32,14,459455476,471435600
+Cow/cattle,Balance,0,32,15,558662819,565722720
+Cow/cattle,Balance,0,32,16,597619448,601080390
+Cow/cattle,Balance,0,32,17,564320323,565722720
+Cow/cattle,Balance,0,32,18,470971013,471435600
+Cow/cattle,Balance,0,32,19,347249902,347373600
+Cow/cattle,Balance,0,32,20,225767046,225792840
+Cow/cattle,Balance,0,32,21,129020432,129024480
+Cow/cattle,Balance,0,32,22,64511792,64512240
+Cow/cattle,Balance,0,32,23,28048769,28048800
+Cow/cattle,Balance,0,32,24,10518299,10518300
+Cow/cattle,Balance,0,32,25,3365856,3365856
+Cow/cattle,Balance,0,32,26,906192,906192
+Cow/cattle,Balance,0,32,27,201376,201376
+Cow/cattle,Balance,0,32,28,35960,35960
+Cow/cattle,Balance,0,32,29,4960,4960
+Cow/cattle,Balance,0,32,30,496,496
+Cow/cattle,Balance,0,32,31,32,32
+Cow/cattle,Balance,0,32,32,1,1
+Cow/cattle,Types,0,32,0,1,1
+Cow/cattle,Types,0,32,1,0,32
+Cow/cattle,Types,0,32,2,0,496
+Cow/cattle,Types,0,32,3,5,4960
+Cow/cattle,Types,0,32,4,523,35960
+Cow/cattle,Types,0,32,5,11798,201376
+Cow/cattle,Types,0,32,6,142761,906192
+Cow/cattle,Types,0,32,7,1055271,3365856
+Cow/cattle,Types,0,32,8,5191715,10518300
+Cow/cattle,Types,0,32,9,18448268,28048800
+Cow/cattle,Types,0,32,10,50653191,64512240
+Cow/cattle,Types,0,32,11,112739579,129024480
+Cow/cattle,Types,0,32,12,210072378,225792840
+Cow/cattle,Types,0,32,13,334850075,347373600
+Cow/cattle,Types,0,32,14,463194185,471435600
+Cow/cattle,Types,0,32,15,561252701,565722720
+Cow/cattle,Types,0,32,16,599094084,601080390
+Cow/cattle,Types,0,32,17,565007339,565722720
+Cow/cattle,Types,0,32,18,471230339,471435600
+Cow/cattle,Types,0,32,19,347327907,347373600
+Cow/cattle,Types,0,32,20,225785266,225792840
+Cow/cattle,Types,0,32,21,129023606,129024480
+Cow/cattle,Types,0,32,22,64512178,64512240
+Cow/cattle,Types,0,32,23,28048798,28048800
+Cow/cattle,Types,0,32,24,10518300,10518300
+Cow/cattle,Types,0,32,25,3365856,3365856
+Cow/cattle,Types,0,32,26,906192,906192
+Cow/cattle,Types,0,32,27,201376,201376
+Cow/cattle,Types,0,32,28,35960,35960
+Cow/cattle,Types,0,32,29,4960,4960
+Cow/cattle,Types,0,32,30,496,496
+Cow/cattle,Types,0,32,31,32,32
+Cow/cattle,Types,0,32,32,1,1
+Cow/cattle,Optimized,0,32,0,1,1
+Cow/cattle,Optimized,0,32,1,0,32
+Cow/cattle,Optimized,0,32,2,0,496
+Cow/cattle,Optimized,0,32,3,5,4960
+Cow/cattle,Optimized,0,32,4,558,35960
+Cow/cattle,Optimized,0,32,5,12456,201376
+Cow/cattle,Optimized,0,32,6,147614,906192
+Cow/cattle,Optimized,0,32,7,1072785,3365856
+Cow/cattle,Optimized,0,32,8,5229214,10518300
+Cow/cattle,Optimized,0,32,9,18506493,28048800
+Cow/cattle,Optimized,0,32,10,50727258,64512240
+Cow/cattle,Optimized,0,32,11,112819081,129024480
+Cow/cattle,Optimized,0,32,12,210142781,225792840
+Cow/cattle,Optimized,0,32,13,334900098,347373600
+Cow/cattle,Optimized,0,32,14,463222175,471435600
+Cow/cattle,Optimized,0,32,15,561264866,565722720
+Cow/cattle,Optimized,0,32,16,599098123,601080390
+Cow/cattle,Optimized,0,32,17,565008335,565722720
+Cow/cattle,Optimized,0,32,18,471230512,471435600
+Cow/cattle,Optimized,0,32,19,347327926,347373600
+Cow/cattle,Optimized,0,32,20,225785267,225792840
+Cow/cattle,Optimized,0,32,21,129023606,129024480
+Cow/cattle,Optimized,0,32,22,64512178,64512240
+Cow/cattle,Optimized,0,32,23,28048798,28048800
+Cow/cattle,Optimized,0,32,24,10518300,10518300
+Cow/cattle,Optimized,0,32,25,3365856,3365856
+Cow/cattle,Optimized,0,32,26,906192,906192
+Cow/cattle,Optimized,0,32,27,201376,201376
+Cow/cattle,Optimized,0,32,28,35960,35960
+Cow/cattle,Optimized,0,32,29,4960,4960
+Cow/cattle,Optimized,0,32,30,496,496
+Cow/cattle,Optimized,0,32,31,32,32
+Cow/cattle,Optimized,0,32,32,1,1
+Cow/cattle,Fixed logistic,0,32,0,1,1
+Cow/cattle,Fixed logistic,0,32,1,0,32
+Cow/cattle,Fixed logistic,0,32,2,71,496
+Cow/cattle,Fixed logistic,0,32,3,1853,4960
+Cow/cattle,Fixed logistic,0,32,4,22826,35960
+Cow/cattle,Fixed logistic,0,32,5,163685,201376
+Cow/cattle,Fixed logistic,0,32,6,825575,906192
+Cow/cattle,Fixed logistic,0,32,7,3232452,3365856
+Cow/cattle,Fixed logistic,0,32,8,10344951,10518300
+Cow/cattle,Fixed logistic,0,32,9,27870658,28048800
+Cow/cattle,Fixed logistic,0,32,10,64367002,64512240
+Cow/cattle,Fixed logistic,0,32,11,128930578,129024480
+Cow/cattle,Fixed logistic,0,32,12,225744925,225792840
+Cow/cattle,Fixed logistic,0,32,13,347354507,347373600
+Cow/cattle,Fixed logistic,0,32,14,471429770,471435600
+Cow/cattle,Fixed logistic,0,32,15,565721399,565722720
+Cow/cattle,Fixed logistic,0,32,16,601080180,601080390
+Cow/cattle,Fixed logistic,0,32,17,565722699,565722720
+Cow/cattle,Fixed logistic,0,32,18,471435599,471435600
+Cow/cattle,Fixed logistic,0,32,19,347373600,347373600
+Cow/cattle,Fixed logistic,0,32,20,225792840,225792840
+Cow/cattle,Fixed logistic,0,32,21,129024480,129024480
+Cow/cattle,Fixed logistic,0,32,22,64512240,64512240
+Cow/cattle,Fixed logistic,0,32,23,28048800,28048800
+Cow/cattle,Fixed logistic,0,32,24,10518300,10518300
+Cow/cattle,Fixed logistic,0,32,25,3365856,3365856
+Cow/cattle,Fixed logistic,0,32,26,906192,906192
+Cow/cattle,Fixed logistic,0,32,27,201376,201376
+Cow/cattle,Fixed logistic,0,32,28,35960,35960
+Cow/cattle,Fixed logistic,0,32,29,4960,4960
+Cow/cattle,Fixed logistic,0,32,30,496,496
+Cow/cattle,Fixed logistic,0,32,31,32,32
+Cow/cattle,Fixed logistic,0,32,32,1,1
+Cow/cattle,GroupKFold,1,32,0,1,1
+Cow/cattle,GroupKFold,1,32,1,0,32
+Cow/cattle,GroupKFold,1,32,2,0,496
+Cow/cattle,GroupKFold,1,32,3,0,4960
+Cow/cattle,GroupKFold,1,32,4,99,35960
+Cow/cattle,GroupKFold,1,32,5,3610,201376
+Cow/cattle,GroupKFold,1,32,6,57493,906192
+Cow/cattle,GroupKFold,1,32,7,537768,3365856
+Cow/cattle,GroupKFold,1,32,8,3224451,10518300
+Cow/cattle,GroupKFold,1,32,9,13334830,28048800
+Cow/cattle,GroupKFold,1,32,10,40825551,64512240
+Cow/cattle,GroupKFold,1,32,11,98026406,129024480
+Cow/cattle,GroupKFold,1,32,12,192393080,225792840
+Cow/cattle,GroupKFold,1,32,13,317508760,347373600
+Cow/cattle,GroupKFold,1,32,14,449162692,471435600
+Cow/cattle,GroupKFold,1,32,15,551820427,565722720
+Cow/cattle,GroupKFold,1,32,16,593801577,601080390
+Cow/cattle,GroupKFold,1,32,17,562523446,565722720
+Cow/cattle,GroupKFold,1,32,18,470256752,471435600
+Cow/cattle,GroupKFold,1,32,19,347011253,347373600
+Cow/cattle,GroupKFold,1,32,20,225700929,225792840
+Cow/cattle,GroupKFold,1,32,21,129005626,129024480
+Cow/cattle,GroupKFold,1,32,22,64509222,64512240
+Cow/cattle,GroupKFold,1,32,23,28048446,28048800
+Cow/cattle,GroupKFold,1,32,24,10518273,10518300
+Cow/cattle,GroupKFold,1,32,25,3365855,3365856
+Cow/cattle,GroupKFold,1,32,26,906192,906192
+Cow/cattle,GroupKFold,1,32,27,201376,201376
+Cow/cattle,GroupKFold,1,32,28,35960,35960
+Cow/cattle,GroupKFold,1,32,29,4960,4960
+Cow/cattle,GroupKFold,1,32,30,496,496
+Cow/cattle,GroupKFold,1,32,31,32,32
+Cow/cattle,GroupKFold,1,32,32,1,1
+Cow/cattle,StratifiedGroupKFold,1,32,0,1,1
+Cow/cattle,StratifiedGroupKFold,1,32,1,0,32
+Cow/cattle,StratifiedGroupKFold,1,32,2,0,496
+Cow/cattle,StratifiedGroupKFold,1,32,3,1,4960
+Cow/cattle,StratifiedGroupKFold,1,32,4,183,35960
+Cow/cattle,StratifiedGroupKFold,1,32,5,5146,201376
+Cow/cattle,StratifiedGroupKFold,1,32,6,71217,906192
+Cow/cattle,StratifiedGroupKFold,1,32,7,609547,3365856
+Cow/cattle,StratifiedGroupKFold,1,32,8,3469628,10518300
+Cow/cattle,StratifiedGroupKFold,1,32,9,13923710,28048800
+Cow/cattle,StratifiedGroupKFold,1,32,10,41898972,64512240
+Cow/cattle,StratifiedGroupKFold,1,32,11,99596987,129024480
+Cow/cattle,StratifiedGroupKFold,1,32,12,194288888,225792840
+Cow/cattle,StratifiedGroupKFold,1,32,13,319415108,347373600
+Cow/cattle,StratifiedGroupKFold,1,32,14,450763573,471435600
+Cow/cattle,StratifiedGroupKFold,1,32,15,552942875,565722720
+Cow/cattle,StratifiedGroupKFold,1,32,16,594457187,601080390
+Cow/cattle,StratifiedGroupKFold,1,32,17,562840817,565722720
+Cow/cattle,StratifiedGroupKFold,1,32,18,470382901,471435600
+Cow/cattle,StratifiedGroupKFold,1,32,19,347051803,347373600
+Cow/cattle,StratifiedGroupKFold,1,32,20,225711222,225792840
+Cow/cattle,StratifiedGroupKFold,1,32,21,129007613,129024480
+Cow/cattle,StratifiedGroupKFold,1,32,22,64509496,64512240
+Cow/cattle,StratifiedGroupKFold,1,32,23,28048470,28048800
+Cow/cattle,StratifiedGroupKFold,1,32,24,10518274,10518300
+Cow/cattle,StratifiedGroupKFold,1,32,25,3365855,3365856
+Cow/cattle,StratifiedGroupKFold,1,32,26,906192,906192
+Cow/cattle,StratifiedGroupKFold,1,32,27,201376,201376
+Cow/cattle,StratifiedGroupKFold,1,32,28,35960,35960
+Cow/cattle,StratifiedGroupKFold,1,32,29,4960,4960
+Cow/cattle,StratifiedGroupKFold,1,32,30,496,496
+Cow/cattle,StratifiedGroupKFold,1,32,31,32,32
+Cow/cattle,StratifiedGroupKFold,1,32,32,1,1
+Cow/cattle,Shuffled,1,32,0,1,1
+Cow/cattle,Shuffled,1,32,1,0,32
+Cow/cattle,Shuffled,1,32,2,0,496
+Cow/cattle,Shuffled,1,32,3,2,4960
+Cow/cattle,Shuffled,1,32,4,149,35960
+Cow/cattle,Shuffled,1,32,5,4208,201376
+Cow/cattle,Shuffled,1,32,6,62085,906192
+Cow/cattle,Shuffled,1,32,7,567798,3365856
+Cow/cattle,Shuffled,1,32,8,3375735,10518300
+Cow/cattle,Shuffled,1,32,9,13857256,28048800
+Cow/cattle,Shuffled,1,32,10,42103094,64512240
+Cow/cattle,Shuffled,1,32,11,100371249,129024480
+Cow/cattle,Shuffled,1,32,12,195765288,225792840
+Cow/cattle,Shuffled,1,32,13,321414077,347373600
+Cow/cattle,Shuffled,1,32,14,452866293,471435600
+Cow/cattle,Shuffled,1,32,15,554725717,565722720
+Cow/cattle,Shuffled,1,32,16,595696913,601080390
+Cow/cattle,Shuffled,1,32,17,563553139,565722720
+Cow/cattle,Shuffled,1,32,18,470721296,471435600
+Cow/cattle,Shuffled,1,32,19,347183927,347373600
+Cow/cattle,Shuffled,1,32,20,225753052,225792840
+Cow/cattle,Shuffled,1,32,21,129018104,129024480
+Cow/cattle,Shuffled,1,32,22,64511503,64512240
+Cow/cattle,Shuffled,1,32,23,28048745,28048800
+Cow/cattle,Shuffled,1,32,24,10518298,10518300
+Cow/cattle,Shuffled,1,32,25,3365856,3365856
+Cow/cattle,Shuffled,1,32,26,906192,906192
+Cow/cattle,Shuffled,1,32,27,201376,201376
+Cow/cattle,Shuffled,1,32,28,35960,35960
+Cow/cattle,Shuffled,1,32,29,4960,4960
+Cow/cattle,Shuffled,1,32,30,496,496
+Cow/cattle,Shuffled,1,32,31,32,32
+Cow/cattle,Shuffled,1,32,32,1,1
+Cow/cattle,Repeated,1,32,0,1,1
+Cow/cattle,Repeated,1,32,1,0,32
+Cow/cattle,Repeated,1,32,2,0,496
+Cow/cattle,Repeated,1,32,3,0,4960
+Cow/cattle,Repeated,1,32,4,0,35960
+Cow/cattle,Repeated,1,32,5,138,201376
+Cow/cattle,Repeated,1,32,6,5428,906192
+Cow/cattle,Repeated,1,32,7,93257,3365856
+Cow/cattle,Repeated,1,32,8,929106,10518300
+Cow/cattle,Repeated,1,32,9,5680859,28048800
+Cow/cattle,Repeated,1,32,10,23007856,64512240
+Cow/cattle,Repeated,1,32,11,67024366,129024480
+Cow/cattle,Repeated,1,32,12,150207245,225792840
+Cow/cattle,Repeated,1,32,13,271468848,347373600
+Cow/cattle,Repeated,1,32,14,408310731,471435600
+Cow/cattle,Repeated,1,32,15,522100768,565722720
+Cow/cattle,Repeated,1,32,16,575960852,601080390
+Cow/cattle,Repeated,1,32,17,553635552,565722720
+Cow/cattle,Repeated,1,32,18,466563519,471435600
+Cow/cattle,Repeated,1,32,19,345726591,347373600
+Cow/cattle,Repeated,1,32,20,225326754,225792840
+Cow/cattle,Repeated,1,32,21,128914893,129024480
+Cow/cattle,Repeated,1,32,22,64491194,64512240
+Cow/cattle,Repeated,1,32,23,28045605,28048800
+Cow/cattle,Repeated,1,32,24,10517939,10518300
+Cow/cattle,Repeated,1,32,25,3365829,3365856
+Cow/cattle,Repeated,1,32,26,906191,906192
+Cow/cattle,Repeated,1,32,27,201376,201376
+Cow/cattle,Repeated,1,32,28,35960,35960
+Cow/cattle,Repeated,1,32,29,4960,4960
+Cow/cattle,Repeated,1,32,30,496,496
+Cow/cattle,Repeated,1,32,31,32,32
+Cow/cattle,Repeated,1,32,32,1,1
+Cow/cattle,LeaveOneOut,1,32,0,1,1
+Cow/cattle,LeaveOneOut,1,32,1,0,32
+Cow/cattle,LeaveOneOut,1,32,2,0,496
+Cow/cattle,LeaveOneOut,1,32,3,5,4960
+Cow/cattle,LeaveOneOut,1,32,4,558,35960
+Cow/cattle,LeaveOneOut,1,32,5,12456,201376
+Cow/cattle,LeaveOneOut,1,32,6,147614,906192
+Cow/cattle,LeaveOneOut,1,32,7,1072785,3365856
+Cow/cattle,LeaveOneOut,1,32,8,5229214,10518300
+Cow/cattle,LeaveOneOut,1,32,9,18506493,28048800
+Cow/cattle,LeaveOneOut,1,32,10,50727258,64512240
+Cow/cattle,LeaveOneOut,1,32,11,112819081,129024480
+Cow/cattle,LeaveOneOut,1,32,12,210142781,225792840
+Cow/cattle,LeaveOneOut,1,32,13,334900098,347373600
+Cow/cattle,LeaveOneOut,1,32,14,463222175,471435600
+Cow/cattle,LeaveOneOut,1,32,15,561264866,565722720
+Cow/cattle,LeaveOneOut,1,32,16,599098123,601080390
+Cow/cattle,LeaveOneOut,1,32,17,565008335,565722720
+Cow/cattle,LeaveOneOut,1,32,18,471230512,471435600
+Cow/cattle,LeaveOneOut,1,32,19,347327926,347373600
+Cow/cattle,LeaveOneOut,1,32,20,225785267,225792840
+Cow/cattle,LeaveOneOut,1,32,21,129023606,129024480
+Cow/cattle,LeaveOneOut,1,32,22,64512178,64512240
+Cow/cattle,LeaveOneOut,1,32,23,28048798,28048800
+Cow/cattle,LeaveOneOut,1,32,24,10518300,10518300
+Cow/cattle,LeaveOneOut,1,32,25,3365856,3365856
+Cow/cattle,LeaveOneOut,1,32,26,906192,906192
+Cow/cattle,LeaveOneOut,1,32,27,201376,201376
+Cow/cattle,LeaveOneOut,1,32,28,35960,35960
+Cow/cattle,LeaveOneOut,1,32,29,4960,4960
+Cow/cattle,LeaveOneOut,1,32,30,496,496
+Cow/cattle,LeaveOneOut,1,32,31,32,32
+Cow/cattle,LeaveOneOut,1,32,32,1,1
+Cow/cattle,Balance,1,32,0,1,1
+Cow/cattle,Balance,1,32,1,0,32
+Cow/cattle,Balance,1,32,2,0,496
+Cow/cattle,Balance,1,32,3,1,4960
+Cow/cattle,Balance,1,32,4,172,35960
+Cow/cattle,Balance,1,32,5,4986,201376
+Cow/cattle,Balance,1,32,6,70470,906192
+Cow/cattle,Balance,1,32,7,611976,3365856
+Cow/cattle,Balance,1,32,8,3515189,10518300
+Cow/cattle,Balance,1,32,9,14166874,28048800
+Cow/cattle,Balance,1,32,10,42636572,64512240
+Cow/cattle,Balance,1,32,11,101120037,129024480
+Cow/cattle,Balance,1,32,12,196639755,225792840
+Cow/cattle,Balance,1,32,13,322272833,347373600
+Cow/cattle,Balance,1,32,14,453581193,471435600
+Cow/cattle,Balance,1,32,15,555233595,565722720
+Cow/cattle,Balance,1,32,16,596005630,601080390
+Cow/cattle,Balance,1,32,17,563712941,565722720
+Cow/cattle,Balance,1,32,18,470790748,471435600
+Cow/cattle,Balance,1,32,19,347208681,347373600
+Cow/cattle,Balance,1,32,20,225760054,225792840
+Cow/cattle,Balance,1,32,21,129019607,129024480
+Cow/cattle,Balance,1,32,22,64511732,64512240
+Cow/cattle,Balance,1,32,23,28048767,28048800
+Cow/cattle,Balance,1,32,24,10518299,10518300
+Cow/cattle,Balance,1,32,25,3365856,3365856
+Cow/cattle,Balance,1,32,26,906192,906192
+Cow/cattle,Balance,1,32,27,201376,201376
+Cow/cattle,Balance,1,32,28,35960,35960
+Cow/cattle,Balance,1,32,29,4960,4960
+Cow/cattle,Balance,1,32,30,496,496
+Cow/cattle,Balance,1,32,31,32,32
+Cow/cattle,Balance,1,32,32,1,1
+Cow/cattle,Types,1,32,0,1,1
+Cow/cattle,Types,1,32,1,0,32
+Cow/cattle,Types,1,32,2,0,496
+Cow/cattle,Types,1,32,3,0,4960
+Cow/cattle,Types,1,32,4,132,35960
+Cow/cattle,Types,1,32,5,4511,201376
+Cow/cattle,Types,1,32,6,69124,906192
+Cow/cattle,Types,1,32,7,626417,3365856
+Cow/cattle,Types,1,32,8,3653976,10518300
+Cow/cattle,Types,1,32,9,14721997,28048800
+Cow/cattle,Types,1,32,10,44018571,64512240
+Cow/cattle,Types,1,32,11,103584030,129024480
+Cow/cattle,Types,1,32,12,200008245,225792840
+Cow/cattle,Types,1,32,13,325929802,347373600
+Cow/cattle,Types,1,32,14,456791048,471435600
+Cow/cattle,Types,1,32,15,557530633,565722720
+Cow/cattle,Types,1,32,16,597348682,601080390
+Cow/cattle,Types,1,32,17,564352511,565722720
+Cow/cattle,Types,1,32,18,471036631,471435600
+Cow/cattle,Types,1,32,19,347283799,347373600
+Cow/cattle,Types,1,32,20,225777832,225792840
+Cow/cattle,Types,1,32,21,129022738,129024480
+Cow/cattle,Types,1,32,22,64512116,64512240
+Cow/cattle,Types,1,32,23,28048796,28048800
+Cow/cattle,Types,1,32,24,10518300,10518300
+Cow/cattle,Types,1,32,25,3365856,3365856
+Cow/cattle,Types,1,32,26,906192,906192
+Cow/cattle,Types,1,32,27,201376,201376
+Cow/cattle,Types,1,32,28,35960,35960
+Cow/cattle,Types,1,32,29,4960,4960
+Cow/cattle,Types,1,32,30,496,496
+Cow/cattle,Types,1,32,31,32,32
+Cow/cattle,Types,1,32,32,1,1
+Cow/cattle,Fixed logistic,1,32,0,1,1
+Cow/cattle,Fixed logistic,1,32,1,0,32
+Cow/cattle,Fixed logistic,1,32,2,0,496
+Cow/cattle,Fixed logistic,1,32,3,5,4960
+Cow/cattle,Fixed logistic,1,32,4,558,35960
+Cow/cattle,Fixed logistic,1,32,5,12456,201376
+Cow/cattle,Fixed logistic,1,32,6,147614,906192
+Cow/cattle,Fixed logistic,1,32,7,1072785,3365856
+Cow/cattle,Fixed logistic,1,32,8,5229214,10518300
+Cow/cattle,Fixed logistic,1,32,9,18506493,28048800
+Cow/cattle,Fixed logistic,1,32,10,50727258,64512240
+Cow/cattle,Fixed logistic,1,32,11,112819081,129024480
+Cow/cattle,Fixed logistic,1,32,12,210142781,225792840
+Cow/cattle,Fixed logistic,1,32,13,334900098,347373600
+Cow/cattle,Fixed logistic,1,32,14,463222175,471435600
+Cow/cattle,Fixed logistic,1,32,15,561264866,565722720
+Cow/cattle,Fixed logistic,1,32,16,599098123,601080390
+Cow/cattle,Fixed logistic,1,32,17,565008335,565722720
+Cow/cattle,Fixed logistic,1,32,18,471230512,471435600
+Cow/cattle,Fixed logistic,1,32,19,347327926,347373600
+Cow/cattle,Fixed logistic,1,32,20,225785267,225792840
+Cow/cattle,Fixed logistic,1,32,21,129023606,129024480
+Cow/cattle,Fixed logistic,1,32,22,64512178,64512240
+Cow/cattle,Fixed logistic,1,32,23,28048798,28048800
+Cow/cattle,Fixed logistic,1,32,24,10518300,10518300
+Cow/cattle,Fixed logistic,1,32,25,3365856,3365856
+Cow/cattle,Fixed logistic,1,32,26,906192,906192
+Cow/cattle,Fixed logistic,1,32,27,201376,201376
+Cow/cattle,Fixed logistic,1,32,28,35960,35960
+Cow/cattle,Fixed logistic,1,32,29,4960,4960
+Cow/cattle,Fixed logistic,1,32,30,496,496
+Cow/cattle,Fixed logistic,1,32,31,32,32
+Cow/cattle,Fixed logistic,1,32,32,1,1
+Goat,GroupKFold,0,19,0,1,1
+Goat,GroupKFold,0,19,1,0,19
+Goat,GroupKFold,0,19,2,0,171
+Goat,GroupKFold,0,19,3,3,969
+Goat,GroupKFold,0,19,4,154,3876
+Goat,GroupKFold,0,19,5,1516,11628
+Goat,GroupKFold,0,19,6,7369,27132
+Goat,GroupKFold,0,19,7,22209,50388
+Goat,GroupKFold,0,19,8,46018,75582
+Goat,GroupKFold,0,19,9,69500,92378
+Goat,GroupKFold,0,19,10,79380,92378
+Goat,GroupKFold,0,19,11,70233,75582
+Goat,GroupKFold,0,19,12,48835,50388
+Goat,GroupKFold,0,19,13,26829,27132
+Goat,GroupKFold,0,19,14,11592,11628
+Goat,GroupKFold,0,19,15,3874,3876
+Goat,GroupKFold,0,19,16,969,969
+Goat,GroupKFold,0,19,17,171,171
+Goat,GroupKFold,0,19,18,19,19
+Goat,GroupKFold,0,19,19,1,1
+Goat,StratifiedGroupKFold,0,19,0,1,1
+Goat,StratifiedGroupKFold,0,19,1,0,19
+Goat,StratifiedGroupKFold,0,19,2,0,171
+Goat,StratifiedGroupKFold,0,19,3,2,969
+Goat,StratifiedGroupKFold,0,19,4,146,3876
+Goat,StratifiedGroupKFold,0,19,5,1451,11628
+Goat,StratifiedGroupKFold,0,19,6,7007,27132
+Goat,StratifiedGroupKFold,0,19,7,20991,50388
+Goat,StratifiedGroupKFold,0,19,8,43392,75582
+Goat,StratifiedGroupKFold,0,19,9,65670,92378
+Goat,StratifiedGroupKFold,0,19,10,75480,92378
+Goat,StratifiedGroupKFold,0,19,11,67424,75582
+Goat,StratifiedGroupKFold,0,19,12,47408,50388
+Goat,StratifiedGroupKFold,0,19,13,26328,27132
+Goat,StratifiedGroupKFold,0,19,14,11476,11628
+Goat,StratifiedGroupKFold,0,19,15,3858,3876
+Goat,StratifiedGroupKFold,0,19,16,968,969
+Goat,StratifiedGroupKFold,0,19,17,171,171
+Goat,StratifiedGroupKFold,0,19,18,19,19
+Goat,StratifiedGroupKFold,0,19,19,1,1
+Goat,Shuffled,0,19,0,1,1
+Goat,Shuffled,0,19,1,0,19
+Goat,Shuffled,0,19,2,0,171
+Goat,Shuffled,0,19,3,1,969
+Goat,Shuffled,0,19,4,130,3876
+Goat,Shuffled,0,19,5,1458,11628
+Goat,Shuffled,0,19,6,7534,27132
+Goat,Shuffled,0,19,7,23369,50388
+Goat,Shuffled,0,19,8,48824,75582
+Goat,Shuffled,0,19,9,73376,92378
+Goat,Shuffled,0,19,10,82798,92378
+Goat,Shuffled,0,19,11,72229,75582
+Goat,Shuffled,0,19,12,49609,50388
+Goat,Shuffled,0,19,13,27023,27132
+Goat,Shuffled,0,19,14,11621,11628
+Goat,Shuffled,0,19,15,3876,3876
+Goat,Shuffled,0,19,16,969,969
+Goat,Shuffled,0,19,17,171,171
+Goat,Shuffled,0,19,18,19,19
+Goat,Shuffled,0,19,19,1,1
+Goat,Repeated,0,19,0,1,1
+Goat,Repeated,0,19,1,0,19
+Goat,Repeated,0,19,2,0,171
+Goat,Repeated,0,19,3,0,969
+Goat,Repeated,0,19,4,0,3876
+Goat,Repeated,0,19,5,109,11628
+Goat,Repeated,0,19,6,1468,27132
+Goat,Repeated,0,19,7,7960,50388
+Goat,Repeated,0,19,8,24272,75582
+Goat,Repeated,0,19,9,47680,92378
+Goat,Repeated,0,19,10,64887,92378
+Goat,Repeated,0,19,11,64005,75582
+Goat,Repeated,0,19,12,47212,50388
+Goat,Repeated,0,19,13,26611,27132
+Goat,Repeated,0,19,14,11585,11628
+Goat,Repeated,0,19,15,3875,3876
+Goat,Repeated,0,19,16,969,969
+Goat,Repeated,0,19,17,171,171
+Goat,Repeated,0,19,18,19,19
+Goat,Repeated,0,19,19,1,1
+Goat,LeaveOneOut,0,19,0,1,1
+Goat,LeaveOneOut,0,19,1,0,19
+Goat,LeaveOneOut,0,19,2,0,171
+Goat,LeaveOneOut,0,19,3,25,969
+Goat,LeaveOneOut,0,19,4,670,3876
+Goat,LeaveOneOut,0,19,5,4747,11628
+Goat,LeaveOneOut,0,19,6,17528,27132
+Goat,LeaveOneOut,0,19,7,41567,50388
+Goat,LeaveOneOut,0,19,8,70313,75582
+Goat,LeaveOneOut,0,19,9,90422,92378
+Goat,LeaveOneOut,0,19,10,91973,92378
+Goat,LeaveOneOut,0,19,11,75547,75582
+Goat,LeaveOneOut,0,19,12,50388,50388
+Goat,LeaveOneOut,0,19,13,27132,27132
+Goat,LeaveOneOut,0,19,14,11628,11628
+Goat,LeaveOneOut,0,19,15,3876,3876
+Goat,LeaveOneOut,0,19,16,969,969
+Goat,LeaveOneOut,0,19,17,171,171
+Goat,LeaveOneOut,0,19,18,19,19
+Goat,LeaveOneOut,0,19,19,1,1
+Goat,Balance,0,19,0,1,1
+Goat,Balance,0,19,1,0,19
+Goat,Balance,0,19,2,0,171
+Goat,Balance,0,19,3,3,969
+Goat,Balance,0,19,4,151,3876
+Goat,Balance,0,19,5,1507,11628
+Goat,Balance,0,19,6,7407,27132
+Goat,Balance,0,19,7,22485,50388
+Goat,Balance,0,19,8,46764,75582
+Goat,Balance,0,19,9,70685,92378
+Goat,Balance,0,19,10,80614,92378
+Goat,Balance,0,19,11,71105,75582
+Goat,Balance,0,19,12,49252,50388
+Goat,Balance,0,19,13,26959,27132
+Goat,Balance,0,19,14,11616,11628
+Goat,Balance,0,19,15,3876,3876
+Goat,Balance,0,19,16,969,969
+Goat,Balance,0,19,17,171,171
+Goat,Balance,0,19,18,19,19
+Goat,Balance,0,19,19,1,1
+Goat,Types,0,19,0,1,1
+Goat,Types,0,19,1,0,19
+Goat,Types,0,19,2,0,171
+Goat,Types,0,19,3,0,969
+Goat,Types,0,19,4,167,3876
+Goat,Types,0,19,5,1861,11628
+Goat,Types,0,19,6,9235,27132
+Goat,Types,0,19,7,27373,50388
+Goat,Types,0,19,8,54770,75582
+Goat,Types,0,19,9,79253,92378
+Goat,Types,0,19,10,86738,92378
+Goat,Types,0,19,11,74008,75582
+Goat,Types,0,19,12,50130,50388
+Goat,Types,0,19,13,27113,27132
+Goat,Types,0,19,14,11628,11628
+Goat,Types,0,19,15,3876,3876
+Goat,Types,0,19,16,969,969
+Goat,Types,0,19,17,171,171
+Goat,Types,0,19,18,19,19
+Goat,Types,0,19,19,1,1
+Goat,Optimized,0,19,0,1,1
+Goat,Optimized,0,19,1,0,19
+Goat,Optimized,0,19,2,0,171
+Goat,Optimized,0,19,3,2,969
+Goat,Optimized,0,19,4,206,3876
+Goat,Optimized,0,19,5,2077,11628
+Goat,Optimized,0,19,6,9832,27132
+Goat,Optimized,0,19,7,28345,50388
+Goat,Optimized,0,19,8,55761,75582
+Goat,Optimized,0,19,9,79892,92378
+Goat,Optimized,0,19,10,86990,92378
+Goat,Optimized,0,19,11,74063,75582
+Goat,Optimized,0,19,12,50135,50388
+Goat,Optimized,0,19,13,27113,27132
+Goat,Optimized,0,19,14,11628,11628
+Goat,Optimized,0,19,15,3876,3876
+Goat,Optimized,0,19,16,969,969
+Goat,Optimized,0,19,17,171,171
+Goat,Optimized,0,19,18,19,19
+Goat,Optimized,0,19,19,1,1
+Goat,Fixed logistic,0,19,0,1,1
+Goat,Fixed logistic,0,19,1,0,19
+Goat,Fixed logistic,0,19,2,41,171
+Goat,Fixed logistic,0,19,3,510,969
+Goat,Fixed logistic,0,19,4,2910,3876
+Goat,Fixed logistic,0,19,5,10333,11628
+Goat,Fixed logistic,0,19,6,25998,27132
+Goat,Fixed logistic,0,19,7,49743,50388
+Goat,Fixed logistic,0,19,8,75353,75582
+Goat,Fixed logistic,0,19,9,92332,92378
+Goat,Fixed logistic,0,19,10,92374,92378
+Goat,Fixed logistic,0,19,11,75582,75582
+Goat,Fixed logistic,0,19,12,50388,50388
+Goat,Fixed logistic,0,19,13,27132,27132
+Goat,Fixed logistic,0,19,14,11628,11628
+Goat,Fixed logistic,0,19,15,3876,3876
+Goat,Fixed logistic,0,19,16,969,969
+Goat,Fixed logistic,0,19,17,171,171
+Goat,Fixed logistic,0,19,18,19,19
+Goat,Fixed logistic,0,19,19,1,1
+Goat,GroupKFold,1,19,0,1,1
+Goat,GroupKFold,1,19,1,0,19
+Goat,GroupKFold,1,19,2,0,171
+Goat,GroupKFold,1,19,3,0,969
+Goat,GroupKFold,1,19,4,58,3876
+Goat,GroupKFold,1,19,5,837,11628
+Goat,GroupKFold,1,19,6,5047,27132
+Goat,GroupKFold,1,19,7,17524,50388
+Goat,GroupKFold,1,19,8,39985,75582
+Goat,GroupKFold,1,19,9,64404,92378
+Goat,GroupKFold,1,19,10,76576,92378
+Goat,GroupKFold,1,19,11,69271,75582
+Goat,GroupKFold,1,19,12,48650,50388
+Goat,GroupKFold,1,19,13,26814,27132
+Goat,GroupKFold,1,19,14,11592,11628
+Goat,GroupKFold,1,19,15,3874,3876
+Goat,GroupKFold,1,19,16,969,969
+Goat,GroupKFold,1,19,17,171,171
+Goat,GroupKFold,1,19,18,19,19
+Goat,GroupKFold,1,19,19,1,1
+Goat,StratifiedGroupKFold,1,19,0,1,1
+Goat,StratifiedGroupKFold,1,19,1,0,19
+Goat,StratifiedGroupKFold,1,19,2,0,171
+Goat,StratifiedGroupKFold,1,19,3,0,969
+Goat,StratifiedGroupKFold,1,19,4,51,3876
+Goat,StratifiedGroupKFold,1,19,5,753,11628
+Goat,StratifiedGroupKFold,1,19,6,4596,27132
+Goat,StratifiedGroupKFold,1,19,7,16108,50388
+Goat,StratifiedGroupKFold,1,19,8,37091,75582
+Goat,StratifiedGroupKFold,1,19,9,60337,92378
+Goat,StratifiedGroupKFold,1,19,10,72535,92378
+Goat,StratifiedGroupKFold,1,19,11,66405,75582
+Goat,StratifiedGroupKFold,1,19,12,47208,50388
+Goat,StratifiedGroupKFold,1,19,13,26311,27132
+Goat,StratifiedGroupKFold,1,19,14,11476,11628
+Goat,StratifiedGroupKFold,1,19,15,3858,3876
+Goat,StratifiedGroupKFold,1,19,16,968,969
+Goat,StratifiedGroupKFold,1,19,17,171,171
+Goat,StratifiedGroupKFold,1,19,18,19,19
+Goat,StratifiedGroupKFold,1,19,19,1,1
+Goat,Shuffled,1,19,0,1,1
+Goat,Shuffled,1,19,1,0,19
+Goat,Shuffled,1,19,2,0,171
+Goat,Shuffled,1,19,3,0,969
+Goat,Shuffled,1,19,4,54,3876
+Goat,Shuffled,1,19,5,849,11628
+Goat,Shuffled,1,19,6,5306,27132
+Goat,Shuffled,1,19,7,18661,50388
+Goat,Shuffled,1,19,8,42563,75582
+Goat,Shuffled,1,19,9,67979,92378
+Goat,Shuffled,1,19,10,79800,92378
+Goat,Shuffled,1,19,11,71200,75582
+Goat,Shuffled,1,19,12,49412,50388
+Goat,Shuffled,1,19,13,27007,27132
+Goat,Shuffled,1,19,14,11621,11628
+Goat,Shuffled,1,19,15,3876,3876
+Goat,Shuffled,1,19,16,969,969
+Goat,Shuffled,1,19,17,171,171
+Goat,Shuffled,1,19,18,19,19
+Goat,Shuffled,1,19,19,1,1
+Goat,Repeated,1,19,0,1,1
+Goat,Repeated,1,19,1,0,19
+Goat,Repeated,1,19,2,0,171
+Goat,Repeated,1,19,3,0,969
+Goat,Repeated,1,19,4,0,3876
+Goat,Repeated,1,19,5,84,11628
+Goat,Repeated,1,19,6,1275,27132
+Goat,Repeated,1,19,7,7317,50388
+Goat,Repeated,1,19,8,23067,75582
+Goat,Repeated,1,19,9,46295,92378
+Goat,Repeated,1,19,10,63892,92378
+Goat,Repeated,1,19,11,63572,75582
+Goat,Repeated,1,19,12,47109,50388
+Goat,Repeated,1,19,13,26601,27132
+Goat,Repeated,1,19,14,11585,11628
+Goat,Repeated,1,19,15,3875,3876
+Goat,Repeated,1,19,16,969,969
+Goat,Repeated,1,19,17,171,171
+Goat,Repeated,1,19,18,19,19
+Goat,Repeated,1,19,19,1,1
+Goat,LeaveOneOut,1,19,0,1,1
+Goat,LeaveOneOut,1,19,1,0,19
+Goat,LeaveOneOut,1,19,2,0,171
+Goat,LeaveOneOut,1,19,3,2,969
+Goat,LeaveOneOut,1,19,4,206,3876
+Goat,LeaveOneOut,1,19,5,2077,11628
+Goat,LeaveOneOut,1,19,6,9832,27132
+Goat,LeaveOneOut,1,19,7,28345,50388
+Goat,LeaveOneOut,1,19,8,55761,75582
+Goat,LeaveOneOut,1,19,9,79892,92378
+Goat,LeaveOneOut,1,19,10,86990,92378
+Goat,LeaveOneOut,1,19,11,74063,75582
+Goat,LeaveOneOut,1,19,12,50135,50388
+Goat,LeaveOneOut,1,19,13,27113,27132
+Goat,LeaveOneOut,1,19,14,11628,11628
+Goat,LeaveOneOut,1,19,15,3876,3876
+Goat,LeaveOneOut,1,19,16,969,969
+Goat,LeaveOneOut,1,19,17,171,171
+Goat,LeaveOneOut,1,19,18,19,19
+Goat,LeaveOneOut,1,19,19,1,1
+Goat,Balance,1,19,0,1,1
+Goat,Balance,1,19,1,0,19
+Goat,Balance,1,19,2,0,171
+Goat,Balance,1,19,3,0,969
+Goat,Balance,1,19,4,56,3876
+Goat,Balance,1,19,5,825,11628
+Goat,Balance,1,19,6,5047,27132
+Goat,Balance,1,19,7,17687,50388
+Goat,Balance,1,19,8,40559,75582
+Goat,Balance,1,19,9,65430,92378
+Goat,Balance,1,19,10,77712,92378
+Goat,Balance,1,19,11,70100,75582
+Goat,Balance,1,19,12,49054,50388
+Goat,Balance,1,19,13,26942,27132
+Goat,Balance,1,19,14,11616,11628
+Goat,Balance,1,19,15,3876,3876
+Goat,Balance,1,19,16,969,969
+Goat,Balance,1,19,17,171,171
+Goat,Balance,1,19,18,19,19
+Goat,Balance,1,19,19,1,1
+Goat,Types,1,19,0,1,1
+Goat,Types,1,19,1,0,19
+Goat,Types,1,19,2,0,171
+Goat,Types,1,19,3,0,969
+Goat,Types,1,19,4,83,3876
+Goat,Types,1,19,5,1160,11628
+Goat,Types,1,19,6,6692,27132
+Goat,Types,1,19,7,22110,50388
+Goat,Types,1,19,8,47932,75582
+Goat,Types,1,19,9,73484,92378
+Goat,Types,1,19,10,83588,92378
+Goat,Types,1,19,11,72938,75582
+Goat,Types,1,19,12,49925,50388
+Goat,Types,1,19,13,27096,27132
+Goat,Types,1,19,14,11628,11628
+Goat,Types,1,19,15,3876,3876
+Goat,Types,1,19,16,969,969
+Goat,Types,1,19,17,171,171
+Goat,Types,1,19,18,19,19
+Goat,Types,1,19,19,1,1
+Goat,Fixed logistic,1,19,0,1,1
+Goat,Fixed logistic,1,19,1,0,19
+Goat,Fixed logistic,1,19,2,0,171
+Goat,Fixed logistic,1,19,3,2,969
+Goat,Fixed logistic,1,19,4,206,3876
+Goat,Fixed logistic,1,19,5,2077,11628
+Goat,Fixed logistic,1,19,6,9832,27132
+Goat,Fixed logistic,1,19,7,28345,50388
+Goat,Fixed logistic,1,19,8,55761,75582
+Goat,Fixed logistic,1,19,9,79892,92378
+Goat,Fixed logistic,1,19,10,86990,92378
+Goat,Fixed logistic,1,19,11,74063,75582
+Goat,Fixed logistic,1,19,12,50135,50388
+Goat,Fixed logistic,1,19,13,27113,27132
+Goat,Fixed logistic,1,19,14,11628,11628
+Goat,Fixed logistic,1,19,15,3876,3876
+Goat,Fixed logistic,1,19,16,969,969
+Goat,Fixed logistic,1,19,17,171,171
+Goat,Fixed logistic,1,19,18,19,19
+Goat,Fixed logistic,1,19,19,1,1
+Horse,GroupKFold,0,18,0,1,1
+Horse,GroupKFold,0,18,1,0,18
+Horse,GroupKFold,0,18,2,0,153
+Horse,GroupKFold,0,18,3,3,816
+Horse,GroupKFold,0,18,4,130,3060
+Horse,GroupKFold,0,18,5,1308,8568
+Horse,GroupKFold,0,18,6,6754,18564
+Horse,GroupKFold,0,18,7,19513,31824
+Horse,GroupKFold,0,18,8,35477,43758
+Horse,GroupKFold,0,18,9,45018,48620
+Horse,GroupKFold,0,18,10,42772,43758
+Horse,GroupKFold,0,18,11,31668,31824
+Horse,GroupKFold,0,18,12,18553,18564
+Horse,GroupKFold,0,18,13,8568,8568
+Horse,GroupKFold,0,18,14,3060,3060
+Horse,GroupKFold,0,18,15,816,816
+Horse,GroupKFold,0,18,16,153,153
+Horse,GroupKFold,0,18,17,18,18
+Horse,GroupKFold,0,18,18,1,1
+Horse,StratifiedGroupKFold,0,18,0,1,1
+Horse,StratifiedGroupKFold,0,18,1,0,18
+Horse,StratifiedGroupKFold,0,18,2,0,153
+Horse,StratifiedGroupKFold,0,18,3,2,816
+Horse,StratifiedGroupKFold,0,18,4,122,3060
+Horse,StratifiedGroupKFold,0,18,5,1265,8568
+Horse,StratifiedGroupKFold,0,18,6,6377,18564
+Horse,StratifiedGroupKFold,0,18,7,18222,31824
+Horse,StratifiedGroupKFold,0,18,8,33489,43758
+Horse,StratifiedGroupKFold,0,18,9,43332,48620
+Horse,StratifiedGroupKFold,0,18,10,41911,43758
+Horse,StratifiedGroupKFold,0,18,11,31398,31824
+Horse,StratifiedGroupKFold,0,18,12,18504,18564
+Horse,StratifiedGroupKFold,0,18,13,8564,8568
+Horse,StratifiedGroupKFold,0,18,14,3060,3060
+Horse,StratifiedGroupKFold,0,18,15,816,816
+Horse,StratifiedGroupKFold,0,18,16,153,153
+Horse,StratifiedGroupKFold,0,18,17,18,18
+Horse,StratifiedGroupKFold,0,18,18,1,1
+Horse,Shuffled,0,18,0,1,1
+Horse,Shuffled,0,18,1,0,18
+Horse,Shuffled,0,18,2,0,153
+Horse,Shuffled,0,18,3,0,816
+Horse,Shuffled,0,18,4,77,3060
+Horse,Shuffled,0,18,5,937,8568
+Horse,Shuffled,0,18,6,5394,18564
+Horse,Shuffled,0,18,7,17077,31824
+Horse,Shuffled,0,18,8,32989,43758
+Horse,Shuffled,0,18,9,43369,48620
+Horse,Shuffled,0,18,10,42034,43758
+Horse,Shuffled,0,18,11,31451,31824
+Horse,Shuffled,0,18,12,18515,18564
+Horse,Shuffled,0,18,13,8565,8568
+Horse,Shuffled,0,18,14,3060,3060
+Horse,Shuffled,0,18,15,816,816
+Horse,Shuffled,0,18,16,153,153
+Horse,Shuffled,0,18,17,18,18
+Horse,Shuffled,0,18,18,1,1
+Horse,Repeated,0,18,0,1,1
+Horse,Repeated,0,18,1,0,18
+Horse,Repeated,0,18,2,0,153
+Horse,Repeated,0,18,3,0,816
+Horse,Repeated,0,18,4,0,3060
+Horse,Repeated,0,18,5,49,8568
+Horse,Repeated,0,18,6,755,18564
+Horse,Repeated,0,18,7,5221,31824
+Horse,Repeated,0,18,8,17606,43758
+Horse,Repeated,0,18,9,32564,48620
+Horse,Repeated,0,18,10,37640,43758
+Horse,Repeated,0,18,11,30402,31824
+Horse,Repeated,0,18,12,18376,18564
+Horse,Repeated,0,18,13,8557,8568
+Horse,Repeated,0,18,14,3060,3060
+Horse,Repeated,0,18,15,816,816
+Horse,Repeated,0,18,16,153,153
+Horse,Repeated,0,18,17,18,18
+Horse,Repeated,0,18,18,1,1
+Horse,LeaveOneOut,0,18,0,1,1
+Horse,LeaveOneOut,0,18,1,0,18
+Horse,LeaveOneOut,0,18,2,0,153
+Horse,LeaveOneOut,0,18,3,23,816
+Horse,LeaveOneOut,0,18,4,487,3060
+Horse,LeaveOneOut,0,18,5,3877,8568
+Horse,LeaveOneOut,0,18,6,13803,18564
+Horse,LeaveOneOut,0,18,7,28991,31824
+Horse,LeaveOneOut,0,18,8,42749,43758
+Horse,LeaveOneOut,0,18,9,48418,48620
+Horse,LeaveOneOut,0,18,10,43740,43758
+Horse,LeaveOneOut,0,18,11,31824,31824
+Horse,LeaveOneOut,0,18,12,18564,18564
+Horse,LeaveOneOut,0,18,13,8568,8568
+Horse,LeaveOneOut,0,18,14,3060,3060
+Horse,LeaveOneOut,0,18,15,816,816
+Horse,LeaveOneOut,0,18,16,153,153
+Horse,LeaveOneOut,0,18,17,18,18
+Horse,LeaveOneOut,0,18,18,1,1
+Horse,Balance,0,18,0,1,1
+Horse,Balance,0,18,1,0,18
+Horse,Balance,0,18,2,0,153
+Horse,Balance,0,18,3,0,816
+Horse,Balance,0,18,4,111,3060
+Horse,Balance,0,18,5,1241,8568
+Horse,Balance,0,18,6,6426,18564
+Horse,Balance,0,18,7,18695,31824
+Horse,Balance,0,18,8,34471,43758
+Horse,Balance,0,18,9,44257,48620
+Horse,Balance,0,18,10,42388,43758
+Horse,Balance,0,18,11,31542,31824
+Horse,Balance,0,18,12,18529,18564
+Horse,Balance,0,18,13,8566,8568
+Horse,Balance,0,18,14,3060,3060
+Horse,Balance,0,18,15,816,816
+Horse,Balance,0,18,16,153,153
+Horse,Balance,0,18,17,18,18
+Horse,Balance,0,18,18,1,1
+Horse,Types,0,18,0,1,1
+Horse,Types,0,18,1,0,18
+Horse,Types,0,18,2,0,153
+Horse,Types,0,18,3,0,816
+Horse,Types,0,18,4,102,3060
+Horse,Types,0,18,5,1189,8568
+Horse,Types,0,18,6,6554,18564
+Horse,Types,0,18,7,19445,31824
+Horse,Types,0,18,8,35656,43758
+Horse,Types,0,18,9,45220,48620
+Horse,Types,0,18,10,42858,43758
+Horse,Types,0,18,11,31684,31824
+Horse,Types,0,18,12,18554,18564
+Horse,Types,0,18,13,8568,8568
+Horse,Types,0,18,14,3060,3060
+Horse,Types,0,18,15,816,816
+Horse,Types,0,18,16,153,153
+Horse,Types,0,18,17,18,18
+Horse,Types,0,18,18,1,1
+Horse,Optimized,0,18,0,1,1
+Horse,Optimized,0,18,1,0,18
+Horse,Optimized,0,18,2,0,153
+Horse,Optimized,0,18,3,1,816
+Horse,Optimized,0,18,4,108,3060
+Horse,Optimized,0,18,5,1215,8568
+Horse,Optimized,0,18,6,6684,18564
+Horse,Optimized,0,18,7,19691,31824
+Horse,Optimized,0,18,8,35844,43758
+Horse,Optimized,0,18,9,45290,48620
+Horse,Optimized,0,18,10,42871,43758
+Horse,Optimized,0,18,11,31685,31824
+Horse,Optimized,0,18,12,18554,18564
+Horse,Optimized,0,18,13,8568,8568
+Horse,Optimized,0,18,14,3060,3060
+Horse,Optimized,0,18,15,816,816
+Horse,Optimized,0,18,16,153,153
+Horse,Optimized,0,18,17,18,18
+Horse,Optimized,0,18,18,1,1
+Horse,Fixed logistic,0,18,0,1,1
+Horse,Fixed logistic,0,18,1,0,18
+Horse,Fixed logistic,0,18,2,34,153
+Horse,Fixed logistic,0,18,3,421,816
+Horse,Fixed logistic,0,18,4,2419,3060
+Horse,Fixed logistic,0,18,5,7989,8568
+Horse,Fixed logistic,0,18,6,18246,18564
+Horse,Fixed logistic,0,18,7,31715,31824
+Horse,Fixed logistic,0,18,8,43736,43758
+Horse,Fixed logistic,0,18,9,48618,48620
+Horse,Fixed logistic,0,18,10,43758,43758
+Horse,Fixed logistic,0,18,11,31824,31824
+Horse,Fixed logistic,0,18,12,18564,18564
+Horse,Fixed logistic,0,18,13,8568,8568
+Horse,Fixed logistic,0,18,14,3060,3060
+Horse,Fixed logistic,0,18,15,816,816
+Horse,Fixed logistic,0,18,16,153,153
+Horse,Fixed logistic,0,18,17,18,18
+Horse,Fixed logistic,0,18,18,1,1
+Horse,GroupKFold,1,18,0,1,1
+Horse,GroupKFold,1,18,1,0,18
+Horse,GroupKFold,1,18,2,0,153
+Horse,GroupKFold,1,18,3,0,816
+Horse,GroupKFold,1,18,4,25,3060
+Horse,GroupKFold,1,18,5,491,8568
+Horse,GroupKFold,1,18,6,3782,18564
+Horse,GroupKFold,1,18,7,14391,31824
+Horse,GroupKFold,1,18,8,30777,43758
+Horse,GroupKFold,1,18,9,42532,48620
+Horse,GroupKFold,1,18,10,42002,43758
+Horse,GroupKFold,1,18,11,31536,31824
+Horse,GroupKFold,1,18,12,18543,18564
+Horse,GroupKFold,1,18,13,8568,8568
+Horse,GroupKFold,1,18,14,3060,3060
+Horse,GroupKFold,1,18,15,816,816
+Horse,GroupKFold,1,18,16,153,153
+Horse,GroupKFold,1,18,17,18,18
+Horse,GroupKFold,1,18,18,1,1
+Horse,StratifiedGroupKFold,1,18,0,1,1
+Horse,StratifiedGroupKFold,1,18,1,0,18
+Horse,StratifiedGroupKFold,1,18,2,0,153
+Horse,StratifiedGroupKFold,1,18,3,0,816
+Horse,StratifiedGroupKFold,1,18,4,46,3060
+Horse,StratifiedGroupKFold,1,18,5,656,8568
+Horse,StratifiedGroupKFold,1,18,6,4190,18564
+Horse,StratifiedGroupKFold,1,18,7,14459,31824
+Horse,StratifiedGroupKFold,1,18,8,29972,43758
+Horse,StratifiedGroupKFold,1,18,9,41421,48620
+Horse,StratifiedGroupKFold,1,18,10,41303,43758
+Horse,StratifiedGroupKFold,1,18,11,31292,31824
+Horse,StratifiedGroupKFold,1,18,12,18496,18564
+Horse,StratifiedGroupKFold,1,18,13,8564,8568
+Horse,StratifiedGroupKFold,1,18,14,3060,3060
+Horse,StratifiedGroupKFold,1,18,15,816,816
+Horse,StratifiedGroupKFold,1,18,16,153,153
+Horse,StratifiedGroupKFold,1,18,17,18,18
+Horse,StratifiedGroupKFold,1,18,18,1,1
+Horse,Shuffled,1,18,0,1,1
+Horse,Shuffled,1,18,1,0,18
+Horse,Shuffled,1,18,2,0,153
+Horse,Shuffled,1,18,3,0,816
+Horse,Shuffled,1,18,4,23,3060
+Horse,Shuffled,1,18,5,406,8568
+Horse,Shuffled,1,18,6,3153,18564
+Horse,Shuffled,1,18,7,12640,31824
+Horse,Shuffled,1,18,8,28587,43758
+Horse,Shuffled,1,18,9,40951,48620
+Horse,Shuffled,1,18,10,41270,43758
+Horse,Shuffled,1,18,11,31319,31824
+Horse,Shuffled,1,18,12,18505,18564
+Horse,Shuffled,1,18,13,8565,8568
+Horse,Shuffled,1,18,14,3060,3060
+Horse,Shuffled,1,18,15,816,816
+Horse,Shuffled,1,18,16,153,153
+Horse,Shuffled,1,18,17,18,18
+Horse,Shuffled,1,18,18,1,1
+Horse,Repeated,1,18,0,1,1
+Horse,Repeated,1,18,1,0,18
+Horse,Repeated,1,18,2,0,153
+Horse,Repeated,1,18,3,0,816
+Horse,Repeated,1,18,4,0,3060
+Horse,Repeated,1,18,5,38,8568
+Horse,Repeated,1,18,6,637,18564
+Horse,Repeated,1,18,7,4673,31824
+Horse,Repeated,1,18,8,16541,43758
+Horse,Repeated,1,18,9,31607,48620
+Horse,Repeated,1,18,10,37223,43758
+Horse,Repeated,1,18,11,30315,31824
+Horse,Repeated,1,18,12,18369,18564
+Horse,Repeated,1,18,13,8557,8568
+Horse,Repeated,1,18,14,3060,3060
+Horse,Repeated,1,18,15,816,816
+Horse,Repeated,1,18,16,153,153
+Horse,Repeated,1,18,17,18,18
+Horse,Repeated,1,18,18,1,1
+Horse,LeaveOneOut,1,18,0,1,1
+Horse,LeaveOneOut,1,18,1,0,18
+Horse,LeaveOneOut,1,18,2,0,153
+Horse,LeaveOneOut,1,18,3,1,816
+Horse,LeaveOneOut,1,18,4,108,3060
+Horse,LeaveOneOut,1,18,5,1215,8568
+Horse,LeaveOneOut,1,18,6,6684,18564
+Horse,LeaveOneOut,1,18,7,19691,31824
+Horse,LeaveOneOut,1,18,8,35844,43758
+Horse,LeaveOneOut,1,18,9,45290,48620
+Horse,LeaveOneOut,1,18,10,42871,43758
+Horse,LeaveOneOut,1,18,11,31685,31824
+Horse,LeaveOneOut,1,18,12,18554,18564
+Horse,LeaveOneOut,1,18,13,8568,8568
+Horse,LeaveOneOut,1,18,14,3060,3060
+Horse,LeaveOneOut,1,18,15,816,816
+Horse,LeaveOneOut,1,18,16,153,153
+Horse,LeaveOneOut,1,18,17,18,18
+Horse,LeaveOneOut,1,18,18,1,1
+Horse,Balance,1,18,0,1,1
+Horse,Balance,1,18,1,0,18
+Horse,Balance,1,18,2,0,153
+Horse,Balance,1,18,3,0,816
+Horse,Balance,1,18,4,66,3060
+Horse,Balance,1,18,5,813,8568
+Horse,Balance,1,18,6,4776,18564
+Horse,Balance,1,18,7,15718,31824
+Horse,Balance,1,18,8,31606,43758
+Horse,Balance,1,18,9,42692,48620
+Horse,Balance,1,18,10,41897,43758
+Horse,Balance,1,18,11,31459,31824
+Horse,Balance,1,18,12,18523,18564
+Horse,Balance,1,18,13,8566,8568
+Horse,Balance,1,18,14,3060,3060
+Horse,Balance,1,18,15,816,816
+Horse,Balance,1,18,16,153,153
+Horse,Balance,1,18,17,18,18
+Horse,Balance,1,18,18,1,1
+Horse,Types,1,18,0,1,1
+Horse,Types,1,18,1,0,18
+Horse,Types,1,18,2,0,153
+Horse,Types,1,18,3,0,816
+Horse,Types,1,18,4,35,3060
+Horse,Types,1,18,5,560,8568
+Horse,Types,1,18,6,3989,18564
+Horse,Types,1,18,7,14732,31824
+Horse,Types,1,18,8,31160,43758
+Horse,Types,1,18,9,42796,48620
+Horse,Types,1,18,10,42100,43758
+Horse,Types,1,18,11,31553,31824
+Horse,Types,1,18,12,18544,18564
+Horse,Types,1,18,13,8568,8568
+Horse,Types,1,18,14,3060,3060
+Horse,Types,1,18,15,816,816
+Horse,Types,1,18,16,153,153
+Horse,Types,1,18,17,18,18
+Horse,Types,1,18,18,1,1
+Horse,Fixed logistic,1,18,0,1,1
+Horse,Fixed logistic,1,18,1,0,18
+Horse,Fixed logistic,1,18,2,0,153
+Horse,Fixed logistic,1,18,3,1,816
+Horse,Fixed logistic,1,18,4,108,3060
+Horse,Fixed logistic,1,18,5,1215,8568
+Horse,Fixed logistic,1,18,6,6684,18564
+Horse,Fixed logistic,1,18,7,19691,31824
+Horse,Fixed logistic,1,18,8,35844,43758
+Horse,Fixed logistic,1,18,9,45290,48620
+Horse,Fixed logistic,1,18,10,42871,43758
+Horse,Fixed logistic,1,18,11,31685,31824
+Horse,Fixed logistic,1,18,12,18554,18564
+Horse,Fixed logistic,1,18,13,8568,8568
+Horse,Fixed logistic,1,18,14,3060,3060
+Horse,Fixed logistic,1,18,15,816,816
+Horse,Fixed logistic,1,18,16,153,153
+Horse,Fixed logistic,1,18,17,18,18
+Horse,Fixed logistic,1,18,18,1,1
+Pig,GroupKFold,0,30,0,1,1
+Pig,GroupKFold,0,30,1,0,30
+Pig,GroupKFold,0,30,2,0,435
+Pig,GroupKFold,0,30,3,10,4060
+Pig,GroupKFold,0,30,4,2066,27405
+Pig,GroupKFold,0,30,5,38002,142506
+Pig,GroupKFold,0,30,6,306297,593775
+Pig,GroupKFold,0,30,7,1488146,2035800
+Pig,GroupKFold,0,30,8,5092165,5852925
+Pig,GroupKFold,0,30,9,13503067,14307150
+Pig,GroupKFold,0,30,10,29380925,30045015
+Pig,GroupKFold,0,30,11,54193595,54627300
+Pig,GroupKFold,0,30,12,86269231,86493225
+Pig,GroupKFold,0,30,13,119669263,119759850
+Pig,GroupKFold,0,30,14,145394561,145422675
+Pig,GroupKFold,0,30,15,155111049,155117520
+Pig,GroupKFold,0,30,16,145421633,145422675
+Pig,GroupKFold,0,30,17,119759745,119759850
+Pig,GroupKFold,0,30,18,86493220,86493225
+Pig,GroupKFold,0,30,19,54627300,54627300
+Pig,GroupKFold,0,30,20,30045015,30045015
+Pig,GroupKFold,0,30,21,14307150,14307150
+Pig,GroupKFold,0,30,22,5852925,5852925
+Pig,GroupKFold,0,30,23,2035800,2035800
+Pig,GroupKFold,0,30,24,593775,593775
+Pig,GroupKFold,0,30,25,142506,142506
+Pig,GroupKFold,0,30,26,27405,27405
+Pig,GroupKFold,0,30,27,4060,4060
+Pig,GroupKFold,0,30,28,435,435
+Pig,GroupKFold,0,30,29,30,30
+Pig,GroupKFold,0,30,30,1,1
+Pig,StratifiedGroupKFold,0,30,0,1,1
+Pig,StratifiedGroupKFold,0,30,1,0,30
+Pig,StratifiedGroupKFold,0,30,2,0,435
+Pig,StratifiedGroupKFold,0,30,3,9,4060
+Pig,StratifiedGroupKFold,0,30,4,2179,27405
+Pig,StratifiedGroupKFold,0,30,5,39451,142506
+Pig,StratifiedGroupKFold,0,30,6,313743,593775
+Pig,StratifiedGroupKFold,0,30,7,1508918,2035800
+Pig,StratifiedGroupKFold,0,30,8,5130853,5852925
+Pig,StratifiedGroupKFold,0,30,9,13556467,14307150
+Pig,StratifiedGroupKFold,0,30,10,29437910,30045015
+Pig,StratifiedGroupKFold,0,30,11,54241134,54627300
+Pig,StratifiedGroupKFold,0,30,12,86300169,86493225
+Pig,StratifiedGroupKFold,0,30,13,119684810,119759850
+Pig,StratifiedGroupKFold,0,30,14,145400475,145422675
+Pig,StratifiedGroupKFold,0,30,15,155112694,155117520
+Pig,StratifiedGroupKFold,0,30,16,145421948,145422675
+Pig,StratifiedGroupKFold,0,30,17,119759782,119759850
+Pig,StratifiedGroupKFold,0,30,18,86493222,86493225
+Pig,StratifiedGroupKFold,0,30,19,54627300,54627300
+Pig,StratifiedGroupKFold,0,30,20,30045015,30045015
+Pig,StratifiedGroupKFold,0,30,21,14307150,14307150
+Pig,StratifiedGroupKFold,0,30,22,5852925,5852925
+Pig,StratifiedGroupKFold,0,30,23,2035800,2035800
+Pig,StratifiedGroupKFold,0,30,24,593775,593775
+Pig,StratifiedGroupKFold,0,30,25,142506,142506
+Pig,StratifiedGroupKFold,0,30,26,27405,27405
+Pig,StratifiedGroupKFold,0,30,27,4060,4060
+Pig,StratifiedGroupKFold,0,30,28,435,435
+Pig,StratifiedGroupKFold,0,30,29,30,30
+Pig,StratifiedGroupKFold,0,30,30,1,1
+Pig,Shuffled,0,30,0,1,1
+Pig,Shuffled,0,30,1,0,30
+Pig,Shuffled,0,30,2,0,435
+Pig,Shuffled,0,30,3,7,4060
+Pig,Shuffled,0,30,4,1727,27405
+Pig,Shuffled,0,30,5,34939,142506
+Pig,Shuffled,0,30,6,294444,593775
+Pig,Shuffled,0,30,7,1461751,2035800
+Pig,Shuffled,0,30,8,5051721,5852925
+Pig,Shuffled,0,30,9,13454804,14307150
+Pig,Shuffled,0,30,10,29333059,30045015
+Pig,Shuffled,0,30,11,54153593,54627300
+Pig,Shuffled,0,30,12,86241371,86493225
+Pig,Shuffled,0,30,13,119653370,119759850
+Pig,Shuffled,0,30,14,145387277,145422675
+Pig,Shuffled,0,30,15,155108431,155117520
+Pig,Shuffled,0,30,16,145420921,145422675
+Pig,Shuffled,0,30,17,119759607,119759850
+Pig,Shuffled,0,30,18,86493203,86493225
+Pig,Shuffled,0,30,19,54627299,54627300
+Pig,Shuffled,0,30,20,30045015,30045015
+Pig,Shuffled,0,30,21,14307150,14307150
+Pig,Shuffled,0,30,22,5852925,5852925
+Pig,Shuffled,0,30,23,2035800,2035800
+Pig,Shuffled,0,30,24,593775,593775
+Pig,Shuffled,0,30,25,142506,142506
+Pig,Shuffled,0,30,26,27405,27405
+Pig,Shuffled,0,30,27,4060,4060
+Pig,Shuffled,0,30,28,435,435
+Pig,Shuffled,0,30,29,30,30
+Pig,Shuffled,0,30,30,1,1
+Pig,Repeated,0,30,0,1,1
+Pig,Repeated,0,30,1,0,30
+Pig,Repeated,0,30,2,0,435
+Pig,Repeated,0,30,3,0,4060
+Pig,Repeated,0,30,4,4,27405
+Pig,Repeated,0,30,5,2108,142506
+Pig,Repeated,0,30,6,63508,593775
+Pig,Repeated,0,30,7,622279,2035800
+Pig,Repeated,0,30,8,3257530,5852925
+Pig,Repeated,0,30,9,10956948,14307150
+Pig,Repeated,0,30,10,26873497,30045015
+Pig,Repeated,0,30,11,52345074,54627300
+Pig,Repeated,0,30,12,85218174,86493225
+Pig,Repeated,0,30,13,119203131,119759850
+Pig,Repeated,0,30,14,145233833,145422675
+Pig,Repeated,0,30,15,155068643,155117520
+Pig,Repeated,0,30,16,145413336,145422675
+Pig,Repeated,0,30,17,119758607,119759850
+Pig,Repeated,0,30,18,86493122,86493225
+Pig,Repeated,0,30,19,54627296,54627300
+Pig,Repeated,0,30,20,30045015,30045015
+Pig,Repeated,0,30,21,14307150,14307150
+Pig,Repeated,0,30,22,5852925,5852925
+Pig,Repeated,0,30,23,2035800,2035800
+Pig,Repeated,0,30,24,593775,593775
+Pig,Repeated,0,30,25,142506,142506
+Pig,Repeated,0,30,26,27405,27405
+Pig,Repeated,0,30,27,4060,4060
+Pig,Repeated,0,30,28,435,435
+Pig,Repeated,0,30,29,30,30
+Pig,Repeated,0,30,30,1,1
+Pig,LeaveOneOut,0,30,0,1,1
+Pig,LeaveOneOut,0,30,1,0,30
+Pig,LeaveOneOut,0,30,2,0,435
+Pig,LeaveOneOut,0,30,3,211,4060
+Pig,LeaveOneOut,0,30,4,9760,27405
+Pig,LeaveOneOut,0,30,5,99103,142506
+Pig,LeaveOneOut,0,30,6,532549,593775
+Pig,LeaveOneOut,0,30,7,1980102,2035800
+Pig,LeaveOneOut,0,30,8,5818542,5852925
+Pig,LeaveOneOut,0,30,9,14292576,14307150
+Pig,LeaveOneOut,0,30,10,30040894,30045015
+Pig,LeaveOneOut,0,30,11,54626590,54627300
+Pig,LeaveOneOut,0,30,12,86493168,86493225
+Pig,LeaveOneOut,0,30,13,119759850,119759850
+Pig,LeaveOneOut,0,30,14,145422675,145422675
+Pig,LeaveOneOut,0,30,15,155117520,155117520
+Pig,LeaveOneOut,0,30,16,145422675,145422675
+Pig,LeaveOneOut,0,30,17,119759850,119759850
+Pig,LeaveOneOut,0,30,18,86493225,86493225
+Pig,LeaveOneOut,0,30,19,54627300,54627300
+Pig,LeaveOneOut,0,30,20,30045015,30045015
+Pig,LeaveOneOut,0,30,21,14307150,14307150
+Pig,LeaveOneOut,0,30,22,5852925,5852925
+Pig,LeaveOneOut,0,30,23,2035800,2035800
+Pig,LeaveOneOut,0,30,24,593775,593775
+Pig,LeaveOneOut,0,30,25,142506,142506
+Pig,LeaveOneOut,0,30,26,27405,27405
+Pig,LeaveOneOut,0,30,27,4060,4060
+Pig,LeaveOneOut,0,30,28,435,435
+Pig,LeaveOneOut,0,30,29,30,30
+Pig,LeaveOneOut,0,30,30,1,1
+Pig,Balance,0,30,0,1,1
+Pig,Balance,0,30,1,0,30
+Pig,Balance,0,30,2,0,435
+Pig,Balance,0,30,3,10,4060
+Pig,Balance,0,30,4,2015,27405
+Pig,Balance,0,30,5,38142,142506
+Pig,Balance,0,30,6,309347,593775
+Pig,Balance,0,30,7,1500899,2035800
+Pig,Balance,0,30,8,5121898,5852925
+Pig,Balance,0,30,9,13549833,14307150
+Pig,Balance,0,30,10,29434487,30045015
+Pig,Balance,0,30,11,54239893,54627300
+Pig,Balance,0,30,12,86299865,86493225
+Pig,Balance,0,30,13,119684765,119759850
+Pig,Balance,0,30,14,145400472,145422675
+Pig,Balance,0,30,15,155112694,155117520
+Pig,Balance,0,30,16,145421948,145422675
+Pig,Balance,0,30,17,119759782,119759850
+Pig,Balance,0,30,18,86493222,86493225
+Pig,Balance,0,30,19,54627300,54627300
+Pig,Balance,0,30,20,30045015,30045015
+Pig,Balance,0,30,21,14307150,14307150
+Pig,Balance,0,30,22,5852925,5852925
+Pig,Balance,0,30,23,2035800,2035800
+Pig,Balance,0,30,24,593775,593775
+Pig,Balance,0,30,25,142506,142506
+Pig,Balance,0,30,26,27405,27405
+Pig,Balance,0,30,27,4060,4060
+Pig,Balance,0,30,28,435,435
+Pig,Balance,0,30,29,30,30
+Pig,Balance,0,30,30,1,1
+Pig,Types,0,30,0,1,1
+Pig,Types,0,30,1,0,30
+Pig,Types,0,30,2,0,435
+Pig,Types,0,30,3,8,4060
+Pig,Types,0,30,4,1936,27405
+Pig,Types,0,30,5,37481,142506
+Pig,Types,0,30,6,307405,593775
+Pig,Types,0,30,7,1498412,2035800
+Pig,Types,0,30,8,5120316,5852925
+Pig,Types,0,30,9,13549332,14307150
+Pig,Types,0,30,10,29434397,30045015
+Pig,Types,0,30,11,54239848,54627300
+Pig,Types,0,30,12,86299835,86493225
+Pig,Types,0,30,13,119684756,119759850
+Pig,Types,0,30,14,145400471,145422675
+Pig,Types,0,30,15,155112694,155117520
+Pig,Types,0,30,16,145421948,145422675
+Pig,Types,0,30,17,119759782,119759850
+Pig,Types,0,30,18,86493222,86493225
+Pig,Types,0,30,19,54627300,54627300
+Pig,Types,0,30,20,30045015,30045015
+Pig,Types,0,30,21,14307150,14307150
+Pig,Types,0,30,22,5852925,5852925
+Pig,Types,0,30,23,2035800,2035800
+Pig,Types,0,30,24,593775,593775
+Pig,Types,0,30,25,142506,142506
+Pig,Types,0,30,26,27405,27405
+Pig,Types,0,30,27,4060,4060
+Pig,Types,0,30,28,435,435
+Pig,Types,0,30,29,30,30
+Pig,Types,0,30,30,1,1
+Pig,Optimized,0,30,0,1,1
+Pig,Optimized,0,30,1,0,30
+Pig,Optimized,0,30,2,0,435
+Pig,Optimized,0,30,3,6,4060
+Pig,Optimized,0,30,4,2061,27405
+Pig,Optimized,0,30,5,38640,142506
+Pig,Optimized,0,30,6,311299,593775
+Pig,Optimized,0,30,7,1505160,2035800
+Pig,Optimized,0,30,8,5127441,5852925
+Pig,Optimized,0,30,9,13554456,14307150
+Pig,Optimized,0,30,10,29437071,30045015
+Pig,Optimized,0,30,11,54240863,54627300
+Pig,Optimized,0,30,12,86300100,86493225
+Pig,Optimized,0,30,13,119684798,119759850
+Pig,Optimized,0,30,14,145400474,145422675
+Pig,Optimized,0,30,15,155112694,155117520
+Pig,Optimized,0,30,16,145421948,145422675
+Pig,Optimized,0,30,17,119759782,119759850
+Pig,Optimized,0,30,18,86493222,86493225
+Pig,Optimized,0,30,19,54627300,54627300
+Pig,Optimized,0,30,20,30045015,30045015
+Pig,Optimized,0,30,21,14307150,14307150
+Pig,Optimized,0,30,22,5852925,5852925
+Pig,Optimized,0,30,23,2035800,2035800
+Pig,Optimized,0,30,24,593775,593775
+Pig,Optimized,0,30,25,142506,142506
+Pig,Optimized,0,30,26,27405,27405
+Pig,Optimized,0,30,27,4060,4060
+Pig,Optimized,0,30,28,435,435
+Pig,Optimized,0,30,29,30,30
+Pig,Optimized,0,30,30,1,1
+Pig,Fixed logistic,0,30,0,1,1
+Pig,Fixed logistic,0,30,1,0,30
+Pig,Fixed logistic,0,30,2,152,435
+Pig,Fixed logistic,0,30,3,2888,4060
+Pig,Fixed logistic,0,30,4,24922,27405
+Pig,Fixed logistic,0,30,5,139254,142506
+Pig,Fixed logistic,0,30,6,590906,593775
+Pig,Fixed logistic,0,30,7,2034041,2035800
+Pig,Fixed logistic,0,30,8,5852177,5852925
+Pig,Fixed logistic,0,30,9,14306937,14307150
+Pig,Fixed logistic,0,30,10,30044978,30045015
+Pig,Fixed logistic,0,30,11,54627297,54627300
+Pig,Fixed logistic,0,30,12,86493225,86493225
+Pig,Fixed logistic,0,30,13,119759850,119759850
+Pig,Fixed logistic,0,30,14,145422675,145422675
+Pig,Fixed logistic,0,30,15,155117520,155117520
+Pig,Fixed logistic,0,30,16,145422675,145422675
+Pig,Fixed logistic,0,30,17,119759850,119759850
+Pig,Fixed logistic,0,30,18,86493225,86493225
+Pig,Fixed logistic,0,30,19,54627300,54627300
+Pig,Fixed logistic,0,30,20,30045015,30045015
+Pig,Fixed logistic,0,30,21,14307150,14307150
+Pig,Fixed logistic,0,30,22,5852925,5852925
+Pig,Fixed logistic,0,30,23,2035800,2035800
+Pig,Fixed logistic,0,30,24,593775,593775
+Pig,Fixed logistic,0,30,25,142506,142506
+Pig,Fixed logistic,0,30,26,27405,27405
+Pig,Fixed logistic,0,30,27,4060,4060
+Pig,Fixed logistic,0,30,28,435,435
+Pig,Fixed logistic,0,30,29,30,30
+Pig,Fixed logistic,0,30,30,1,1
+Pig,GroupKFold,1,30,0,1,1
+Pig,GroupKFold,1,30,1,0,30
+Pig,GroupKFold,1,30,2,0,435
+Pig,GroupKFold,1,30,3,2,4060
+Pig,GroupKFold,1,30,4,521,27405
+Pig,GroupKFold,1,30,5,17999,142506
+Pig,GroupKFold,1,30,6,199877,593775
+Pig,GroupKFold,1,30,7,1185061,2035800
+Pig,GroupKFold,1,30,8,4560343,5852925
+Pig,GroupKFold,1,30,9,12865192,14307150
+Pig,GroupKFold,1,30,10,28822096,30045015
+Pig,GroupKFold,1,30,11,53822482,54627300
+Pig,GroupKFold,1,30,12,86079533,86493225
+Pig,GroupKFold,1,30,13,119594732,119759850
+Pig,GroupKFold,1,30,14,145372408,145422675
+Pig,GroupKFold,1,30,15,155106225,155117520
+Pig,GroupKFold,1,30,16,145420906,145422675
+Pig,GroupKFold,1,30,17,119759677,119759850
+Pig,GroupKFold,1,30,18,86493217,86493225
+Pig,GroupKFold,1,30,19,54627300,54627300
+Pig,GroupKFold,1,30,20,30045015,30045015
+Pig,GroupKFold,1,30,21,14307150,14307150
+Pig,GroupKFold,1,30,22,5852925,5852925
+Pig,GroupKFold,1,30,23,2035800,2035800
+Pig,GroupKFold,1,30,24,593775,593775
+Pig,GroupKFold,1,30,25,142506,142506
+Pig,GroupKFold,1,30,26,27405,27405
+Pig,GroupKFold,1,30,27,4060,4060
+Pig,GroupKFold,1,30,28,435,435
+Pig,GroupKFold,1,30,29,30,30
+Pig,GroupKFold,1,30,30,1,1
+Pig,StratifiedGroupKFold,1,30,0,1,1
+Pig,StratifiedGroupKFold,1,30,1,0,30
+Pig,StratifiedGroupKFold,1,30,2,0,435
+Pig,StratifiedGroupKFold,1,30,3,0,4060
+Pig,StratifiedGroupKFold,1,30,4,428,27405
+Pig,StratifiedGroupKFold,1,30,5,17211,142506
+Pig,StratifiedGroupKFold,1,30,6,198019,593775
+Pig,StratifiedGroupKFold,1,30,7,1186722,2035800
+Pig,StratifiedGroupKFold,1,30,8,4575825,5852925
+Pig,StratifiedGroupKFold,1,30,9,12900502,14307150
+Pig,StratifiedGroupKFold,1,30,10,28869690,30045015
+Pig,StratifiedGroupKFold,1,30,11,53866754,54627300
+Pig,StratifiedGroupKFold,1,30,12,86109732,86493225
+Pig,StratifiedGroupKFold,1,30,13,119610180,119759850
+Pig,StratifiedGroupKFold,1,30,14,145378316,145422675
+Pig,StratifiedGroupKFold,1,30,15,155107870,155117520
+Pig,StratifiedGroupKFold,1,30,16,145421221,145422675
+Pig,StratifiedGroupKFold,1,30,17,119759714,119759850
+Pig,StratifiedGroupKFold,1,30,18,86493219,86493225
+Pig,StratifiedGroupKFold,1,30,19,54627300,54627300
+Pig,StratifiedGroupKFold,1,30,20,30045015,30045015
+Pig,StratifiedGroupKFold,1,30,21,14307150,14307150
+Pig,StratifiedGroupKFold,1,30,22,5852925,5852925
+Pig,StratifiedGroupKFold,1,30,23,2035800,2035800
+Pig,StratifiedGroupKFold,1,30,24,593775,593775
+Pig,StratifiedGroupKFold,1,30,25,142506,142506
+Pig,StratifiedGroupKFold,1,30,26,27405,27405
+Pig,StratifiedGroupKFold,1,30,27,4060,4060
+Pig,StratifiedGroupKFold,1,30,28,435,435
+Pig,StratifiedGroupKFold,1,30,29,30,30
+Pig,StratifiedGroupKFold,1,30,30,1,1
+Pig,Shuffled,1,30,0,1,1
+Pig,Shuffled,1,30,1,0,30
+Pig,Shuffled,1,30,2,0,435
+Pig,Shuffled,1,30,3,0,4060
+Pig,Shuffled,1,30,4,391,27405
+Pig,Shuffled,1,30,5,16449,142506
+Pig,Shuffled,1,30,6,192250,593775
+Pig,Shuffled,1,30,7,1165210,2035800
+Pig,Shuffled,1,30,8,4527133,5852925
+Pig,Shuffled,1,30,9,12823555,14307150
+Pig,Shuffled,1,30,10,28779203,30045015
+Pig,Shuffled,1,30,11,53785265,54627300
+Pig,Shuffled,1,30,12,86052761,86493225
+Pig,Shuffled,1,30,13,119579119,119759850
+Pig,Shuffled,1,30,14,145365167,145422675
+Pig,Shuffled,1,30,15,155103610,155117520
+Pig,Shuffled,1,30,16,145420194,145422675
+Pig,Shuffled,1,30,17,119759539,119759850
+Pig,Shuffled,1,30,18,86493200,86493225
+Pig,Shuffled,1,30,19,54627299,54627300
+Pig,Shuffled,1,30,20,30045015,30045015
+Pig,Shuffled,1,30,21,14307150,14307150
+Pig,Shuffled,1,30,22,5852925,5852925
+Pig,Shuffled,1,30,23,2035800,2035800
+Pig,Shuffled,1,30,24,593775,593775
+Pig,Shuffled,1,30,25,142506,142506
+Pig,Shuffled,1,30,26,27405,27405
+Pig,Shuffled,1,30,27,4060,4060
+Pig,Shuffled,1,30,28,435,435
+Pig,Shuffled,1,30,29,30,30
+Pig,Shuffled,1,30,30,1,1
+Pig,Repeated,1,30,0,1,1
+Pig,Repeated,1,30,1,0,30
+Pig,Repeated,1,30,2,0,435
+Pig,Repeated,1,30,3,0,4060
+Pig,Repeated,1,30,4,1,27405
+Pig,Repeated,1,30,5,1276,142506
+Pig,Repeated,1,30,6,49501,593775
+Pig,Repeated,1,30,7,539704,2035800
+Pig,Repeated,1,30,8,3015886,5852925
+Pig,Repeated,1,30,9,10557220,14307150
+Pig,Repeated,1,30,10,26449629,30045015
+Pig,Repeated,1,30,11,52030946,54627300
+Pig,Repeated,1,30,12,85047303,86493225
+Pig,Repeated,1,30,13,119133561,119759850
+Pig,Repeated,1,30,14,145212716,145422675
+Pig,Repeated,1,30,15,155063984,155117520
+Pig,Repeated,1,30,16,145412627,145422675
+Pig,Repeated,1,30,17,119758540,119759850
+Pig,Repeated,1,30,18,86493119,86493225
+Pig,Repeated,1,30,19,54627296,54627300
+Pig,Repeated,1,30,20,30045015,30045015
+Pig,Repeated,1,30,21,14307150,14307150
+Pig,Repeated,1,30,22,5852925,5852925
+Pig,Repeated,1,30,23,2035800,2035800
+Pig,Repeated,1,30,24,593775,593775
+Pig,Repeated,1,30,25,142506,142506
+Pig,Repeated,1,30,26,27405,27405
+Pig,Repeated,1,30,27,4060,4060
+Pig,Repeated,1,30,28,435,435
+Pig,Repeated,1,30,29,30,30
+Pig,Repeated,1,30,30,1,1
+Pig,LeaveOneOut,1,30,0,1,1
+Pig,LeaveOneOut,1,30,1,0,30
+Pig,LeaveOneOut,1,30,2,0,435
+Pig,LeaveOneOut,1,30,3,6,4060
+Pig,LeaveOneOut,1,30,4,2061,27405
+Pig,LeaveOneOut,1,30,5,38640,142506
+Pig,LeaveOneOut,1,30,6,311299,593775
+Pig,LeaveOneOut,1,30,7,1505160,2035800
+Pig,LeaveOneOut,1,30,8,5127441,5852925
+Pig,LeaveOneOut,1,30,9,13554456,14307150
+Pig,LeaveOneOut,1,30,10,29437071,30045015
+Pig,LeaveOneOut,1,30,11,54240863,54627300
+Pig,LeaveOneOut,1,30,12,86300100,86493225
+Pig,LeaveOneOut,1,30,13,119684798,119759850
+Pig,LeaveOneOut,1,30,14,145400474,145422675
+Pig,LeaveOneOut,1,30,15,155112694,155117520
+Pig,LeaveOneOut,1,30,16,145421948,145422675
+Pig,LeaveOneOut,1,30,17,119759782,119759850
+Pig,LeaveOneOut,1,30,18,86493222,86493225
+Pig,LeaveOneOut,1,30,19,54627300,54627300
+Pig,LeaveOneOut,1,30,20,30045015,30045015
+Pig,LeaveOneOut,1,30,21,14307150,14307150
+Pig,LeaveOneOut,1,30,22,5852925,5852925
+Pig,LeaveOneOut,1,30,23,2035800,2035800
+Pig,LeaveOneOut,1,30,24,593775,593775
+Pig,LeaveOneOut,1,30,25,142506,142506
+Pig,LeaveOneOut,1,30,26,27405,27405
+Pig,LeaveOneOut,1,30,27,4060,4060
+Pig,LeaveOneOut,1,30,28,435,435
+Pig,LeaveOneOut,1,30,29,30,30
+Pig,LeaveOneOut,1,30,30,1,1
+Pig,Balance,1,30,0,1,1
+Pig,Balance,1,30,1,0,30
+Pig,Balance,1,30,2,0,435
+Pig,Balance,1,30,3,1,4060
+Pig,Balance,1,30,4,627,27405
+Pig,Balance,1,30,5,20289,142506
+Pig,Balance,1,30,6,214990,593775
+Pig,Balance,1,30,7,1233843,2035800
+Pig,Balance,1,30,8,4653009,5852925
+Pig,Balance,1,30,9,12983807,14307150
+Pig,Balance,1,30,10,28933370,30045015
+Pig,Balance,1,30,11,53902721,54627300
+Pig,Balance,1,30,12,86125030,86493225
+Pig,Balance,1,30,13,119615075,119759850
+Pig,Balance,1,30,14,145379470,145422675
+Pig,Balance,1,30,15,155108061,155117520
+Pig,Balance,1,30,16,145421241,145422675
+Pig,Balance,1,30,17,119759715,119759850
+Pig,Balance,1,30,18,86493219,86493225
+Pig,Balance,1,30,19,54627300,54627300
+Pig,Balance,1,30,20,30045015,30045015
+Pig,Balance,1,30,21,14307150,14307150
+Pig,Balance,1,30,22,5852925,5852925
+Pig,Balance,1,30,23,2035800,2035800
+Pig,Balance,1,30,24,593775,593775
+Pig,Balance,1,30,25,142506,142506
+Pig,Balance,1,30,26,27405,27405
+Pig,Balance,1,30,27,4060,4060
+Pig,Balance,1,30,28,435,435
+Pig,Balance,1,30,29,30,30
+Pig,Balance,1,30,30,1,1
+Pig,Types,1,30,0,1,1
+Pig,Types,1,30,1,0,30
+Pig,Types,1,30,2,0,435
+Pig,Types,1,30,3,0,4060
+Pig,Types,1,30,4,549,27405
+Pig,Types,1,30,5,19064,142506
+Pig,Types,1,30,6,208154,593775
+Pig,Types,1,30,7,1214502,2035800
+Pig,Types,1,30,8,4619695,5852925
+Pig,Types,1,30,9,12944510,14307150
+Pig,Types,1,30,10,28899752,30045015
+Pig,Types,1,30,11,53881344,54627300
+Pig,Types,1,30,12,86114845,86493225
+Pig,Types,1,30,13,119611457,119759850
+Pig,Types,1,30,14,145378532,145422675
+Pig,Types,1,30,15,155107892,155117520
+Pig,Types,1,30,16,145421222,145422675
+Pig,Types,1,30,17,119759714,119759850
+Pig,Types,1,30,18,86493219,86493225
+Pig,Types,1,30,19,54627300,54627300
+Pig,Types,1,30,20,30045015,30045015
+Pig,Types,1,30,21,14307150,14307150
+Pig,Types,1,30,22,5852925,5852925
+Pig,Types,1,30,23,2035800,2035800
+Pig,Types,1,30,24,593775,593775
+Pig,Types,1,30,25,142506,142506
+Pig,Types,1,30,26,27405,27405
+Pig,Types,1,30,27,4060,4060
+Pig,Types,1,30,28,435,435
+Pig,Types,1,30,29,30,30
+Pig,Types,1,30,30,1,1
+Pig,Fixed logistic,1,30,0,1,1
+Pig,Fixed logistic,1,30,1,0,30
+Pig,Fixed logistic,1,30,2,0,435
+Pig,Fixed logistic,1,30,3,6,4060
+Pig,Fixed logistic,1,30,4,2061,27405
+Pig,Fixed logistic,1,30,5,38640,142506
+Pig,Fixed logistic,1,30,6,311299,593775
+Pig,Fixed logistic,1,30,7,1505160,2035800
+Pig,Fixed logistic,1,30,8,5127441,5852925
+Pig,Fixed logistic,1,30,9,13554456,14307150
+Pig,Fixed logistic,1,30,10,29437071,30045015
+Pig,Fixed logistic,1,30,11,54240863,54627300
+Pig,Fixed logistic,1,30,12,86300100,86493225
+Pig,Fixed logistic,1,30,13,119684798,119759850
+Pig,Fixed logistic,1,30,14,145400474,145422675
+Pig,Fixed logistic,1,30,15,155112694,155117520
+Pig,Fixed logistic,1,30,16,145421948,145422675
+Pig,Fixed logistic,1,30,17,119759782,119759850
+Pig,Fixed logistic,1,30,18,86493222,86493225
+Pig,Fixed logistic,1,30,19,54627300,54627300
+Pig,Fixed logistic,1,30,20,30045015,30045015
+Pig,Fixed logistic,1,30,21,14307150,14307150
+Pig,Fixed logistic,1,30,22,5852925,5852925
+Pig,Fixed logistic,1,30,23,2035800,2035800
+Pig,Fixed logistic,1,30,24,593775,593775
+Pig,Fixed logistic,1,30,25,142506,142506
+Pig,Fixed logistic,1,30,26,27405,27405
+Pig,Fixed logistic,1,30,27,4060,4060
+Pig,Fixed logistic,1,30,28,435,435
+Pig,Fixed logistic,1,30,29,30,30
+Pig,Fixed logistic,1,30,30,1,1
+Przewalski's horse,GroupKFold,0,15,0,1,1
+Przewalski's horse,GroupKFold,0,15,1,0,15
+Przewalski's horse,GroupKFold,0,15,2,0,105
+Przewalski's horse,GroupKFold,0,15,3,0,455
+Przewalski's horse,GroupKFold,0,15,4,1,1365
+Przewalski's horse,GroupKFold,0,15,5,34,3003
+Przewalski's horse,GroupKFold,0,15,6,265,5005
+Przewalski's horse,GroupKFold,0,15,7,1041,6435
+Przewalski's horse,GroupKFold,0,15,8,2301,6435
+Przewalski's horse,GroupKFold,0,15,9,2970,5005
+Przewalski's horse,GroupKFold,0,15,10,2382,3003
+Przewalski's horse,GroupKFold,0,15,11,1258,1365
+Przewalski's horse,GroupKFold,0,15,12,447,455
+Przewalski's horse,GroupKFold,0,15,13,105,105
+Przewalski's horse,GroupKFold,0,15,14,15,15
+Przewalski's horse,GroupKFold,0,15,15,1,1
+Przewalski's horse,StratifiedGroupKFold,0,15,0,1,1
+Przewalski's horse,StratifiedGroupKFold,0,15,1,0,15
+Przewalski's horse,StratifiedGroupKFold,0,15,2,0,105
+Przewalski's horse,StratifiedGroupKFold,0,15,3,0,455
+Przewalski's horse,StratifiedGroupKFold,0,15,4,1,1365
+Przewalski's horse,StratifiedGroupKFold,0,15,5,55,3003
+Przewalski's horse,StratifiedGroupKFold,0,15,6,411,5005
+Przewalski's horse,StratifiedGroupKFold,0,15,7,1403,6435
+Przewalski's horse,StratifiedGroupKFold,0,15,8,2710,6435
+Przewalski's horse,StratifiedGroupKFold,0,15,9,3173,5005
+Przewalski's horse,StratifiedGroupKFold,0,15,10,2405,3003
+Przewalski's horse,StratifiedGroupKFold,0,15,11,1236,1365
+Przewalski's horse,StratifiedGroupKFold,0,15,12,438,455
+Przewalski's horse,StratifiedGroupKFold,0,15,13,104,105
+Przewalski's horse,StratifiedGroupKFold,0,15,14,15,15
+Przewalski's horse,StratifiedGroupKFold,0,15,15,1,1
+Przewalski's horse,Shuffled,0,15,0,1,1
+Przewalski's horse,Shuffled,0,15,1,0,15
+Przewalski's horse,Shuffled,0,15,2,0,105
+Przewalski's horse,Shuffled,0,15,3,0,455
+Przewalski's horse,Shuffled,0,15,4,0,1365
+Przewalski's horse,Shuffled,0,15,5,6,3003
+Przewalski's horse,Shuffled,0,15,6,142,5005
+Przewalski's horse,Shuffled,0,15,7,896,6435
+Przewalski's horse,Shuffled,0,15,8,2334,6435
+Przewalski's horse,Shuffled,0,15,9,3109,5005
+Przewalski's horse,Shuffled,0,15,10,2476,3003
+Przewalski's horse,Shuffled,0,15,11,1285,1365
+Przewalski's horse,Shuffled,0,15,12,450,455
+Przewalski's horse,Shuffled,0,15,13,105,105
+Przewalski's horse,Shuffled,0,15,14,15,15
+Przewalski's horse,Shuffled,0,15,15,1,1
+Przewalski's horse,Repeated,0,15,0,1,1
+Przewalski's horse,Repeated,0,15,1,0,15
+Przewalski's horse,Repeated,0,15,2,0,105
+Przewalski's horse,Repeated,0,15,3,0,455
+Przewalski's horse,Repeated,0,15,4,0,1365
+Przewalski's horse,Repeated,0,15,5,0,3003
+Przewalski's horse,Repeated,0,15,6,0,5005
+Przewalski's horse,Repeated,0,15,7,23,6435
+Przewalski's horse,Repeated,0,15,8,243,6435
+Przewalski's horse,Repeated,0,15,9,861,5005
+Przewalski's horse,Repeated,0,15,10,1302,3003
+Przewalski's horse,Repeated,0,15,11,987,1365
+Przewalski's horse,Repeated,0,15,12,416,455
+Przewalski's horse,Repeated,0,15,13,104,105
+Przewalski's horse,Repeated,0,15,14,15,15
+Przewalski's horse,Repeated,0,15,15,1,1
+Przewalski's horse,LeaveOneOut,0,15,0,1,1
+Przewalski's horse,LeaveOneOut,0,15,1,0,15
+Przewalski's horse,LeaveOneOut,0,15,2,0,105
+Przewalski's horse,LeaveOneOut,0,15,3,2,455
+Przewalski's horse,LeaveOneOut,0,15,4,24,1365
+Przewalski's horse,LeaveOneOut,0,15,5,222,3003
+Przewalski's horse,LeaveOneOut,0,15,6,1311,5005
+Przewalski's horse,LeaveOneOut,0,15,7,3549,6435
+Przewalski's horse,LeaveOneOut,0,15,8,5147,6435
+Przewalski's horse,LeaveOneOut,0,15,9,4688,5005
+Przewalski's horse,LeaveOneOut,0,15,10,2969,3003
+Przewalski's horse,LeaveOneOut,0,15,11,1365,1365
+Przewalski's horse,LeaveOneOut,0,15,12,455,455
+Przewalski's horse,LeaveOneOut,0,15,13,105,105
+Przewalski's horse,LeaveOneOut,0,15,14,15,15
+Przewalski's horse,LeaveOneOut,0,15,15,1,1
+Przewalski's horse,Balance,0,15,0,1,1
+Przewalski's horse,Balance,0,15,1,0,15
+Przewalski's horse,Balance,0,15,2,0,105
+Przewalski's horse,Balance,0,15,3,0,455
+Przewalski's horse,Balance,0,15,4,1,1365
+Przewalski's horse,Balance,0,15,5,44,3003
+Przewalski's horse,Balance,0,15,6,347,5005
+Przewalski's horse,Balance,0,15,7,1262,6435
+Przewalski's horse,Balance,0,15,8,2572,6435
+Przewalski's horse,Balance,0,15,9,3142,5005
+Przewalski's horse,Balance,0,15,10,2441,3003
+Przewalski's horse,Balance,0,15,11,1266,1365
+Przewalski's horse,Balance,0,15,12,447,455
+Przewalski's horse,Balance,0,15,13,105,105
+Przewalski's horse,Balance,0,15,14,15,15
+Przewalski's horse,Balance,0,15,15,1,1
+Przewalski's horse,Types,0,15,0,1,1
+Przewalski's horse,Types,0,15,1,0,15
+Przewalski's horse,Types,0,15,2,0,105
+Przewalski's horse,Types,0,15,3,0,455
+Przewalski's horse,Types,0,15,4,0,1365
+Przewalski's horse,Types,0,15,5,0,3003
+Przewalski's horse,Types,0,15,6,204,5005
+Przewalski's horse,Types,0,15,7,1315,6435
+Przewalski's horse,Types,0,15,8,3048,6435
+Przewalski's horse,Types,0,15,9,3664,5005
+Przewalski's horse,Types,0,15,10,2711,3003
+Przewalski's horse,Types,0,15,11,1338,1365
+Przewalski's horse,Types,0,15,12,455,455
+Przewalski's horse,Types,0,15,13,105,105
+Przewalski's horse,Types,0,15,14,15,15
+Przewalski's horse,Types,0,15,15,1,1
+Przewalski's horse,Optimized,0,15,0,1,1
+Przewalski's horse,Optimized,0,15,1,0,15
+Przewalski's horse,Optimized,0,15,2,0,105
+Przewalski's horse,Optimized,0,15,3,0,455
+Przewalski's horse,Optimized,0,15,4,0,1365
+Przewalski's horse,Optimized,0,15,5,9,3003
+Przewalski's horse,Optimized,0,15,6,237,5005
+Przewalski's horse,Optimized,0,15,7,1347,6435
+Przewalski's horse,Optimized,0,15,8,3083,6435
+Przewalski's horse,Optimized,0,15,9,3695,5005
+Przewalski's horse,Optimized,0,15,10,2721,3003
+Przewalski's horse,Optimized,0,15,11,1339,1365
+Przewalski's horse,Optimized,0,15,12,455,455
+Przewalski's horse,Optimized,0,15,13,105,105
+Przewalski's horse,Optimized,0,15,14,15,15
+Przewalski's horse,Optimized,0,15,15,1,1
+Przewalski's horse,Fixed logistic,0,15,0,1,1
+Przewalski's horse,Fixed logistic,0,15,1,0,15
+Przewalski's horse,Fixed logistic,0,15,2,5,105
+Przewalski's horse,Fixed logistic,0,15,3,83,455
+Przewalski's horse,Fixed logistic,0,15,4,608,1365
+Przewalski's horse,Fixed logistic,0,15,5,2139,3003
+Przewalski's horse,Fixed logistic,0,15,6,4410,5005
+Przewalski's horse,Fixed logistic,0,15,7,6185,6435
+Przewalski's horse,Fixed logistic,0,15,8,6376,6435
+Przewalski's horse,Fixed logistic,0,15,9,4999,5005
+Przewalski's horse,Fixed logistic,0,15,10,3003,3003
+Przewalski's horse,Fixed logistic,0,15,11,1365,1365
+Przewalski's horse,Fixed logistic,0,15,12,455,455
+Przewalski's horse,Fixed logistic,0,15,13,105,105
+Przewalski's horse,Fixed logistic,0,15,14,15,15
+Przewalski's horse,Fixed logistic,0,15,15,1,1
+Przewalski's horse,GroupKFold,1,15,0,1,1
+Przewalski's horse,GroupKFold,1,15,1,0,15
+Przewalski's horse,GroupKFold,1,15,2,0,105
+Przewalski's horse,GroupKFold,1,15,3,0,455
+Przewalski's horse,GroupKFold,1,15,4,0,1365
+Przewalski's horse,GroupKFold,1,15,5,4,3003
+Przewalski's horse,GroupKFold,1,15,6,62,5005
+Przewalski's horse,GroupKFold,1,15,7,471,6435
+Przewalski's horse,GroupKFold,1,15,8,1557,6435
+Przewalski's horse,GroupKFold,1,15,9,2506,5005
+Przewalski's horse,GroupKFold,1,15,10,2243,3003
+Przewalski's horse,GroupKFold,1,15,11,1241,1365
+Przewalski's horse,GroupKFold,1,15,12,447,455
+Przewalski's horse,GroupKFold,1,15,13,105,105
+Przewalski's horse,GroupKFold,1,15,14,15,15
+Przewalski's horse,GroupKFold,1,15,15,1,1
+Przewalski's horse,StratifiedGroupKFold,1,15,0,1,1
+Przewalski's horse,StratifiedGroupKFold,1,15,1,0,15
+Przewalski's horse,StratifiedGroupKFold,1,15,2,0,105
+Przewalski's horse,StratifiedGroupKFold,1,15,3,0,455
+Przewalski's horse,StratifiedGroupKFold,1,15,4,0,1365
+Przewalski's horse,StratifiedGroupKFold,1,15,5,7,3003
+Przewalski's horse,StratifiedGroupKFold,1,15,6,101,5005
+Przewalski's horse,StratifiedGroupKFold,1,15,7,650,6435
+Przewalski's horse,StratifiedGroupKFold,1,15,8,1827,6435
+Przewalski's horse,StratifiedGroupKFold,1,15,9,2656,5005
+Przewalski's horse,StratifiedGroupKFold,1,15,10,2256,3003
+Przewalski's horse,StratifiedGroupKFold,1,15,11,1219,1365
+Przewalski's horse,StratifiedGroupKFold,1,15,12,438,455
+Przewalski's horse,StratifiedGroupKFold,1,15,13,104,105
+Przewalski's horse,StratifiedGroupKFold,1,15,14,15,15
+Przewalski's horse,StratifiedGroupKFold,1,15,15,1,1
+Przewalski's horse,Shuffled,1,15,0,1,1
+Przewalski's horse,Shuffled,1,15,1,0,15
+Przewalski's horse,Shuffled,1,15,2,0,105
+Przewalski's horse,Shuffled,1,15,3,0,455
+Przewalski's horse,Shuffled,1,15,4,0,1365
+Przewalski's horse,Shuffled,1,15,5,0,3003
+Przewalski's horse,Shuffled,1,15,6,43,5005
+Przewalski's horse,Shuffled,1,15,7,485,6435
+Przewalski's horse,Shuffled,1,15,8,1733,6435
+Przewalski's horse,Shuffled,1,15,9,2720,5005
+Przewalski's horse,Shuffled,1,15,10,2354,3003
+Przewalski's horse,Shuffled,1,15,11,1270,1365
+Przewalski's horse,Shuffled,1,15,12,450,455
+Przewalski's horse,Shuffled,1,15,13,105,105
+Przewalski's horse,Shuffled,1,15,14,15,15
+Przewalski's horse,Shuffled,1,15,15,1,1
+Przewalski's horse,Repeated,1,15,0,1,1
+Przewalski's horse,Repeated,1,15,1,0,15
+Przewalski's horse,Repeated,1,15,2,0,105
+Przewalski's horse,Repeated,1,15,3,0,455
+Przewalski's horse,Repeated,1,15,4,0,1365
+Przewalski's horse,Repeated,1,15,5,0,3003
+Przewalski's horse,Repeated,1,15,6,0,5005
+Przewalski's horse,Repeated,1,15,7,9,6435
+Przewalski's horse,Repeated,1,15,8,181,6435
+Przewalski's horse,Repeated,1,15,9,798,5005
+Przewalski's horse,Repeated,1,15,10,1276,3003
+Przewalski's horse,Repeated,1,15,11,983,1365
+Przewalski's horse,Repeated,1,15,12,416,455
+Przewalski's horse,Repeated,1,15,13,104,105
+Przewalski's horse,Repeated,1,15,14,15,15
+Przewalski's horse,Repeated,1,15,15,1,1
+Przewalski's horse,LeaveOneOut,1,15,0,1,1
+Przewalski's horse,LeaveOneOut,1,15,1,0,15
+Przewalski's horse,LeaveOneOut,1,15,2,0,105
+Przewalski's horse,LeaveOneOut,1,15,3,0,455
+Przewalski's horse,LeaveOneOut,1,15,4,0,1365
+Przewalski's horse,LeaveOneOut,1,15,5,9,3003
+Przewalski's horse,LeaveOneOut,1,15,6,237,5005
+Przewalski's horse,LeaveOneOut,1,15,7,1347,6435
+Przewalski's horse,LeaveOneOut,1,15,8,3083,6435
+Przewalski's horse,LeaveOneOut,1,15,9,3695,5005
+Przewalski's horse,LeaveOneOut,1,15,10,2721,3003
+Przewalski's horse,LeaveOneOut,1,15,11,1339,1365
+Przewalski's horse,LeaveOneOut,1,15,12,455,455
+Przewalski's horse,LeaveOneOut,1,15,13,105,105
+Przewalski's horse,LeaveOneOut,1,15,14,15,15
+Przewalski's horse,LeaveOneOut,1,15,15,1,1
+Przewalski's horse,Balance,1,15,0,1,1
+Przewalski's horse,Balance,1,15,1,0,15
+Przewalski's horse,Balance,1,15,2,0,105
+Przewalski's horse,Balance,1,15,3,0,455
+Przewalski's horse,Balance,1,15,4,0,1365
+Przewalski's horse,Balance,1,15,5,6,3003
+Przewalski's horse,Balance,1,15,6,77,5005
+Przewalski's horse,Balance,1,15,7,554,6435
+Przewalski's horse,Balance,1,15,8,1746,6435
+Przewalski's horse,Balance,1,15,9,2644,5005
+Przewalski's horse,Balance,1,15,10,2292,3003
+Przewalski's horse,Balance,1,15,11,1248,1365
+Przewalski's horse,Balance,1,15,12,447,455
+Przewalski's horse,Balance,1,15,13,105,105
+Przewalski's horse,Balance,1,15,14,15,15
+Przewalski's horse,Balance,1,15,15,1,1
+Przewalski's horse,Types,1,15,0,1,1
+Przewalski's horse,Types,1,15,1,0,15
+Przewalski's horse,Types,1,15,2,0,105
+Przewalski's horse,Types,1,15,3,0,455
+Przewalski's horse,Types,1,15,4,0,1365
+Przewalski's horse,Types,1,15,5,0,3003
+Przewalski's horse,Types,1,15,6,102,5005
+Przewalski's horse,Types,1,15,7,848,6435
+Przewalski's horse,Types,1,15,8,2415,6435
+Przewalski's horse,Types,1,15,9,3289,5005
+Przewalski's horse,Types,1,15,10,2604,3003
+Przewalski's horse,Types,1,15,11,1325,1365
+Przewalski's horse,Types,1,15,12,455,455
+Przewalski's horse,Types,1,15,13,105,105
+Przewalski's horse,Types,1,15,14,15,15
+Przewalski's horse,Types,1,15,15,1,1
+Przewalski's horse,Fixed logistic,1,15,0,1,1
+Przewalski's horse,Fixed logistic,1,15,1,0,15
+Przewalski's horse,Fixed logistic,1,15,2,0,105
+Przewalski's horse,Fixed logistic,1,15,3,0,455
+Przewalski's horse,Fixed logistic,1,15,4,0,1365
+Przewalski's horse,Fixed logistic,1,15,5,9,3003
+Przewalski's horse,Fixed logistic,1,15,6,237,5005
+Przewalski's horse,Fixed logistic,1,15,7,1347,6435
+Przewalski's horse,Fixed logistic,1,15,8,3083,6435
+Przewalski's horse,Fixed logistic,1,15,9,3695,5005
+Przewalski's horse,Fixed logistic,1,15,10,2721,3003
+Przewalski's horse,Fixed logistic,1,15,11,1339,1365
+Przewalski's horse,Fixed logistic,1,15,12,455,455
+Przewalski's horse,Fixed logistic,1,15,13,105,105
+Przewalski's horse,Fixed logistic,1,15,14,15,15
+Przewalski's horse,Fixed logistic,1,15,15,1,1
+Sheep,GroupKFold,0,34,0,1,1
+Sheep,GroupKFold,0,34,1,0,34
+Sheep,GroupKFold,0,34,2,0,561
+Sheep,GroupKFold,0,34,3,5,5984
+Sheep,GroupKFold,0,34,4,620,46376
+Sheep,GroupKFold,0,34,5,14771,278256
+Sheep,GroupKFold,0,34,6,185394,1344904
+Sheep,GroupKFold,0,34,7,1451261,5379616
+Sheep,GroupKFold,0,34,8,7759346,18156204
+Sheep,GroupKFold,0,34,9,30494073,52451256
+Sheep,GroupKFold,0,34,10,93355652,131128140
+Sheep,GroupKFold,0,34,11,232318055,286097760
+Sheep,GroupKFold,0,34,12,484265186,548354040
+Sheep,GroupKFold,0,34,13,863567407,927983760
+Sheep,GroupKFold,0,34,14,1337094466,1391975640
+Sheep,GroupKFold,0,34,15,1816226794,1855967520
+Sheep,GroupKFold,0,34,16,2179492239,2203961430
+Sheep,GroupKFold,0,34,17,2320821888,2333606220
+Sheep,GroupKFold,0,34,18,2198321680,2203961430
+Sheep,GroupKFold,0,34,19,1853884430,1855967520
+Sheep,GroupKFold,0,34,20,1391339614,1391975640
+Sheep,GroupKFold,0,34,21,927826187,927983760
+Sheep,GroupKFold,0,34,22,548323210,548354040
+Sheep,GroupKFold,0,34,23,286093186,286097760
+Sheep,GroupKFold,0,34,24,131127658,131128140
+Sheep,GroupKFold,0,34,25,52451224,52451256
+Sheep,GroupKFold,0,34,26,18156203,18156204
+Sheep,GroupKFold,0,34,27,5379616,5379616
+Sheep,GroupKFold,0,34,28,1344904,1344904
+Sheep,GroupKFold,0,34,29,278256,278256
+Sheep,GroupKFold,0,34,30,46376,46376
+Sheep,GroupKFold,0,34,31,5984,5984
+Sheep,GroupKFold,0,34,32,561,561
+Sheep,GroupKFold,0,34,33,34,34
+Sheep,GroupKFold,0,34,34,1,1
+Sheep,StratifiedGroupKFold,0,34,0,1,1
+Sheep,StratifiedGroupKFold,0,34,1,0,34
+Sheep,StratifiedGroupKFold,0,34,2,0,561
+Sheep,StratifiedGroupKFold,0,34,3,5,5984
+Sheep,StratifiedGroupKFold,0,34,4,658,46376
+Sheep,StratifiedGroupKFold,0,34,5,15340,278256
+Sheep,StratifiedGroupKFold,0,34,6,188171,1344904
+Sheep,StratifiedGroupKFold,0,34,7,1443731,5379616
+Sheep,StratifiedGroupKFold,0,34,8,7619910,18156204
+Sheep,StratifiedGroupKFold,0,34,9,29785510,52451256
+Sheep,StratifiedGroupKFold,0,34,10,91173762,131128140
+Sheep,StratifiedGroupKFold,0,34,11,227486962,286097760
+Sheep,StratifiedGroupKFold,0,34,12,475968235,548354040
+Sheep,StratifiedGroupKFold,0,34,13,852063042,927983760
+Sheep,StratifiedGroupKFold,0,34,14,1323916016,1391975640
+Sheep,StratifiedGroupKFold,0,34,15,1803583045,1855967520
+Sheep,StratifiedGroupKFold,0,34,16,2169251207,2203961430
+Sheep,StratifiedGroupKFold,0,34,17,2313793254,2333606220
+Sheep,StratifiedGroupKFold,0,34,18,2194234108,2203961430
+Sheep,StratifiedGroupKFold,0,34,19,1851877259,1855967520
+Sheep,StratifiedGroupKFold,0,34,20,1390513497,1391975640
+Sheep,StratifiedGroupKFold,0,34,21,927544513,927983760
+Sheep,StratifiedGroupKFold,0,34,22,548245018,548354040
+Sheep,StratifiedGroupKFold,0,34,23,286075958,286097760
+Sheep,StratifiedGroupKFold,0,34,24,131124759,131128140
+Sheep,StratifiedGroupKFold,0,34,25,52450874,52451256
+Sheep,StratifiedGroupKFold,0,34,26,18156176,18156204
+Sheep,StratifiedGroupKFold,0,34,27,5379615,5379616
+Sheep,StratifiedGroupKFold,0,34,28,1344904,1344904
+Sheep,StratifiedGroupKFold,0,34,29,278256,278256
+Sheep,StratifiedGroupKFold,0,34,30,46376,46376
+Sheep,StratifiedGroupKFold,0,34,31,5984,5984
+Sheep,StratifiedGroupKFold,0,34,32,561,561
+Sheep,StratifiedGroupKFold,0,34,33,34,34
+Sheep,StratifiedGroupKFold,0,34,34,1,1
+Sheep,Shuffled,0,34,0,1,1
+Sheep,Shuffled,0,34,1,0,34
+Sheep,Shuffled,0,34,2,0,561
+Sheep,Shuffled,0,34,3,2,5984
+Sheep,Shuffled,0,34,4,568,46376
+Sheep,Shuffled,0,34,5,14329,278256
+Sheep,Shuffled,0,34,6,186226,1344904
+Sheep,Shuffled,0,34,7,1481474,5379616
+Sheep,Shuffled,0,34,8,7943094,18156204
+Sheep,Shuffled,0,34,9,31105756,52451256
+Sheep,Shuffled,0,34,10,94735888,131128140
+Sheep,Shuffled,0,34,11,234636498,286097760
+Sheep,Shuffled,0,34,12,487301940,548354040
+Sheep,Shuffled,0,34,13,866736913,927983760
+Sheep,Shuffled,0,34,14,1339743411,1391975640
+Sheep,Shuffled,0,34,15,1817977268,1855967520
+Sheep,Shuffled,0,34,16,2180366593,2203961430
+Sheep,Shuffled,0,34,17,2321105139,2333606220
+Sheep,Shuffled,0,34,18,2198331278,2203961430
+Sheep,Shuffled,0,34,19,1853826459,1855967520
+Sheep,Shuffled,0,34,20,1391295452,1391975640
+Sheep,Shuffled,0,34,21,927806136,927983760
+Sheep,Shuffled,0,34,22,548316825,548354040
+Sheep,Shuffled,0,34,23,286091734,286097760
+Sheep,Shuffled,0,34,24,131127431,131128140
+Sheep,Shuffled,0,34,25,52451202,52451256
+Sheep,Shuffled,0,34,26,18156202,18156204
+Sheep,Shuffled,0,34,27,5379616,5379616
+Sheep,Shuffled,0,34,28,1344904,1344904
+Sheep,Shuffled,0,34,29,278256,278256
+Sheep,Shuffled,0,34,30,46376,46376
+Sheep,Shuffled,0,34,31,5984,5984
+Sheep,Shuffled,0,34,32,561,561
+Sheep,Shuffled,0,34,33,34,34
+Sheep,Shuffled,0,34,34,1,1
+Sheep,Repeated,0,34,0,1,1
+Sheep,Repeated,0,34,1,0,34
+Sheep,Repeated,0,34,2,0,561
+Sheep,Repeated,0,34,3,0,5984
+Sheep,Repeated,0,34,4,2,46376
+Sheep,Repeated,0,34,5,394,278256
+Sheep,Repeated,0,34,6,12105,1344904
+Sheep,Repeated,0,34,7,190507,5379616
+Sheep,Repeated,0,34,8,1814958,18156204
+Sheep,Repeated,0,34,9,11076648,52451256
+Sheep,Repeated,0,34,10,46573525,131128140
+Sheep,Repeated,0,34,11,144975643,286097760
+Sheep,Repeated,0,34,12,353667544,548354040
+Sheep,Repeated,0,34,13,704022022,927983760
+Sheep,Repeated,0,34,14,1175911432,1391975640
+Sheep,Repeated,0,34,15,1680513462,1855967520
+Sheep,Repeated,0,34,16,2083748663,2203961430
+Sheep,Repeated,0,34,17,2264025603,2333606220
+Sheep,Repeated,0,34,18,2169942891,2203961430
+Sheep,Repeated,0,34,19,1841948961,1855967520
+Sheep,Repeated,0,34,20,1387131080,1391975640
+Sheep,Repeated,0,34,21,926592668,927983760
+Sheep,Repeated,0,34,22,548027146,548354040
+Sheep,Repeated,0,34,23,286036384,286097760
+Sheep,Repeated,0,34,24,131119275,131128140
+Sheep,Repeated,0,34,25,52450331,52451256
+Sheep,Repeated,0,34,26,18156142,18156204
+Sheep,Repeated,0,34,27,5379614,5379616
+Sheep,Repeated,0,34,28,1344904,1344904
+Sheep,Repeated,0,34,29,278256,278256
+Sheep,Repeated,0,34,30,46376,46376
+Sheep,Repeated,0,34,31,5984,5984
+Sheep,Repeated,0,34,32,561,561
+Sheep,Repeated,0,34,33,34,34
+Sheep,Repeated,0,34,34,1,1
+Sheep,LeaveOneOut,0,34,0,1,1
+Sheep,LeaveOneOut,0,34,1,0,34
+Sheep,LeaveOneOut,0,34,2,0,561
+Sheep,LeaveOneOut,0,34,3,71,5984
+Sheep,LeaveOneOut,0,34,4,3350,46376
+Sheep,LeaveOneOut,0,34,5,64995,278256
+Sheep,LeaveOneOut,0,34,6,607901,1344904
+Sheep,LeaveOneOut,0,34,7,3489044,5379616
+Sheep,LeaveOneOut,0,34,8,14386178,18156204
+Sheep,LeaveOneOut,0,34,9,46472954,52451256
+Sheep,LeaveOneOut,0,34,10,123509254,131128140
+Sheep,LeaveOneOut,0,34,11,278246953,286097760
+Sheep,LeaveOneOut,0,34,12,541789474,548354040
+Sheep,LeaveOneOut,0,34,13,923524503,927983760
+Sheep,LeaveOneOut,0,34,14,1389519433,1391975640
+Sheep,LeaveOneOut,0,34,15,1854876953,1855967520
+Sheep,LeaveOneOut,0,34,16,2203575592,2203961430
+Sheep,LeaveOneOut,0,34,17,2333499611,2333606220
+Sheep,LeaveOneOut,0,34,18,2203939194,2203961430
+Sheep,LeaveOneOut,0,34,19,1855964220,1855967520
+Sheep,LeaveOneOut,0,34,20,1391975329,1391975640
+Sheep,LeaveOneOut,0,34,21,927983746,927983760
+Sheep,LeaveOneOut,0,34,22,548354040,548354040
+Sheep,LeaveOneOut,0,34,23,286097760,286097760
+Sheep,LeaveOneOut,0,34,24,131128140,131128140
+Sheep,LeaveOneOut,0,34,25,52451256,52451256
+Sheep,LeaveOneOut,0,34,26,18156204,18156204
+Sheep,LeaveOneOut,0,34,27,5379616,5379616
+Sheep,LeaveOneOut,0,34,28,1344904,1344904
+Sheep,LeaveOneOut,0,34,29,278256,278256
+Sheep,LeaveOneOut,0,34,30,46376,46376
+Sheep,LeaveOneOut,0,34,31,5984,5984
+Sheep,LeaveOneOut,0,34,32,561,561
+Sheep,LeaveOneOut,0,34,33,34,34
+Sheep,LeaveOneOut,0,34,34,1,1
+Sheep,Balance,0,34,0,1,1
+Sheep,Balance,0,34,1,0,34
+Sheep,Balance,0,34,2,0,561
+Sheep,Balance,0,34,3,5,5984
+Sheep,Balance,0,34,4,629,46376
+Sheep,Balance,0,34,5,15115,278256
+Sheep,Balance,0,34,6,195195,1344904
+Sheep,Balance,0,34,7,1542001,5379616
+Sheep,Balance,0,34,8,8203918,18156204
+Sheep,Balance,0,34,9,31926514,52451256
+Sheep,Balance,0,34,10,96748414,131128140
+Sheep,Balance,0,34,11,238592104,286097760
+Sheep,Balance,0,34,12,493635866,548354040
+Sheep,Balance,0,34,13,875096545,927983760
+Sheep,Balance,0,34,14,1348916594,1391975640
+Sheep,Balance,0,34,15,1826396058,1855967520
+Sheep,Balance,0,34,16,2186849418,2203961430
+Sheep,Balance,0,34,17,2325295095,2333606220
+Sheep,Balance,0,34,18,2200597917,2203961430
+Sheep,Balance,0,34,19,1854846324,1855967520
+Sheep,Balance,0,34,20,1391673091,1391975640
+Sheep,Balance,0,34,21,927919349,927983760
+Sheep,Balance,0,34,22,548343637,548354040
+Sheep,Balance,0,34,23,286096564,286097760
+Sheep,Balance,0,34,24,131128053,131128140
+Sheep,Balance,0,34,25,52451253,52451256
+Sheep,Balance,0,34,26,18156204,18156204
+Sheep,Balance,0,34,27,5379616,5379616
+Sheep,Balance,0,34,28,1344904,1344904
+Sheep,Balance,0,34,29,278256,278256
+Sheep,Balance,0,34,30,46376,46376
+Sheep,Balance,0,34,31,5984,5984
+Sheep,Balance,0,34,32,561,561
+Sheep,Balance,0,34,33,34,34
+Sheep,Balance,0,34,34,1,1
+Sheep,Types,0,34,0,1,1
+Sheep,Types,0,34,1,0,34
+Sheep,Types,0,34,2,0,561
+Sheep,Types,0,34,3,3,5984
+Sheep,Types,0,34,4,539,46376
+Sheep,Types,0,34,5,14030,278256
+Sheep,Types,0,34,6,191043,1344904
+Sheep,Types,0,34,7,1546762,5379616
+Sheep,Types,0,34,8,8299721,18156204
+Sheep,Types,0,34,9,32338866,52451256
+Sheep,Types,0,34,10,97845852,131128140
+Sheep,Types,0,34,11,240733265,286097760
+Sheep,Types,0,34,12,496902501,548354040
+Sheep,Types,0,34,13,879110739,927983760
+Sheep,Types,0,34,14,1352948572,1391975640
+Sheep,Types,0,34,15,1829730130,1855967520
+Sheep,Types,0,34,16,2189124919,2203961430
+Sheep,Types,0,34,17,2326575448,2333606220
+Sheep,Types,0,34,18,2201188945,2203961430
+Sheep,Types,0,34,19,1855068058,1855967520
+Sheep,Types,0,34,20,1391739668,1391975640
+Sheep,Types,0,34,21,927934968,927983760
+Sheep,Types,0,34,22,548346394,548354040
+Sheep,Types,0,34,23,286096908,286097760
+Sheep,Types,0,34,24,131128080,131128140
+Sheep,Types,0,34,25,52451254,52451256
+Sheep,Types,0,34,26,18156204,18156204
+Sheep,Types,0,34,27,5379616,5379616
+Sheep,Types,0,34,28,1344904,1344904
+Sheep,Types,0,34,29,278256,278256
+Sheep,Types,0,34,30,46376,46376
+Sheep,Types,0,34,31,5984,5984
+Sheep,Types,0,34,32,561,561
+Sheep,Types,0,34,33,34,34
+Sheep,Types,0,34,34,1,1
+Sheep,Optimized,0,34,0,1,1
+Sheep,Optimized,0,34,1,0,34
+Sheep,Optimized,0,34,2,0,561
+Sheep,Optimized,0,34,3,1,5984
+Sheep,Optimized,0,34,4,557,46376
+Sheep,Optimized,0,34,5,14620,278256
+Sheep,Optimized,0,34,6,195170,1344904
+Sheep,Optimized,0,34,7,1568146,5379616
+Sheep,Optimized,0,34,8,8382904,18156204
+Sheep,Optimized,0,34,9,32561490,52451256
+Sheep,Optimized,0,34,10,98271776,131128140
+Sheep,Optimized,0,34,11,241344182,286097760
+Sheep,Optimized,0,34,12,497579075,548354040
+Sheep,Optimized,0,34,13,879697945,927983760
+Sheep,Optimized,0,34,14,1353349885,1391975640
+Sheep,Optimized,0,34,15,1829945412,1855967520
+Sheep,Optimized,0,34,16,2189214581,2203961430
+Sheep,Optimized,0,34,17,2326603857,2333606220
+Sheep,Optimized,0,34,18,2201195563,2203961430
+Sheep,Optimized,0,34,19,1855069127,1855967520
+Sheep,Optimized,0,34,20,1391739775,1391975640
+Sheep,Optimized,0,34,21,927934973,927983760
+Sheep,Optimized,0,34,22,548346394,548354040
+Sheep,Optimized,0,34,23,286096908,286097760
+Sheep,Optimized,0,34,24,131128080,131128140
+Sheep,Optimized,0,34,25,52451254,52451256
+Sheep,Optimized,0,34,26,18156204,18156204
+Sheep,Optimized,0,34,27,5379616,5379616
+Sheep,Optimized,0,34,28,1344904,1344904
+Sheep,Optimized,0,34,29,278256,278256
+Sheep,Optimized,0,34,30,46376,46376
+Sheep,Optimized,0,34,31,5984,5984
+Sheep,Optimized,0,34,32,561,561
+Sheep,Optimized,0,34,33,34,34
+Sheep,Optimized,0,34,34,1,1
+Sheep,Fixed logistic,0,34,0,1,1
+Sheep,Fixed logistic,0,34,1,0,34
+Sheep,Fixed logistic,0,34,2,79,561
+Sheep,Fixed logistic,0,34,3,2166,5984
+Sheep,Fixed logistic,0,34,4,28255,46376
+Sheep,Fixed logistic,0,34,5,218911,278256
+Sheep,Fixed logistic,0,34,6,1198502,1344904
+Sheep,Fixed logistic,0,34,7,5096950,5379616
+Sheep,Fixed logistic,0,34,8,17721248,18156204
+Sheep,Fixed logistic,0,34,9,51911847,52451256
+Sheep,Fixed logistic,0,34,10,130584802,131128140
+Sheep,Fixed logistic,0,34,11,285651031,286097760
+Sheep,Fixed logistic,0,34,12,548053681,548354040
+Sheep,Fixed logistic,0,34,13,927818923,927983760
+Sheep,Fixed logistic,0,34,14,1391902282,1391975640
+Sheep,Fixed logistic,0,34,15,1855941383,1855967520
+Sheep,Fixed logistic,0,34,16,2203954135,2203961430
+Sheep,Fixed logistic,0,34,17,2333604681,2333606220
+Sheep,Fixed logistic,0,34,18,2203961199,2203961430
+Sheep,Fixed logistic,0,34,19,1855967498,1855967520
+Sheep,Fixed logistic,0,34,20,1391975639,1391975640
+Sheep,Fixed logistic,0,34,21,927983760,927983760
+Sheep,Fixed logistic,0,34,22,548354040,548354040
+Sheep,Fixed logistic,0,34,23,286097760,286097760
+Sheep,Fixed logistic,0,34,24,131128140,131128140
+Sheep,Fixed logistic,0,34,25,52451256,52451256
+Sheep,Fixed logistic,0,34,26,18156204,18156204
+Sheep,Fixed logistic,0,34,27,5379616,5379616
+Sheep,Fixed logistic,0,34,28,1344904,1344904
+Sheep,Fixed logistic,0,34,29,278256,278256
+Sheep,Fixed logistic,0,34,30,46376,46376
+Sheep,Fixed logistic,0,34,31,5984,5984
+Sheep,Fixed logistic,0,34,32,561,561
+Sheep,Fixed logistic,0,34,33,34,34
+Sheep,Fixed logistic,0,34,34,1,1
+Sheep,GroupKFold,1,34,0,1,1
+Sheep,GroupKFold,1,34,1,0,34
+Sheep,GroupKFold,1,34,2,0,561
+Sheep,GroupKFold,1,34,3,0,5984
+Sheep,GroupKFold,1,34,4,139,46376
+Sheep,GroupKFold,1,34,5,5040,278256
+Sheep,GroupKFold,1,34,6,83192,1344904
+Sheep,GroupKFold,1,34,7,819628,5379616
+Sheep,GroupKFold,1,34,8,5249165,18156204
+Sheep,GroupKFold,1,34,9,23516011,52451256
+Sheep,GroupKFold,1,34,10,78826697,131128140
+Sheep,GroupKFold,1,34,11,208611228,286097760
+Sheep,GroupKFold,1,34,12,453147813,548354040
+Sheep,GroupKFold,1,34,13,830236149,927983760
+Sheep,GroupKFold,1,34,14,1307729311,1391975640
+Sheep,GroupKFold,1,34,15,1794861561,1855967520
+Sheep,GroupKFold,1,34,16,2166638591,2203961430
+Sheep,GroupKFold,1,34,17,2314437044,2333606220
+Sheep,GroupKFold,1,34,18,2195715379,2203961430
+Sheep,GroupKFold,1,34,19,1853018010,1855967520
+Sheep,GroupKFold,1,34,20,1391108540,1391975640
+Sheep,GroupKFold,1,34,21,927777904,927983760
+Sheep,GroupKFold,1,34,22,548315597,548354040
+Sheep,GroupKFold,1,34,23,286092335,286097760
+Sheep,GroupKFold,1,34,24,131127598,131128140
+Sheep,GroupKFold,1,34,25,52451222,52451256
+Sheep,GroupKFold,1,34,26,18156203,18156204
+Sheep,GroupKFold,1,34,27,5379616,5379616
+Sheep,GroupKFold,1,34,28,1344904,1344904
+Sheep,GroupKFold,1,34,29,278256,278256
+Sheep,GroupKFold,1,34,30,46376,46376
+Sheep,GroupKFold,1,34,31,5984,5984
+Sheep,GroupKFold,1,34,32,561,561
+Sheep,GroupKFold,1,34,33,34,34
+Sheep,GroupKFold,1,34,34,1,1
+Sheep,StratifiedGroupKFold,1,34,0,1,1
+Sheep,StratifiedGroupKFold,1,34,1,0,34
+Sheep,StratifiedGroupKFold,1,34,2,0,561
+Sheep,StratifiedGroupKFold,1,34,3,0,5984
+Sheep,StratifiedGroupKFold,1,34,4,187,46376
+Sheep,StratifiedGroupKFold,1,34,5,6109,278256
+Sheep,StratifiedGroupKFold,1,34,6,93761,1344904
+Sheep,StratifiedGroupKFold,1,34,7,875926,5379616
+Sheep,StratifiedGroupKFold,1,34,8,5418696,18156204
+Sheep,StratifiedGroupKFold,1,34,9,23783405,52451256
+Sheep,StratifiedGroupKFold,1,34,10,78858771,131128140
+Sheep,StratifiedGroupKFold,1,34,11,207616517,286097760
+Sheep,StratifiedGroupKFold,1,34,12,450095263,548354040
+Sheep,StratifiedGroupKFold,1,34,13,824484351,927983760
+Sheep,StratifiedGroupKFold,1,34,14,1299663934,1391975640
+Sheep,StratifiedGroupKFold,1,34,15,1785921807,1855967520
+Sheep,StratifiedGroupKFold,1,34,16,2158590167,2203961430
+Sheep,StratifiedGroupKFold,1,34,17,2308468189,2333606220
+Sheep,StratifiedGroupKFold,1,34,18,2192043912,2203961430
+Sheep,StratifiedGroupKFold,1,34,19,1851142070,1855967520
+Sheep,StratifiedGroupKFold,1,34,20,1390315000,1391975640
+Sheep,StratifiedGroupKFold,1,34,21,927502380,927983760
+Sheep,StratifiedGroupKFold,1,34,22,548238237,548354040
+Sheep,StratifiedGroupKFold,1,34,23,286075179,286097760
+Sheep,StratifiedGroupKFold,1,34,24,131124702,131128140
+Sheep,StratifiedGroupKFold,1,34,25,52450872,52451256
+Sheep,StratifiedGroupKFold,1,34,26,18156176,18156204
+Sheep,StratifiedGroupKFold,1,34,27,5379615,5379616
+Sheep,StratifiedGroupKFold,1,34,28,1344904,1344904
+Sheep,StratifiedGroupKFold,1,34,29,278256,278256
+Sheep,StratifiedGroupKFold,1,34,30,46376,46376
+Sheep,StratifiedGroupKFold,1,34,31,5984,5984
+Sheep,StratifiedGroupKFold,1,34,32,561,561
+Sheep,StratifiedGroupKFold,1,34,33,34,34
+Sheep,StratifiedGroupKFold,1,34,34,1,1
+Sheep,Shuffled,1,34,0,1,1
+Sheep,Shuffled,1,34,1,0,34
+Sheep,Shuffled,1,34,2,0,561
+Sheep,Shuffled,1,34,3,0,5984
+Sheep,Shuffled,1,34,4,130,46376
+Sheep,Shuffled,1,34,5,4913,278256
+Sheep,Shuffled,1,34,6,84024,1344904
+Sheep,Shuffled,1,34,7,843061,5379616
+Sheep,Shuffled,1,34,8,5411802,18156204
+Sheep,Shuffled,1,34,9,24116960,52451256
+Sheep,Shuffled,1,34,10,80283879,131128140
+Sheep,Shuffled,1,34,11,211184441,286097760
+Sheep,Shuffled,1,34,12,456637198,548354040
+Sheep,Shuffled,1,34,13,833961395,927983760
+Sheep,Shuffled,1,34,14,1310884046,1391975640
+Sheep,Shuffled,1,34,15,1796962552,1855967520
+Sheep,Shuffled,1,34,16,2167699597,2203961430
+Sheep,Shuffled,1,34,17,2314796506,2333606220
+Sheep,Shuffled,1,34,18,2195748533,2203961430
+Sheep,Shuffled,1,34,19,1852965402,1855967520
+Sheep,Shuffled,1,34,20,1391065231,1391975640
+Sheep,Shuffled,1,34,21,927757938,927983760
+Sheep,Shuffled,1,34,22,548309216,548354040
+Sheep,Shuffled,1,34,23,286090883,286097760
+Sheep,Shuffled,1,34,24,131127371,131128140
+Sheep,Shuffled,1,34,25,52451200,52451256
+Sheep,Shuffled,1,34,26,18156202,18156204
+Sheep,Shuffled,1,34,27,5379616,5379616
+Sheep,Shuffled,1,34,28,1344904,1344904
+Sheep,Shuffled,1,34,29,278256,278256
+Sheep,Shuffled,1,34,30,46376,46376
+Sheep,Shuffled,1,34,31,5984,5984
+Sheep,Shuffled,1,34,32,561,561
+Sheep,Shuffled,1,34,33,34,34
+Sheep,Shuffled,1,34,34,1,1
+Sheep,Repeated,1,34,0,1,1
+Sheep,Repeated,1,34,1,0,34
+Sheep,Repeated,1,34,2,0,561
+Sheep,Repeated,1,34,3,0,5984
+Sheep,Repeated,1,34,4,1,46376
+Sheep,Repeated,1,34,5,236,278256
+Sheep,Repeated,1,34,6,8637,1344904
+Sheep,Repeated,1,34,7,149288,5379616
+Sheep,Repeated,1,34,8,1529697,18156204
+Sheep,Repeated,1,34,9,9862335,52451256
+Sheep,Repeated,1,34,10,43113927,131128140
+Sheep,Repeated,1,34,11,137807184,286097760
+Sheep,Repeated,1,34,12,342222266,548354040
+Sheep,Repeated,1,34,13,689487609,927983760
+Sheep,Repeated,1,34,14,1161012380,1391975640
+Sheep,Repeated,1,34,15,1668112026,1855967520
+Sheep,Repeated,1,34,16,2075355982,2203961430
+Sheep,Repeated,1,34,17,2259415663,2333606220
+Sheep,Repeated,1,34,18,2167897195,2203961430
+Sheep,Repeated,1,34,19,1841221638,1855967520
+Sheep,Repeated,1,34,20,1386926693,1391975640
+Sheep,Repeated,1,34,21,926548247,927983760
+Sheep,Repeated,1,34,22,548019937,548354040
+Sheep,Repeated,1,34,23,286035561,286097760
+Sheep,Repeated,1,34,24,131119216,131128140
+Sheep,Repeated,1,34,25,52450329,52451256
+Sheep,Repeated,1,34,26,18156142,18156204
+Sheep,Repeated,1,34,27,5379614,5379616
+Sheep,Repeated,1,34,28,1344904,1344904
+Sheep,Repeated,1,34,29,278256,278256
+Sheep,Repeated,1,34,30,46376,46376
+Sheep,Repeated,1,34,31,5984,5984
+Sheep,Repeated,1,34,32,561,561
+Sheep,Repeated,1,34,33,34,34
+Sheep,Repeated,1,34,34,1,1
+Sheep,LeaveOneOut,1,34,0,1,1
+Sheep,LeaveOneOut,1,34,1,0,34
+Sheep,LeaveOneOut,1,34,2,0,561
+Sheep,LeaveOneOut,1,34,3,1,5984
+Sheep,LeaveOneOut,1,34,4,557,46376
+Sheep,LeaveOneOut,1,34,5,14620,278256
+Sheep,LeaveOneOut,1,34,6,195170,1344904
+Sheep,LeaveOneOut,1,34,7,1568146,5379616
+Sheep,LeaveOneOut,1,34,8,8382904,18156204
+Sheep,LeaveOneOut,1,34,9,32561490,52451256
+Sheep,LeaveOneOut,1,34,10,98271776,131128140
+Sheep,LeaveOneOut,1,34,11,241344182,286097760
+Sheep,LeaveOneOut,1,34,12,497579075,548354040
+Sheep,LeaveOneOut,1,34,13,879697945,927983760
+Sheep,LeaveOneOut,1,34,14,1353349885,1391975640
+Sheep,LeaveOneOut,1,34,15,1829945412,1855967520
+Sheep,LeaveOneOut,1,34,16,2189214581,2203961430
+Sheep,LeaveOneOut,1,34,17,2326603857,2333606220
+Sheep,LeaveOneOut,1,34,18,2201195563,2203961430
+Sheep,LeaveOneOut,1,34,19,1855069127,1855967520
+Sheep,LeaveOneOut,1,34,20,1391739775,1391975640
+Sheep,LeaveOneOut,1,34,21,927934973,927983760
+Sheep,LeaveOneOut,1,34,22,548346394,548354040
+Sheep,LeaveOneOut,1,34,23,286096908,286097760
+Sheep,LeaveOneOut,1,34,24,131128080,131128140
+Sheep,LeaveOneOut,1,34,25,52451254,52451256
+Sheep,LeaveOneOut,1,34,26,18156204,18156204
+Sheep,LeaveOneOut,1,34,27,5379616,5379616
+Sheep,LeaveOneOut,1,34,28,1344904,1344904
+Sheep,LeaveOneOut,1,34,29,278256,278256
+Sheep,LeaveOneOut,1,34,30,46376,46376
+Sheep,LeaveOneOut,1,34,31,5984,5984
+Sheep,LeaveOneOut,1,34,32,561,561
+Sheep,LeaveOneOut,1,34,33,34,34
+Sheep,LeaveOneOut,1,34,34,1,1
+Sheep,Balance,1,34,0,1,1
+Sheep,Balance,1,34,1,0,34
+Sheep,Balance,1,34,2,0,561
+Sheep,Balance,1,34,3,0,5984
+Sheep,Balance,1,34,4,122,46376
+Sheep,Balance,1,34,5,4834,278256
+Sheep,Balance,1,34,6,83933,1344904
+Sheep,Balance,1,34,7,848530,5379616
+Sheep,Balance,1,34,8,5466818,18156204
+Sheep,Balance,1,34,9,24399058,52451256
+Sheep,Balance,1,34,10,81231947,131128140
+Sheep,Balance,1,34,11,213490476,286097760
+Sheep,Balance,1,34,12,460933192,548354040
+Sheep,Balance,1,34,13,840301056,927983760
+Sheep,Balance,1,34,14,1318447671,1391975640
+Sheep,Balance,1,34,15,1804350941,1855967520
+Sheep,Balance,1,34,16,2173654291,2203961430
+Sheep,Balance,1,34,17,2318771341,2333606220
+Sheep,Balance,1,34,18,2197946461,2203961430
+Sheep,Balance,1,34,19,1853968442,1855967520
+Sheep,Balance,1,34,20,1391439829,1391975640
+Sheep,Balance,1,34,21,927870771,927983760
+Sheep,Balance,1,34,22,548335999,548354040
+Sheep,Balance,1,34,23,286095712,286097760
+Sheep,Balance,1,34,24,131127993,131128140
+Sheep,Balance,1,34,25,52451251,52451256
+Sheep,Balance,1,34,26,18156204,18156204
+Sheep,Balance,1,34,27,5379616,5379616
+Sheep,Balance,1,34,28,1344904,1344904
+Sheep,Balance,1,34,29,278256,278256
+Sheep,Balance,1,34,30,46376,46376
+Sheep,Balance,1,34,31,5984,5984
+Sheep,Balance,1,34,32,561,561
+Sheep,Balance,1,34,33,34,34
+Sheep,Balance,1,34,34,1,1
+Sheep,Types,1,34,0,1,1
+Sheep,Types,1,34,1,0,34
+Sheep,Types,1,34,2,0,561
+Sheep,Types,1,34,3,0,5984
+Sheep,Types,1,34,4,178,46376
+Sheep,Types,1,34,5,6252,278256
+Sheep,Types,1,34,6,101883,1344904
+Sheep,Types,1,34,7,983380,5379616
+Sheep,Types,1,34,8,6096710,18156204
+Sheep,Types,1,34,9,26363300,52451256
+Sheep,Types,1,34,10,85650203,131128140
+Sheep,Types,1,34,11,221082872,286097760
+Sheep,Types,1,34,12,471259173,548354040
+Sheep,Types,1,34,13,851647413,927983760
+Sheep,Types,1,34,14,1328642734,1391975640
+Sheep,Types,1,34,15,1811893929,1855967520
+Sheep,Types,1,34,16,2178265037,2203961430
+Sheep,Types,1,34,17,2321100244,2333606220
+Sheep,Types,1,34,18,2198915288,2203961430
+Sheep,Types,1,34,19,1854297819,1855967520
+Sheep,Types,1,34,20,1391530089,1391975640
+Sheep,Types,1,34,21,927890262,927983760
+Sheep,Types,1,34,22,548339197,548354040
+Sheep,Types,1,34,23,286096087,286097760
+Sheep,Types,1,34,24,131128021,131128140
+Sheep,Types,1,34,25,52451252,52451256
+Sheep,Types,1,34,26,18156204,18156204
+Sheep,Types,1,34,27,5379616,5379616
+Sheep,Types,1,34,28,1344904,1344904
+Sheep,Types,1,34,29,278256,278256
+Sheep,Types,1,34,30,46376,46376
+Sheep,Types,1,34,31,5984,5984
+Sheep,Types,1,34,32,561,561
+Sheep,Types,1,34,33,34,34
+Sheep,Types,1,34,34,1,1
+Sheep,Fixed logistic,1,34,0,1,1
+Sheep,Fixed logistic,1,34,1,0,34
+Sheep,Fixed logistic,1,34,2,0,561
+Sheep,Fixed logistic,1,34,3,1,5984
+Sheep,Fixed logistic,1,34,4,557,46376
+Sheep,Fixed logistic,1,34,5,14620,278256
+Sheep,Fixed logistic,1,34,6,195170,1344904
+Sheep,Fixed logistic,1,34,7,1568146,5379616
+Sheep,Fixed logistic,1,34,8,8382904,18156204
+Sheep,Fixed logistic,1,34,9,32561490,52451256
+Sheep,Fixed logistic,1,34,10,98271776,131128140
+Sheep,Fixed logistic,1,34,11,241344182,286097760
+Sheep,Fixed logistic,1,34,12,497579075,548354040
+Sheep,Fixed logistic,1,34,13,879697945,927983760
+Sheep,Fixed logistic,1,34,14,1353349885,1391975640
+Sheep,Fixed logistic,1,34,15,1829945412,1855967520
+Sheep,Fixed logistic,1,34,16,2189214581,2203961430
+Sheep,Fixed logistic,1,34,17,2326603857,2333606220
+Sheep,Fixed logistic,1,34,18,2201195563,2203961430
+Sheep,Fixed logistic,1,34,19,1855069127,1855967520
+Sheep,Fixed logistic,1,34,20,1391739775,1391975640
+Sheep,Fixed logistic,1,34,21,927934973,927983760
+Sheep,Fixed logistic,1,34,22,548346394,548354040
+Sheep,Fixed logistic,1,34,23,286096908,286097760
+Sheep,Fixed logistic,1,34,24,131128080,131128140
+Sheep,Fixed logistic,1,34,25,52451254,52451256
+Sheep,Fixed logistic,1,34,26,18156204,18156204
+Sheep,Fixed logistic,1,34,27,5379616,5379616
+Sheep,Fixed logistic,1,34,28,1344904,1344904
+Sheep,Fixed logistic,1,34,29,278256,278256
+Sheep,Fixed logistic,1,34,30,46376,46376
+Sheep,Fixed logistic,1,34,31,5984,5984
+Sheep,Fixed logistic,1,34,32,561,561
+Sheep,Fixed logistic,1,34,33,34,34
+Sheep,Fixed logistic,1,34,34,1,1
+Wild boar,GroupKFold,0,19,0,1,1
+Wild boar,GroupKFold,0,19,1,0,19
+Wild boar,GroupKFold,0,19,2,0,171
+Wild boar,GroupKFold,0,19,3,1,969
+Wild boar,GroupKFold,0,19,4,104,3876
+Wild boar,GroupKFold,0,19,5,1133,11628
+Wild boar,GroupKFold,0,19,6,5851,27132
+Wild boar,GroupKFold,0,19,7,18499,50388
+Wild boar,GroupKFold,0,19,8,39944,75582
+Wild boar,GroupKFold,0,19,9,62533,92378
+Wild boar,GroupKFold,0,19,10,73637,92378
+Wild boar,GroupKFold,0,19,11,66784,75582
+Wild boar,GroupKFold,0,19,12,47320,50388
+Wild boar,GroupKFold,0,19,13,26347,27132
+Wild boar,GroupKFold,0,19,14,11485,11628
+Wild boar,GroupKFold,0,19,15,3859,3876
+Wild boar,GroupKFold,0,19,16,968,969
+Wild boar,GroupKFold,0,19,17,171,171
+Wild boar,GroupKFold,0,19,18,19,19
+Wild boar,GroupKFold,0,19,19,1,1
+Wild boar,StratifiedGroupKFold,0,19,0,1,1
+Wild boar,StratifiedGroupKFold,0,19,1,0,19
+Wild boar,StratifiedGroupKFold,0,19,2,0,171
+Wild boar,StratifiedGroupKFold,0,19,3,2,969
+Wild boar,StratifiedGroupKFold,0,19,4,138,3876
+Wild boar,StratifiedGroupKFold,0,19,5,1405,11628
+Wild boar,StratifiedGroupKFold,0,19,6,6959,27132
+Wild boar,StratifiedGroupKFold,0,19,7,21293,50388
+Wild boar,StratifiedGroupKFold,0,19,8,44686,75582
+Wild boar,StratifiedGroupKFold,0,19,9,68190,92378
+Wild boar,StratifiedGroupKFold,0,19,10,78496,92378
+Wild boar,StratifiedGroupKFold,0,19,11,69826,75582
+Wild boar,StratifiedGroupKFold,0,19,12,48711,50388
+Wild boar,StratifiedGroupKFold,0,19,13,26806,27132
+Wild boar,StratifiedGroupKFold,0,19,14,11590,11628
+Wild boar,StratifiedGroupKFold,0,19,15,3874,3876
+Wild boar,StratifiedGroupKFold,0,19,16,969,969
+Wild boar,StratifiedGroupKFold,0,19,17,171,171
+Wild boar,StratifiedGroupKFold,0,19,18,19,19
+Wild boar,StratifiedGroupKFold,0,19,19,1,1
+Wild boar,Shuffled,0,19,0,1,1
+Wild boar,Shuffled,0,19,1,0,19
+Wild boar,Shuffled,0,19,2,0,171
+Wild boar,Shuffled,0,19,3,2,969
+Wild boar,Shuffled,0,19,4,115,3876
+Wild boar,Shuffled,0,19,5,1178,11628
+Wild boar,Shuffled,0,19,6,5953,27132
+Wild boar,Shuffled,0,19,7,18629,50388
+Wild boar,Shuffled,0,19,8,39994,75582
+Wild boar,Shuffled,0,19,9,62402,92378
+Wild boar,Shuffled,0,19,10,73358,92378
+Wild boar,Shuffled,0,19,11,66506,75582
+Wild boar,Shuffled,0,19,12,47154,50388
+Wild boar,Shuffled,0,19,13,26287,27132
+Wild boar,Shuffled,0,19,14,11473,11628
+Wild boar,Shuffled,0,19,15,3858,3876
+Wild boar,Shuffled,0,19,16,968,969
+Wild boar,Shuffled,0,19,17,171,171
+Wild boar,Shuffled,0,19,18,19,19
+Wild boar,Shuffled,0,19,19,1,1
+Wild boar,Repeated,0,19,0,1,1
+Wild boar,Repeated,0,19,1,0,19
+Wild boar,Repeated,0,19,2,0,171
+Wild boar,Repeated,0,19,3,0,969
+Wild boar,Repeated,0,19,4,3,3876
+Wild boar,Repeated,0,19,5,98,11628
+Wild boar,Repeated,0,19,6,972,27132
+Wild boar,Repeated,0,19,7,4880,50388
+Wild boar,Repeated,0,19,8,14994,75582
+Wild boar,Repeated,0,19,9,30988,92378
+Wild boar,Repeated,0,19,10,45454,92378
+Wild boar,Repeated,0,19,11,48882,75582
+Wild boar,Repeated,0,19,12,39306,50388
+Wild boar,Repeated,0,19,13,23883,27132
+Wild boar,Repeated,0,19,14,10991,11628
+Wild boar,Repeated,0,19,15,3801,3876
+Wild boar,Repeated,0,19,16,965,969
+Wild boar,Repeated,0,19,17,171,171
+Wild boar,Repeated,0,19,18,19,19
+Wild boar,Repeated,0,19,19,1,1
+Wild boar,LeaveOneOut,0,19,0,1,1
+Wild boar,LeaveOneOut,0,19,1,0,19
+Wild boar,LeaveOneOut,0,19,2,0,171
+Wild boar,LeaveOneOut,0,19,3,18,969
+Wild boar,LeaveOneOut,0,19,4,429,3876
+Wild boar,LeaveOneOut,0,19,5,3208,11628
+Wild boar,LeaveOneOut,0,19,6,12866,27132
+Wild boar,LeaveOneOut,0,19,7,33286,50388
+Wild boar,LeaveOneOut,0,19,8,60947,75582
+Wild boar,LeaveOneOut,0,19,9,83471,92378
+Wild boar,LeaveOneOut,0,19,10,88599,92378
+Wild boar,LeaveOneOut,0,19,11,74515,75582
+Wild boar,LeaveOneOut,0,19,12,50207,50388
+Wild boar,LeaveOneOut,0,19,13,27118,27132
+Wild boar,LeaveOneOut,0,19,14,11628,11628
+Wild boar,LeaveOneOut,0,19,15,3876,3876
+Wild boar,LeaveOneOut,0,19,16,969,969
+Wild boar,LeaveOneOut,0,19,17,171,171
+Wild boar,LeaveOneOut,0,19,18,19,19
+Wild boar,LeaveOneOut,0,19,19,1,1
+Wild boar,Balance,0,19,0,1,1
+Wild boar,Balance,0,19,1,0,19
+Wild boar,Balance,0,19,2,0,171
+Wild boar,Balance,0,19,3,2,969
+Wild boar,Balance,0,19,4,109,3876
+Wild boar,Balance,0,19,5,1151,11628
+Wild boar,Balance,0,19,6,5950,27132
+Wild boar,Balance,0,19,7,18913,50388
+Wild boar,Balance,0,19,8,41006,75582
+Wild boar,Balance,0,19,9,64292,92378
+Wild boar,Balance,0,19,10,75619,92378
+Wild boar,Balance,0,19,11,68349,75582
+Wild boar,Balance,0,19,12,48194,50388
+Wild boar,Balance,0,19,13,26688,27132
+Wild boar,Balance,0,19,14,11574,11628
+Wild boar,Balance,0,19,15,3873,3876
+Wild boar,Balance,0,19,16,969,969
+Wild boar,Balance,0,19,17,171,171
+Wild boar,Balance,0,19,18,19,19
+Wild boar,Balance,0,19,19,1,1
+Wild boar,Types,0,19,0,1,1
+Wild boar,Types,0,19,1,0,19
+Wild boar,Types,0,19,2,0,171
+Wild boar,Types,0,19,3,2,969
+Wild boar,Types,0,19,4,115,3876
+Wild boar,Types,0,19,5,1221,11628
+Wild boar,Types,0,19,6,6300,27132
+Wild boar,Types,0,19,7,19916,50388
+Wild boar,Types,0,19,8,42848,75582
+Wild boar,Types,0,19,9,66574,92378
+Wild boar,Types,0,19,10,77565,92378
+Wild boar,Types,0,19,11,69489,75582
+Wild boar,Types,0,19,12,48642,50388
+Wild boar,Types,0,19,13,26800,27132
+Wild boar,Types,0,19,14,11590,11628
+Wild boar,Types,0,19,15,3874,3876
+Wild boar,Types,0,19,16,969,969
+Wild boar,Types,0,19,17,171,171
+Wild boar,Types,0,19,18,19,19
+Wild boar,Types,0,19,19,1,1
+Wild boar,Optimized,0,19,0,1,1
+Wild boar,Optimized,0,19,1,0,19
+Wild boar,Optimized,0,19,2,0,171
+Wild boar,Optimized,0,19,3,1,969
+Wild boar,Optimized,0,19,4,105,3876
+Wild boar,Optimized,0,19,5,1190,11628
+Wild boar,Optimized,0,19,6,6266,27132
+Wild boar,Optimized,0,19,7,19935,50388
+Wild boar,Optimized,0,19,8,42941,75582
+Wild boar,Optimized,0,19,9,66685,92378
+Wild boar,Optimized,0,19,10,77633,92378
+Wild boar,Optimized,0,19,11,69511,75582
+Wild boar,Optimized,0,19,12,48645,50388
+Wild boar,Optimized,0,19,13,26800,27132
+Wild boar,Optimized,0,19,14,11590,11628
+Wild boar,Optimized,0,19,15,3874,3876
+Wild boar,Optimized,0,19,16,969,969
+Wild boar,Optimized,0,19,17,171,171
+Wild boar,Optimized,0,19,18,19,19
+Wild boar,Optimized,0,19,19,1,1
+Wild boar,Fixed logistic,0,19,0,1,1
+Wild boar,Fixed logistic,0,19,1,0,19
+Wild boar,Fixed logistic,0,19,2,32,171
+Wild boar,Fixed logistic,0,19,3,415,969
+Wild boar,Fixed logistic,0,19,4,2492,3876
+Wild boar,Fixed logistic,0,19,5,9302,11628
+Wild boar,Fixed logistic,0,19,6,24402,27132
+Wild boar,Fixed logistic,0,19,7,48112,50388
+Wild boar,Fixed logistic,0,19,8,74233,75582
+Wild boar,Fixed logistic,0,19,9,91819,92378
+Wild boar,Fixed logistic,0,19,10,92223,92378
+Wild boar,Fixed logistic,0,19,11,75556,75582
+Wild boar,Fixed logistic,0,19,12,50386,50388
+Wild boar,Fixed logistic,0,19,13,27132,27132
+Wild boar,Fixed logistic,0,19,14,11628,11628
+Wild boar,Fixed logistic,0,19,15,3876,3876
+Wild boar,Fixed logistic,0,19,16,969,969
+Wild boar,Fixed logistic,0,19,17,171,171
+Wild boar,Fixed logistic,0,19,18,19,19
+Wild boar,Fixed logistic,0,19,19,1,1
+Wild boar,GroupKFold,1,19,0,1,1
+Wild boar,GroupKFold,1,19,1,0,19
+Wild boar,GroupKFold,1,19,2,0,171
+Wild boar,GroupKFold,1,19,3,0,969
+Wild boar,GroupKFold,1,19,4,34,3876
+Wild boar,GroupKFold,1,19,5,538,11628
+Wild boar,GroupKFold,1,19,6,3479,27132
+Wild boar,GroupKFold,1,19,7,12863,50388
+Wild boar,GroupKFold,1,19,8,31164,75582
+Wild boar,GroupKFold,1,19,9,53167,92378
+Wild boar,GroupKFold,1,19,10,66685,92378
+Wild boar,GroupKFold,1,19,11,63207,75582
+Wild boar,GroupKFold,1,19,12,46074,50388
+Wild boar,GroupKFold,1,19,13,26068,27132
+Wild boar,GroupKFold,1,19,14,11449,11628
+Wild boar,GroupKFold,1,19,15,3857,3876
+Wild boar,GroupKFold,1,19,16,968,969
+Wild boar,GroupKFold,1,19,17,171,171
+Wild boar,GroupKFold,1,19,18,19,19
+Wild boar,GroupKFold,1,19,19,1,1
+Wild boar,StratifiedGroupKFold,1,19,0,1,1
+Wild boar,StratifiedGroupKFold,1,19,1,0,19
+Wild boar,StratifiedGroupKFold,1,19,2,0,171
+Wild boar,StratifiedGroupKFold,1,19,3,0,969
+Wild boar,StratifiedGroupKFold,1,19,4,42,3876
+Wild boar,StratifiedGroupKFold,1,19,5,642,11628
+Wild boar,StratifiedGroupKFold,1,19,6,4040,27132
+Wild boar,StratifiedGroupKFold,1,19,7,14579,50388
+Wild boar,StratifiedGroupKFold,1,19,8,34532,75582
+Wild boar,StratifiedGroupKFold,1,19,9,57676,92378
+Wild boar,StratifiedGroupKFold,1,19,10,70934,92378
+Wild boar,StratifiedGroupKFold,1,19,11,66064,75582
+Wild boar,StratifiedGroupKFold,1,19,12,47445,50388
+Wild boar,StratifiedGroupKFold,1,19,13,26531,27132
+Wild boar,StratifiedGroupKFold,1,19,14,11555,11628
+Wild boar,StratifiedGroupKFold,1,19,15,3872,3876
+Wild boar,StratifiedGroupKFold,1,19,16,969,969
+Wild boar,StratifiedGroupKFold,1,19,17,171,171
+Wild boar,StratifiedGroupKFold,1,19,18,19,19
+Wild boar,StratifiedGroupKFold,1,19,19,1,1
+Wild boar,Shuffled,1,19,0,1,1
+Wild boar,Shuffled,1,19,1,0,19
+Wild boar,Shuffled,1,19,2,0,171
+Wild boar,Shuffled,1,19,3,0,969
+Wild boar,Shuffled,1,19,4,40,3876
+Wild boar,Shuffled,1,19,5,589,11628
+Wild boar,Shuffled,1,19,6,3678,27132
+Wild boar,Shuffled,1,19,7,13305,50388
+Wild boar,Shuffled,1,19,8,31759,75582
+Wild boar,Shuffled,1,19,9,53638,92378
+Wild boar,Shuffled,1,19,10,66846,92378
+Wild boar,Shuffled,1,19,11,63142,75582
+Wild boar,Shuffled,1,19,12,45974,50388
+Wild boar,Shuffled,1,19,13,26020,27132
+Wild boar,Shuffled,1,19,14,11438,11628
+Wild boar,Shuffled,1,19,15,3856,3876
+Wild boar,Shuffled,1,19,16,968,969
+Wild boar,Shuffled,1,19,17,171,171
+Wild boar,Shuffled,1,19,18,19,19
+Wild boar,Shuffled,1,19,19,1,1
+Wild boar,Repeated,1,19,0,1,1
+Wild boar,Repeated,1,19,1,0,19
+Wild boar,Repeated,1,19,2,0,171
+Wild boar,Repeated,1,19,3,0,969
+Wild boar,Repeated,1,19,4,1,3876
+Wild boar,Repeated,1,19,5,74,11628
+Wild boar,Repeated,1,19,6,841,27132
+Wild boar,Repeated,1,19,7,4456,50388
+Wild boar,Repeated,1,19,8,14096,75582
+Wild boar,Repeated,1,19,9,29686,92378
+Wild boar,Repeated,1,19,10,44138,92378
+Wild boar,Repeated,1,19,11,47956,75582
+Wild boar,Repeated,1,19,12,38862,50388
+Wild boar,Repeated,1,19,13,23745,27132
+Wild boar,Repeated,1,19,14,10966,11628
+Wild boar,Repeated,1,19,15,3799,3876
+Wild boar,Repeated,1,19,16,965,969
+Wild boar,Repeated,1,19,17,171,171
+Wild boar,Repeated,1,19,18,19,19
+Wild boar,Repeated,1,19,19,1,1
+Wild boar,LeaveOneOut,1,19,0,1,1
+Wild boar,LeaveOneOut,1,19,1,0,19
+Wild boar,LeaveOneOut,1,19,2,0,171
+Wild boar,LeaveOneOut,1,19,3,1,969
+Wild boar,LeaveOneOut,1,19,4,105,3876
+Wild boar,LeaveOneOut,1,19,5,1190,11628
+Wild boar,LeaveOneOut,1,19,6,6266,27132
+Wild boar,LeaveOneOut,1,19,7,19935,50388
+Wild boar,LeaveOneOut,1,19,8,42941,75582
+Wild boar,LeaveOneOut,1,19,9,66685,92378
+Wild boar,LeaveOneOut,1,19,10,77633,92378
+Wild boar,LeaveOneOut,1,19,11,69511,75582
+Wild boar,LeaveOneOut,1,19,12,48645,50388
+Wild boar,LeaveOneOut,1,19,13,26800,27132
+Wild boar,LeaveOneOut,1,19,14,11590,11628
+Wild boar,LeaveOneOut,1,19,15,3874,3876
+Wild boar,LeaveOneOut,1,19,16,969,969
+Wild boar,LeaveOneOut,1,19,17,171,171
+Wild boar,LeaveOneOut,1,19,18,19,19
+Wild boar,LeaveOneOut,1,19,19,1,1
+Wild boar,Balance,1,19,0,1,1
+Wild boar,Balance,1,19,1,0,19
+Wild boar,Balance,1,19,2,0,171
+Wild boar,Balance,1,19,3,1,969
+Wild boar,Balance,1,19,4,44,3876
+Wild boar,Balance,1,19,5,619,11628
+Wild boar,Balance,1,19,6,3875,27132
+Wild boar,Balance,1,19,7,14040,50388
+Wild boar,Balance,1,19,8,33457,75582
+Wild boar,Balance,1,19,9,56256,92378
+Wild boar,Balance,1,19,10,69653,92378
+Wild boar,Balance,1,19,11,65271,75582
+Wild boar,Balance,1,19,12,47114,50388
+Wild boar,Balance,1,19,13,26442,27132
+Wild boar,Balance,1,19,14,11541,11628
+Wild boar,Balance,1,19,15,3871,3876
+Wild boar,Balance,1,19,16,969,969
+Wild boar,Balance,1,19,17,171,171
+Wild boar,Balance,1,19,18,19,19
+Wild boar,Balance,1,19,19,1,1
+Wild boar,Types,1,19,0,1,1
+Wild boar,Types,1,19,1,0,19
+Wild boar,Types,1,19,2,0,171
+Wild boar,Types,1,19,3,0,969
+Wild boar,Types,1,19,4,38,3876
+Wild boar,Types,1,19,5,604,11628
+Wild boar,Types,1,19,6,3885,27132
+Wild boar,Types,1,19,7,14222,50388
+Wild boar,Types,1,19,8,34021,75582
+Wild boar,Types,1,19,9,57207,92378
+Wild boar,Types,1,19,10,70661,92378
+Wild boar,Types,1,19,11,65969,75582
+Wild boar,Types,1,19,12,47428,50388
+Wild boar,Types,1,19,13,26530,27132
+Wild boar,Types,1,19,14,11555,11628
+Wild boar,Types,1,19,15,3872,3876
+Wild boar,Types,1,19,16,969,969
+Wild boar,Types,1,19,17,171,171
+Wild boar,Types,1,19,18,19,19
+Wild boar,Types,1,19,19,1,1
+Wild boar,Fixed logistic,1,19,0,1,1
+Wild boar,Fixed logistic,1,19,1,0,19
+Wild boar,Fixed logistic,1,19,2,0,171
+Wild boar,Fixed logistic,1,19,3,1,969
+Wild boar,Fixed logistic,1,19,4,105,3876
+Wild boar,Fixed logistic,1,19,5,1190,11628
+Wild boar,Fixed logistic,1,19,6,6266,27132
+Wild boar,Fixed logistic,1,19,7,19935,50388
+Wild boar,Fixed logistic,1,19,8,42941,75582
+Wild boar,Fixed logistic,1,19,9,66685,92378
+Wild boar,Fixed logistic,1,19,10,77633,92378
+Wild boar,Fixed logistic,1,19,11,69511,75582
+Wild boar,Fixed logistic,1,19,12,48645,50388
+Wild boar,Fixed logistic,1,19,13,26800,27132
+Wild boar,Fixed logistic,1,19,14,11590,11628
+Wild boar,Fixed logistic,1,19,15,3874,3876
+Wild boar,Fixed logistic,1,19,16,969,969
+Wild boar,Fixed logistic,1,19,17,171,171
+Wild boar,Fixed logistic,1,19,18,19,19
+Wild boar,Fixed logistic,1,19,19,1,1
