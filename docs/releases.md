@@ -2,6 +2,12 @@
 
 [Software citation](../CITATION.cff) · [Reuse terms](../LICENSE) · [Research checks](../.github/workflows/research-checks.yml) · [Release history](https://github.com/SLRICHRIS/goat-vocalization-audit/releases)
 
+## Verified snapshot
+
+[Version 1.0.0](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/tag/v1.0.0) is pinned to [e3f85bb](https://github.com/SLRICHRIS/goat-vocalization-audit/tree/e3f85bb0a311c02c3490f8b9ada954aefc4709a7). The [verification run](https://github.com/SLRICHRIS/goat-vocalization-audit/actions/runs/51255630384) passed 13 groups in a read-only container. The [verification report](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/verification.json) records the environment and scope. The [checksums](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/SHA256SUMS) cover the two downloadable archives, revision, version, verification report and release notes.
+
+[Explore the live study](https://slrichris.github.io/goat-vocalization-audit/) or [download the offline site](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/goat-vocalization-audit-v1.0.0-site.zip). The [deployment](https://github.com/SLRICHRIS/goat-vocalization-audit/actions/runs/51255953604) uses the generated static files on the [gh-pages branch](https://github.com/SLRICHRIS/goat-vocalization-audit/tree/gh-pages). The evidence links in the site point to the exact research revision.
+
 ## Cite the evidence
 
 Give the software version and full commit, chapter identifier, cohort and evidence file. The version in [VERSION](../VERSION) matches the software citation and [change history](../CHANGELOG.md). The maintainer account is [SLRICHRIS](https://github.com/SLRICHRIS). The original dataset authors have separate entries in the citation file. Confirm author order, name spelling and researcher identifiers with the contributors before adding personal identifiers.
@@ -32,4 +38,15 @@ python scripts/build_site.py --revision "$(git rev-parse HEAD)"
 python -m http.server 8000 --bind 127.0.0.1 --directory build/site
 ```
 
-Open [the local site](http://127.0.0.1:8000/). The build reads existing evidence tables, checks chart totals and link targets and copies an explicit set of public assets. It requires no analytics, third-party scripts or JavaScript. The [site workflow](../.github/workflows/pages.yml) also validates pull requests. To publish, choose **GitHub Actions** in [Settings → Pages](https://github.com/SLRICHRIS/goat-vocalization-audit/settings/pages), then run **Research site** on main. Only a successful deployment establishes a live site.
+Open [the local site](http://127.0.0.1:8000/). The build reads existing evidence tables, checks chart totals and link targets and copies an explicit set of public assets. It requires no analytics, third-party scripts or JavaScript. The [site workflow](../.github/workflows/pages.yml) also validates pull requests. The published version uses the `gh-pages` branch as its source. To update that branch for a later release, check out the verified research tag in a clean clone and run the following. Use a fresh build directory and review the worktree for any old assets before publishing.
+
+```sh
+git fetch origin gh-pages
+git worktree add --detach ../goat-site origin/gh-pages
+python scripts/build_site.py --revision "$(git rev-parse HEAD)" --output build/site
+cp -R build/site/. ../goat-site/
+git -C ../goat-site add -A
+git -C ../goat-site diff --cached --stat
+```
+
+Review the staged changes in the dedicated worktree before committing and pushing `HEAD:gh-pages` without force. Check the resulting deployment. To switch to automatic deployment from main, choose **GitHub Actions** in [Settings → Pages](https://github.com/SLRICHRIS/goat-vocalization-audit/settings/pages), then run **Research site** on main. Only a successful deployment establishes a live site.

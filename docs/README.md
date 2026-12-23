@@ -1,6 +1,6 @@
 # Research documentation
 
-[Project overview](../README.md) · [Research index](phase-index.md) · [All reports and figures](atlas.md)
+[Interactive study](https://slrichris.github.io/goat-vocalization-audit/) · [Project overview](../README.md) · [Research index](phase-index.md) · [All reports and figures](atlas.md)
 
 ## Choose a starting point
 

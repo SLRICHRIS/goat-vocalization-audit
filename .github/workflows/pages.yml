@@ -31,11 +31,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type) && [ "$mode" = workflow ]; then
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type || true)
+          if [ "$mode" = workflow ]; then
             echo 'enabled=true' >> "$GITHUB_OUTPUT"
+          elif [ "$mode" = legacy ]; then
+            echo 'enabled=false' >> "$GITHUB_OUTPUT"
+            echo '::notice::Branch publishing is active. The site tracks the reviewed gh-pages snapshot.'
           else
             echo 'enabled=false' >> "$GITHUB_OUTPUT"
-            echo '::notice::Pages deployment skipped. Select GitHub Actions under Settings > Pages and rerun Research site.'
+            echo '::warning::Cannot determine the Pages source. Check Settings > Pages.'
           fi
       - name: Stage the reviewed site
         if: steps.settings.outputs.enabled == 'true'

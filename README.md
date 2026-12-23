@@ -1,5 +1,7 @@
 # Goat vocalization audit
 
+[![Research checks](https://github.com/SLRICHRIS/goat-vocalization-audit/actions/workflows/research-checks.yml/badge.svg?branch=main)](https://github.com/SLRICHRIS/goat-vocalization-audit/actions/workflows/research-checks.yml) · [**Explore the interactive study**](https://slrichris.github.io/goat-vocalization-audit/) · [Version 1.0.0](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/tag/v1.0.0) · [Verification report](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/verification.json)
+
 **Can a goat’s voice identify social isolation across recording conditions?**
 
 [Research index](docs/phase-index.md) · [Methods and mathematics](docs/methodology.md) · [Reports and figures](docs/atlas.md) · [Reproduce the results](docs/reproduction.md) · [Data sources](docs/data.md) · [Citation](CITATION.cff)
@@ -37,7 +39,7 @@ The **A** prefix identifies a separate series. Use the [phase-by-phase index](do
 
 ## Reproduce the study
 
-[Research checks](https://github.com/SLRICHRIS/goat-vocalization-audit/actions/workflows/research-checks.yml) · [Releases and offline site](https://github.com/SLRICHRIS/goat-vocalization-audit/releases) · [Build the research site](docs/releases.md#build-or-publish-the-research-site)
+[Download the source archive](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/goat-vocalization-audit-v1.0.0.zip) · [Read the site offline](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/goat-vocalization-audit-v1.0.0-site.zip) · [SHA-256 checksums](https://github.com/SLRICHRIS/goat-vocalization-audit/releases/download/v1.0.0/SHA256SUMS) · [Build the research site](docs/releases.md#build-or-publish-the-research-site)
 
 From a clean checkout, run all 13 verification groups with Docker Compose.
 
