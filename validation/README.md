@@ -13,7 +13,7 @@
 | 36 | [Blinded review kit](screening/README.md), 4,493 unique file hashes and 4,508 original paths | No verified call-free intervals. No background-only fit. |
 | 37 | [Candidate archives and study links](docs/evidence.md) and [intake fields](screening/independent.csv) | No qualifying independent goat archive verified. |
 | 39a | [102,234 subset and layout combinations](docs/finite.md) with exact eligibility checks | Coverage of known finite averages under a specified design. |
-| 39b | [177 deletion and full panels](docs/jackknife.md) on the first layout | Computed and checked. Rounded extracts retained. Complete exports need regeneration. |
+| 39b | [177 deletion and full panels](docs/jackknife.md) on the first layout | All seven [full exports](tables/README.md) are available. The 362 retained numerical values agree at published precision. |
 | 41 | [3,998 distinct allocation patterns](docs/external.md) and [216 outer evaluations](docs/prediction.md) | External assessment of validation design only. |
 
 The original phases [38 and 40](../generalization/README.md) remain unchanged. New results use measured recordings, existing out-of-fold predictions, observed group counts and actual external data. No synthetic records, simulated features, imputed callers or inferred background labels were added. Enumeration, omission and permutation change which recorded groups are used. They do not create new subjects.
@@ -44,4 +44,4 @@ The counts use 32 voice-name prefixes, 59 seizure-study participants and 23 miss
 
 Use [reproduction instructions and limitations](docs/reproduce.md), [all figures](figures/README.md), [result files](tables/README.md), [code](src/), [checks](tests/) and [input revisions](inputs.csv). The [source review](docs/evidence.md) links directly to the original archive records and potential follow-up studies.
 
-**Recovery note.** The Python workspace disconnected after the deletion experiment and its four estimator replays. We recovered the displayed source and rounded console outputs. The seven complete Phase 39b exports could not be recovered during this session. Their regeneration from the restored script and verification are outstanding. The finite calculations and external models were executed separately in V8. Their full published tables passed numerical and in-memory replay checks. The standalone Node filesystem commands were not executed in the disconnected workspace.
+**Verification.** After the [initial release](https://github.com/SLRICHRIS/goat-vocalization-audit/tree/9c4475119646ce700dfbc74d3b72a7f513b2a9a5/validation), the full Phase 39b run was repeated from the public script. All seven tables were regenerated. Four estimator replays and the [comparison to the published excerpts](tests/check_deletions.py) passed. The Node.js checks also passed against the released tables and the three pinned external CSVs.

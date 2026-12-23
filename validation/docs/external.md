@@ -82,4 +82,4 @@ node validation/src/external.mjs --check
 node validation/src/external.mjs --external ../external41 --download --check
 ```
 
-The [source](../src/external.mjs) records all three pinned URLs and expected SHA-256 values. The statistical core was executed in V8 using those CSV inputs. The Node filesystem and network wrapper was not exercised in that run.
+The [source](../src/external.mjs) records all three pinned URLs and expected SHA-256 values. The Node.js 24.24.0 command-line checks reproduced the five tables using both the published count matrices and the three local, hash-verified source CSVs. The optional network fetch was not needed.

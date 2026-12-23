@@ -10,12 +10,24 @@ Numerical precision is retained for reproduction. Reporting many decimals does n
 - [Inclusion](39a_inclusion.csv) shows eligibility-conditioned inclusion probabilities for each animal. The `ht_issued` field in the summary counts cases where all animals have positive probability and the Horvitz–Thompson correction exists.
 - [Reconciliation](39a_audit.csv) uses with-replacement weights only to check the counting method against Phases 35 and 38.
 
-## Phase 39b · Recovered numerical excerpts
+## Phase 39b · Complete deletion experiment
+
+| Data | Contents |
+|---|---|
+| [Work](39b_work.csv) | 177 subsets, omitted IDs and fit counts |
+| [Fits](39b_fits.csv.gz) | 3,186 rule attempts including assignment mode and status |
+| [Held-out animals](39b_held.csv.gz) | 36,887 animal-level score contributions |
+| [Estimates](39b_estimates.csv.gz) | Full, frozen and refitted scores with error decomposition |
+| [Bias](39b_bias.csv) | Signed error and root mean squared error by omission size |
+| [Intervals](39b_intervals.csv) | Endpoints, child counts and target containment |
+| [Coverage](39b_coverage.csv) | Issuance, coverage and width summaries |
+
+### Earlier rounded excerpts
 
 - [Paired gaps](39b_gap_excerpt.csv) include every primary deletion size, task and fold mode. [Individual rules](39b_rules_excerpt.csv) supply a second arithmetic check.
 - [UK single omissions](39b_uk_excerpt.csv) give the animal left out, the difference with predictions held fixed, and both refitted differences.
 - [Coverage](39b_coverage_excerpt.csv) gives containment counts and mean widths for the paired comparison.
-- These are rounded console extracts. See [recovery status and the seven rerun output definitions](../docs/jackknife.md).
+- The [comparison script](../tests/check_deletions.py) checks the earlier excerpts against the new full tables. See [interpretation and methods](../docs/jackknife.md).
 
 ## Phase 41 · Exact assignment comparison
 

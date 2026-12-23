@@ -28,18 +28,20 @@ node validation/tests/solver.mjs ../external41
 
 Use the [original source citations](external.md) alongside the mirrored inputs. The prediction script uses only aggregate exports and a maximum absolute difference below 10⁻⁸ when checking numeric fields. The verification script independently solves each Newton step with pivoting and a tighter stopping rule. See [the prediction audit](prediction.md).
 
-## Deletion experiment and recovery limits
+## Deletion experiment
 
-The Python run used the [Phase 38 environment](../../generalization/requirements.txt). Use Python 3.12 in a clean environment. Regenerate before using the standalone check.
+The [Phase 38 environment](../../generalization/requirements.txt) uses Python 3.12. The full tables are checked in. Verify them without rewriting the results.
 
 ```sh
 python -m pip install -r generalization/requirements.txt
-python validation/src/jackknife.py --jobs 4
 python validation/src/jackknife.py --check
+python validation/tests/check_deletions.py
 ```
 
-The first full calculation, summary checks and four public-estimator comparisons succeeded before a workspace interruption. The complete seven outputs became inaccessible. [The restored script](../src/jackknife.py) comes from the displayed source, and full equivalence of this copy remains to be verified. Do not infer that the excerpt checks reran the model fits. Keep regenerated tables separate from the rounded excerpts and compare the [reported gaps](../tables/39b_gap_excerpt.csv) and coverage counts before using fine-scale results.
+For a full rerun in a clean working copy, run `python validation/src/jackknife.py --jobs 4` before the two checks. This writes seven files. See the [output definitions](jackknife.md) and [result tables](../tables/README.md). The replacement exports were computed from the public script at the input revision, then compared to all earlier reported excerpt values. Each rounded decimal must agree to half of the last printed unit. Integer counts must match exactly.
 
-## What ran in this release
+## Verification record
 
-The JavaScript analyses and checks ran in V8. The gzip inputs passed CRC verification. The structural counts were independently checked by inclusion–exclusion. We replayed the calculations against the released tables and the numerical test suite with in-memory file reads. We also ran the second linear solver. The Node command-line environment and network-download wrapper were not run on the disconnected machine. The complete set of external files was retrieved via the GitHub connector and its hashes verified before analysis. These calculations neither require nor redistribute the original WAVs. The background review step still requires access to audio with matching file hashes.
+Node.js 24.24.0 ran the screening, enumeration, structural comparison, figure, prediction and numerical test commands. All published tables matched. The three external CSVs were obtained from the pinned GitHub revisions and their SHA-256 values checked locally, so the optional network fetch in the script was not exercised. The primary and alternate linear solvers each completed 1,589 fits.
+
+Python 3.12.16 ran all 177 Phase 39b panels, the standalone verification, four reference-estimator replays and the comparison to 38 previously reported rows. The earlier rounded results and new tables agree. None of these checks requires audio. Reviewing background intervals still requires source recordings with matching hashes.

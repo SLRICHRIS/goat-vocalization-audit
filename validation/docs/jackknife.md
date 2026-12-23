@@ -71,21 +71,22 @@ For an ordinary mean of fixed animal losses, $V_J=s^2/m$ where $s^2$ is the pare
 
 These are exhaustive frequencies for the chosen finite panels, outer assignment, learner menu and seeds. The 10 or 15 parent panels overlap, and each two-deletion fit serves two parents. Coverage therefore changes in steps of 10 or 6.67 percentage points. We make no binomial or population confidence claim. A smaller training panel changes the fitted procedure. Error against the full-panel statistic cannot estimate the generalization bias of that procedure on new herds. This audit does not validate the optimizer's local feasibility criterion as a measure of predictive accuracy.
 
-**Release scope.** The computation and four public-estimator replays completed before an interruption of the analysis workspace. The linked extracts transcribe the retained console output, rounded to five or six decimal places. The seven original full exports were unavailable at release. We recovered the script from its displayed source. The restored copy still requires an independent rerun. The first command below is required before checking the complete outputs.
+**Verification and recovery.** The [first release](https://github.com/SLRICHRIS/goat-vocalization-audit/tree/9c4475119646ce700dfbc74d3b72a7f513b2a9a5/validation) preserved rounded results after a workspace interruption. Rerunning the public script produced all seven tables below. Four public-estimator replays passed. The [independent comparison](../tests/check_deletions.py) matched all 362 numerical values in 38 keyed excerpt rows at the original printed precision. The first run’s full file hashes were unavailable, so the comparison is numerical.
 
-From repository root, use the [pinned Phase 38 environment](../../generalization/requirements.txt). The first command regenerates the outputs. The second checks saved outputs and replays four complete panels using public scikit-learn estimators.
+Use the [pinned Phase 38 environment](../../generalization/requirements.txt) from the repository root. To check the published tables and compare them to the earlier excerpts, run the last two commands. The first command is optional and overwrites the seven generated files.
 
     python validation/src/jackknife.py --jobs 4
     python validation/src/jackknife.py --check
+    python validation/tests/check_deletions.py
 
 Checks compare full-panel scores with Phase 35, reconstruct both weighting schemes from 36,887 animal-level rows, verify membership and class counts, check assignment support and paired differences, and verify the fixed-mean variance identity. The four public-estimator replays omit UK 99030 alone and with 99034, and horse 99007 alone and with 99011. Numerical tolerance is $10^{-12}$ absolute.
 
 | Files generated in `validation/tables` | Interpretation |
 |---|---|
-| `39b_work.csv` | Task and draw identify a subset. Draw −1 is the full panel. Mask bits index omitted animals in sorted source ID order. |
-| `39b_fits.csv.gz` | Mode, rule, first failure, outer choices, and both animal- and call-weighted scores. |
-| `39b_held.csv.gz` | Local zero-based animal index, confusion counts and summed loss for each complete rule. |
-| `39b_estimates.csv.gz` | Full target, frozen and refitted estimates, errors and their decomposition by subset. |
-| `39b_bias.csv` | Attempts, feasible fits, mean signed errors, RMSE and maximum absolute error by deletion size. |
-| `39b_intervals.csv` | Parent ID, number of successful children, bounds, issuance and containment. |
-| `39b_coverage.csv` | Conditional coverage, joint issuance and containment, mean and zero widths. Frozen rows repeat across modes to support matched comparisons. |
+| [39b_work.csv](../tables/39b_work.csv) | Task and draw identify a subset. Draw −1 is the full panel. Mask bits index omitted animals in sorted source ID order. |
+| [39b_fits.csv.gz](../tables/39b_fits.csv.gz) | Mode, rule, first failure, outer choices, and both animal- and call-weighted scores. |
+| [39b_held.csv.gz](../tables/39b_held.csv.gz) | Local zero-based animal index, confusion counts and summed loss for each complete rule. |
+| [39b_estimates.csv.gz](../tables/39b_estimates.csv.gz) | Full target, frozen and refitted estimates, errors and their decomposition by subset. |
+| [39b_bias.csv](../tables/39b_bias.csv) | Attempts, feasible fits, mean signed errors, RMSE and maximum absolute error by deletion size. |
+| [39b_intervals.csv](../tables/39b_intervals.csv) | Parent ID, number of successful children, bounds, issuance and containment. |
+| [39b_coverage.csv](../tables/39b_coverage.csv) | Conditional coverage, joint issuance and containment, mean and zero widths. Frozen rows repeat across modes to support matched comparisons. |

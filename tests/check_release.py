@@ -59,11 +59,13 @@ def check_links():
 
 
 def check_figures():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    embeds = re.findall(r"!\[[^\]]+\]\((figures/[^)]+\.png)\)", readme)
+    study = ROOT / "docs/original-study.md"
+    readme = study.read_text(encoding="utf-8")
+    embeds = re.findall(r"!\[[^\]]+\]\((\.\./figures/[^)]+\.png)\)", readme)
     figures = sorted((ROOT / "figures").glob("*.png"))
     verify(
-        len(embeds) == len(figures) == 11 and {ROOT / x for x in embeds} == set(figures),
+        len(embeds) == len(figures) == 11
+        and {(study.parent / x).resolve() for x in embeds} == set(figures),
         "Figure coverage",
     )
     for index, png in enumerate(figures, 1):
@@ -71,7 +73,9 @@ def check_figures():
         verify(png.name.startswith(f"{index:02d}_"), png.name)
         verify(png.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), png.name)
         verify(pdf.read_bytes().startswith(b"%PDF-"), pdf.name)
-        verify(pdf.relative_to(ROOT).as_posix() in readme, f"Missing PDF link: {pdf.name}")
+        verify(
+            f"](../{pdf.relative_to(ROOT).as_posix()})" in readme, f"Missing PDF link: {pdf.name}"
+        )
 
 
 if __name__ == "__main__":

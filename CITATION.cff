@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "Please cite this research software together with the exact commit and the original data sources listed in docs/data.md."
+title: "Goat vocalization audit"
+type: software
+authors:
+  - name: "SLRICHRIS"
+    website: "https://github.com/SLRICHRIS"
+repository-code: "https://github.com/SLRICHRIS/goat-vocalization-audit"
+abstract: >-
+  Reproducible analyses of goat vocalizations from VOCAPRA and the UK
+  OpenFARM subset. The research examines recording overlap, caller identity,
+  social isolation and validation with grouped observations.
+keywords:
+  - bioacoustics
+  - goat vocalizations
+  - animal welfare
+  - grouped cross-validation
+  - reproducibility
+references:
+  - type: data
+    title: "Goat Bleatings"
+    doi: "10.5281/zenodo.7530401"
+    authors:
+      - family-names: Ntalampiras
+        given-names: Stavros
+      - family-names: Ludovico
+        given-names: Luca Andrea
+      - family-names: Presti
+        given-names: Giorgio
+      - family-names: Vena
+        given-names: Mael Vittorio
+      - family-names: Fantini
+        given-names: Davide
+      - family-names: Ogel
+        given-names: Tyfenn
+      - family-names: Celozzi
+        given-names: Stefania
+      - family-names: Battini
+        given-names: Monica
+      - family-names: Mattiello
+        given-names: Silvana
+  - type: data
+    title: "Machine Learning Algorithms Can Predict Emotional Valence Across Ungulate Vocalizations"
+    doi: "10.5281/zenodo.14636641"
+    authors:
+      - family-names: Lefèvre
+        given-names: Romain Adrien
+      - family-names: Sypherd
+        given-names: Ciara Cleo-Rose
+      - family-names: Mandel-Briefer
+        given-names: Élodie Floriane
