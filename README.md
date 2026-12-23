@@ -2,6 +2,14 @@
 
 **A study of recording overlap, caller identity and transfer across two goat archives, with an additional seven-species analysis.**
 
+## Phases 33–35 · When does validation depend on one animal?
+
+[10-page report](partitions/Goat_Vocalization_Phases_33_35.pdf) · [Methods and reproduction](partitions/README.md) · [14 figures](partitions/figures/README.md) · [23 tables](partitions/tables/) · [Assignment algorithm](partitions/src/assignment.py) · [Prior work](partitions/docs/prior_work.md)
+
+**The UK dependency on goat 99030 changed with the layout.** All three earlier layouts required that goat. Under the original assignment rule, 48.19% of layouts make the paired comparison impossible on every resample without it. Whole-goat selection alone can run with all nine other goats together in every layout. In a separate valence task, seven of 512 new Przewalski’s horse layouts required one particular animal.
+
+Across seven species, optimizing three whole-animal validation folds raised average nested feasibility from 97.15% to 98.24% versus GroupKFold. Held-out macro F1 changed by +0.25 points, with a central 95% range from −1.65 to +1.94 points when reweighting animals with predictions fixed. The clearest improvement concerns whether training can proceed. A consistent prediction advantage remains unproven.
+
 ## Phases 31–32 · Full retraining and evaluation without the dominant goat
 
 [10-page report](refits/Goat_Vocalization_Phases_31_32.pdf) · [Findings and reproduction](refits/README.md) · [14 graphs](refits/figures/README.md) · [24 tables](refits/tables/) · [Exact fold calculations](refits/docs/support.md)
