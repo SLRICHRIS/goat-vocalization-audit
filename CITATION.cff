@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this research software together with the exact commit and the original data sources listed in docs/data.md."
 title: "Goat vocalization audit"
 type: software
+version: "1.0.0"
+date-released: "2026-12-23"
 authors:
   - name: "SLRICHRIS"
     website: "https://github.com/SLRICHRIS"

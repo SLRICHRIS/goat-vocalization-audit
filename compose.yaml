@@ -1,0 +1,14 @@
+services:
+  verify:
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: Dockerfile
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=768m
+    environment:
+      HOME: /tmp
+      XDG_CACHE_HOME: /tmp/.cache

@@ -43,9 +43,26 @@ REQUIRED = [
     "CITATION.cff",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
+    "docs/methodology.md",
+    "docs/shared-tools.md",
+    "docs/releases.md",
+    "docs/release-notes.md",
+    "VERSION",
+    "LICENSE",
+    "Dockerfile",
+    "compose.yaml",
+    "environment/verify.lock",
+    "scripts/study.py",
+    "scripts/rebuild.py",
+    "scripts/build_site.py",
+    "scripts/package_release.py",
+    "site/index.html",
+    ".github/workflows/research-checks.yml",
+    ".github/workflows/pages.yml",
 ]
 SKIP = {
     ".git",
+    "build",
     ".venv",
     ".ruff_cache",
     ".pytest_cache",
@@ -189,7 +206,24 @@ def verify_figures():
     return pairs, vector, len(reports)
 
 
+def verify_version():
+    version = (ROOT / "VERSION").read_text().strip()
+    require(re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version), "Bad version")
+    metadata = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    require(f'version: "{version}"' in metadata.splitlines(), "Citation version mismatch")
+    require("## " + version + " " in markdown(ROOT / "CHANGELOG.md"), "Missing changelog")
+    for item in re.findall(r"^\s+orcid:\s*(.+)$", metadata, re.MULTILINE):
+        orcid = item.strip('"').removeprefix("https://orcid.org/").replace("-", "")
+        require(re.fullmatch(r"[0-9]{15}[0-9X]", orcid), "Bad ORCID")
+        state = 0
+        for digit in orcid[:-1]:
+            state = (state + int(digit)) * 2
+        require("0123456789X"[(12 - state % 11) % 11] == orcid[-1], "Bad ORCID checksum")
+    print(f"Verified citation and change history for version {version}.")
+
+
 def main():
+    verify_version()
     manifests, paths = verify_manifests()
     print(f"Verified {paths} distinct files across {manifests} SHA-256 manifests.")
     print(f"Verified {verify_derived_inputs()} pinned local inputs against Git blob IDs.")

@@ -5,6 +5,12 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the version in VERSION after successful verification
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -12,22 +18,77 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - name: Check out the submitted revision
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Check manifests, local links and research figures
+      - name: Check manifests, input provenance, research figures and chapter interfaces
         run: |
-          python3 --version
           python3 scripts/check_repository.py
           python3 tests/check_release.py
-      - name: Recalculate validation results from the published tables
+          python3 -m unittest discover -s research_tools/tests -v
+          python3 scripts/build_site.py --revision "$GITHUB_SHA"
+          docker compose config --quiet
+      - name: Build the locked numerical environment
+        run: docker compose build verify
+      - name: Run every verification group with a read-only checkout
         run: |
-          node --version
-          node validation/screening/build.mjs
-          node validation/src/finite.mjs --check
-          node validation/src/external.mjs --check
-          node validation/src/figures.mjs --check
-          node validation/tests/results.mjs
+          mkdir "$RUNNER_TEMP/proof"
+          docker compose run --rm -T --user "$(id -u):$(id -g)" -e STUDY_REVISION="$GITHUB_SHA" \
+            -v "$RUNNER_TEMP/proof:/proof" verify --jobs 3 --report /proof/verification.json
+      - name: Package only verified observations, code, reports and checksums
+        run: |
+          git diff --exit-code HEAD
+          python3 scripts/package_release.py "$RUNNER_TEMP/proof/verification.json"
+      - name: Preserve the verified revision for reviewers
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: reviewed-release
+          path: build/release/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  release:
+    needs: verify
+    if: >-
+      github.repository == 'SLRICHRIS/goat-vocalization-audit' &&
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'push' && contains(github.event.head_commit.message, '[publish v1.0.0]')) ||
+       (github.event_name == 'workflow_dispatch' && inputs.publish))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency: release-goat-audit
+    steps:
+      - name: Download the checked release without executing its code
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: reviewed-release
+          path: release
+      - name: Publish exactly the verified revision once
+        working-directory: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          test "$(cat REVISION)" = "$GITHUB_SHA"
+          tag="v$(cat VERSION)"
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$tag" = v1.0.0; fi
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::error::A release for $tag already exists. No change made."
+            exit 1
+          fi
+          refs=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$tag" --jq '.[].ref')
+          if grep -Fxq "refs/tags/$tag" <<<"$refs"; then
+            echo "::error::Tag exists. Never move a published tag."
+            exit 1
+          fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Goat vocalization audit $tag" --notes-file NOTES.md \
+            SHA256SUMS VERSION REVISION NOTES.md verification.json *.zip

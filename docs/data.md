@@ -29,4 +29,4 @@ Only social isolation is shared. The Italian controls and UK feeding contexts de
 
 Use [CITATION.cff](../CITATION.cff) for software metadata. Include the phase or audit ID, file path and the full commit from `git rev-parse HEAD`. A [historical example](https://github.com/SLRICHRIS/goat-vocalization-audit/blob/9c4475119646ce700dfbc74d3b72a7f513b2a9a5/validation/tables/39b_gap_excerpt.csv) shows how a commit-specific link preserves a table. Cite the relevant data providers and articles separately.
 
-This repository distributes code, derived measurements and reports. Original recordings and raw external clinical files stay with their providers. Source terms apply to their respective materials. This repository currently specifies no project-wide software license. Contact the maintainer for reuse terms where needed.
+This repository distributes code, derived measurements and reports. Original recordings and raw external clinical files stay with their providers. Source terms apply to their respective materials. See [rights and reuse](../LICENSE) for the scope of software permissions. Cite the source datasets independently of the analysis software.

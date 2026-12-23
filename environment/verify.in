@@ -1,0 +1,3 @@
+# Top-level requirements for recomputing results from the measured tables.
+-r ../generalization/requirements.txt
+xgboost-cpu==3.5.0

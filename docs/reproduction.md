@@ -4,6 +4,24 @@
 
 Start with a clean checkout. You can verify the published files and recompute many statistics without downloading recordings. To repeat feature extraction, see [Rebuild from recordings](#rebuild-from-recordings). To repeat model selection on released measurements, see [Refit from measured tables](#refit-from-measured-tables).
 
+## One-command verification
+
+From a clean checkout with Docker Compose, run the following.
+
+```sh
+docker compose run --build --rm verify
+```
+
+With CPython 3.12 and Node.js 20+ on Linux x86-64, the equivalent local command is `python scripts/study.py`. It installs the [locked verification environment](../environment/README.md) in the user cache. For an offline check after provisioning, use the locked interpreter and supply the three unmodified external CSV files.
+
+```sh
+python scripts/study.py --installed --external ../external41 --report ../verification.json
+```
+
+Use `python scripts/study.py --list` to see the exact calls. The 13 groups include integrity, the original study, all seven Python packages, finite enumeration, deletion checks, the blank screening worklist and external verification. The last group uses three hash-verified public files and reruns the prediction comparison with an independent solver. Some checks refit selected models. The default workflow uses the released measurements and archived predictions for the remaining checks. It does not repeat every training run or extract audio. A successful run cannot supply missing biological evidence.
+
+See the [unified methods](methodology.md) for the statistical targets and [release documentation](releases.md) for checksums and archival instructions. The remaining sections describe individual commands.
+
 ## 1. Check the checkout
 
 Use Python 3.12 with assertions enabled. The study used Python 3.12.16. Run commands from the repository root. Record the commit printed by Git and keep the original line endings for byte comparisons.
@@ -91,5 +109,16 @@ python reproduce.py --italy "/absolute/path/goat_bleatings.zip" --fetch-uk
 ```
 
 This rebuilds Phases 1–5. The [Phases 6–13 guide](../extension/docs/methods.md) gives the additional requirements for the audio benchmark, including CPU PyTorch and checksum-verified YAMNet weights. After installing them and preparing the three Parquet files, run `python extension/run.py --italy "/absolute/path/goat_bleatings.zip" --data data`. To redraw that package's plots and report from saved results, use `python extension/run.py --plots`.
+
+### Orchestrate extraction and training
+
+Use a full, clean Git clone with CPython 3.12 and Node.js 20 or later. Keep the original input files outside the checkout. Install the [CPU build of PyTorch 2.7.1](../followup/README.md#reproduce-the-analysis) and the requirements below in a separate environment. The UK directory must contain `train_raw.parquet`, `test_raw.parquet`, `pig_family_heldout.parquet` and `derived/yamnet.h5`. The external directory holds `epil.csv`, `rings.csv` and `voice.csv` (see the [input hashes](../validation/inputs.csv)).
+
+```sh
+python -m pip install -r extension/requirements.txt -r advanced/requirements.txt
+python scripts/rebuild.py --italy ../goat_bleatings.zip --data ../uk --external ../external41 --destination ../reruns --jobs 4
+```
+
+Use `--plan` to inspect the steps before running. The [orchestrator](../scripts/rebuild.py) checks versions and hashes before starting. It creates nine separate working copies in a new destination and records the original revision and completed stages. Each stage reads its own pinned upstream inputs. This permits numerical comparisons even when regenerated files have different serialization. It does not feed unverified changes into subsequent stages. Allow storage for these copies, inputs and training outputs. The static deletion illustration stays in the release.
 
 When reporting a discrepancy, include the commit, package, exact command, Python or Node version, first failed check and observed value. Distinguish changes in a numerical estimate from differences in PDF metadata, fonts or compressed output bytes.

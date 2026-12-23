@@ -27,3 +27,7 @@ external41/
 htmlcov/
 node_modules/
 *.tmp
+
+# Local builds and caches
+/build/
+/.cache/

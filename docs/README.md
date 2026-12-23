@@ -6,6 +6,9 @@
 
 | I want to… | Start with | Next |
 |---|---|---|
+| Check an equation, denominator or assumption | [Methods and mathematics](methodology.md) | [Measurement dictionary](MEASUREMENTS.md) |
+| Repeat the computational checks | [One-command verification](reproduction.md#one-command-verification) | [Environment lock](../environment/README.md) |
+| Cite a snapshot or build the site | [Versions and citation](releases.md) | [Offline guide](releases.md#build-or-publish-the-research-site) |
 | Understand the biological question | [Original study](original-study.md) | [Follow-up findings](findings.md) |
 | Trace a claim to the underlying evidence | [Phase index](phase-index.md) | [Table and figure directory](atlas.md) |
 | Check the provenance of an observation | [Data and attribution](data.md) | [Measurement dictionary](MEASUREMENTS.md) |
@@ -26,4 +29,5 @@ The first study keeps its original root paths. The later research packages each 
 | [advanced](../advanced/) and [audit](../audit/) | Parallel investigations of training composition and model selection |
 | [refits](../refits/), [partitions](../partitions/) and [generalization](../generalization/) | Full refits, grouped folds, multiclass and species-level comparisons |
 | [validation](../validation/) | Background review, external evidence search, finite coverage and external method checks |
-| [scripts](../scripts/) | Shared repository checks |
+| [scripts](../scripts/) and [research_tools](../research_tools/) | Verification, publication and [shared chapter logic](shared-tools.md) |
+| [environment](../environment/) and [site](../site/) | Software lock and source for the interactive report |

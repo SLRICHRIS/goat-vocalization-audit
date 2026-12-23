@@ -2,7 +2,7 @@
 
 **Can a goat’s voice identify social isolation across recording conditions?**
 
-[Research index](docs/phase-index.md) · [Reports and figures](docs/atlas.md) · [Reproduce the results](docs/reproduction.md) · [Data sources](docs/data.md) · [Citation](CITATION.cff)
+[Research index](docs/phase-index.md) · [Methods and mathematics](docs/methodology.md) · [Reports and figures](docs/atlas.md) · [Reproduce the results](docs/reproduction.md) · [Data sources](docs/data.md) · [Citation](CITATION.cff)
 
 The study compares 4,508 recordings from two archives. The calls carry information about individual goats and the recordings they came from. **A reliable acoustic signature of isolation across farms remains unproven.** Social isolation is the only shared context, and neither archive supplies an independent test of a classifier trained for the other archive’s full set of conditions.
 
@@ -35,7 +35,19 @@ The study reuses measured observations. Animal subsets, folds and repeated fits 
 
 The **A** prefix identifies a separate series. Use the [phase-by-phase index](docs/phase-index.md) to find a specific claim or [read the later findings](docs/findings.md) for the results in context.
 
-## Check a clean copy
+## Reproduce the study
+
+[Research checks](https://github.com/SLRICHRIS/goat-vocalization-audit/actions/workflows/research-checks.yml) · [Releases and offline site](https://github.com/SLRICHRIS/goat-vocalization-audit/releases) · [Build the research site](docs/releases.md#build-or-publish-the-research-site)
+
+From a clean checkout, run all 13 verification groups with Docker Compose.
+
+```sh
+docker compose run --build --rm verify
+```
+
+On Linux x86-64 with Python 3.12 and Node.js 20+, use `python scripts/study.py`. Both routes check published measurements and repeat selected model fits. Three external datasets are downloaded and checked by SHA-256 for the validation experiments. See the [locked environment and offline route](environment/README.md) or the [separate raw-audio workflow](docs/reproduction.md#rebuild-from-recordings).
+
+### Quick integrity check
 
 Python 3.12 can verify the files, local links and figure pairs without audio, downloads or third-party packages after checkout.
 
@@ -51,4 +63,4 @@ For statistical checks, refitting or extraction from audio, follow the [reproduc
 
 The Italian [VOCAPRA archive](https://doi.org/10.5281/zenodo.7530401) provides 4,147 files. The UK goat subset of the [ungulate database](https://doi.org/10.5281/zenodo.14636641), accessed through [OpenFARM](https://huggingface.co/datasets/oliveirabruno01/openfarm-ungulate-valence/tree/9fd70b71c9f2bfa5058b9480f587f365bfd82851), provides 361 files from 19 reported animals. Audio stays with the providers. Cite the [original studies and data](docs/data.md) alongside this repository and the exact commit used.
 
-[How to contribute](CONTRIBUTING.md) · [Change history](CHANGELOG.md) · [Research documentation](docs/README.md)
+[Rights and reuse](LICENSE) · [Versions and archiving](docs/releases.md) · [How to contribute](CONTRIBUTING.md) · [Change history](CHANGELOG.md) · [Research documentation](docs/README.md)

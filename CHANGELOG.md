@@ -2,6 +2,13 @@
 
 Updates below describe changes to evidence or reproduction. The [research index](docs/phase-index.md) lists the scientific analyses in study order.
 
+## 1.0.0 · 23 December 2026
+
+- Introduced a [one-command numerical audit](scripts/study.py), a separate raw-data rebuild and a locked Linux verification environment. Added CI for all chapter checks, the external comparisons and release packaging.
+- Documented the [statistical methods](docs/methodology.md), evidence limits and [versioned release process](docs/releases.md). Added a mobile-friendly guide built from the published tables and eight reports.
+- Consolidated the [chapter runners](docs/shared-tools.md) for four packages with regression tests. Refreshed the affected code checksums. Measurements, predictions, tables and scientific conclusions are unchanged.
+- Kept the two outstanding evidence questions explicit. No verified background-only intervals or independent goat replication were added.
+
 ## 23 December 2026 · Repository organization and restored deletion results
 
 - Separated the short [project overview](README.md) from the [complete original study](docs/original-study.md) and [later findings](docs/findings.md). Preserved the established package, code, data and report paths.
